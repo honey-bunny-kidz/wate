@@ -89,3 +89,24 @@
 | 11-22 | ඔබේ කතාව who helped you (Thanks!) | single card | n/a yet | | | |
 
 **Next week (23–29 Nov):** keep the 8 PM reel every day. Lean toward the two best reel types: (1) everyday life-vs-phone/time numbers (4000 weeks) and (2) personal, relatable stories with a simple number (toddler 17 falls, 22 Nov). Make the number personal to the viewer ("ඔයා…") in scene 1, as the magic-rupee and 4000-week hooks did. O/L is 8 Dec: Fri 27 Nov O/L Countdown carousel + 2 O/L reels (exam calm, last-week plan). Abstract kindness/maths ripples underperformed (238): fewer of those. Comments are stuck at 0: try a "comment the number you guess" ask BEFORE the reveal in scene 1–2 instead of only at the end. Image posts stay low-reach; keep them short and visual.
+
+| 2026-11-29 | 5 reels (22, 25, 27, 28 A, 28 B), 2 carousels, 4 single cards (+FB-native echoes, 0 reach); 23, 24, 26 Nov reels missed (AI Studio 403 until the tharuk89 voice route on 25 Nov) | 1401 | 22 | 0 | 0 | Reel 27 Nov 10:00 AM "O/L බයද? දවස් 11" (Upside of Stress): 305 impr, 276 reach | Lowest week yet (3.8k → 1.4k), mostly because 3 reels were missed. Every reel landed in a narrow 233–305 band; nothing broke out. 0 comments and 0 shares all week despite guess/number asks. Image posts 0–19 impr. |
+
+### Per post, week ending 2026-11-29 (Buffer, metrics as of 28 Nov 18:07 UTC)
+| Date | Post | Format / time | Impr | Reach | React | Comm | Shares |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11-22 | Toddler falls 17× an hour (Mindset) | reel 8:00 PM | 261 | 236 | 4 | 0 | 0 |
+| 11-23 | සඳුදා අභියෝගය mistakes notebook | carousel 7:30 AM | 19 | 8 | 1 | 0 | 0 |
+| 11-24 | Phone in another room, one hour (Deep Work) | single 7:30 AM | 16 | 9 | 2 | 0 | 0 |
+| 11-25 | පොතක් විනාඩියෙන් Eat That Frog | carousel 7:30 AM | 11 | 8 | 1 | 0 | 0 |
+| 11-25 | O/L hours left (Deep Work) | reel 8:00 PM | 254 | 204 | 2 | 0 | 0 |
+| 11-26 | Rain today, not forever (Learned Optimism) | single 7:30 AM | 3 | 2 | 1 | 0 | 0 |
+| 11-27 | O/L fear? 11 days (Upside of Stress) | reel 10:00 AM | 305 | 276 | 4 | 0 | 0 |
+| 11-28 | Count small wins (Progress Principle) | single 7:30 AM | 7 | 2 | 0 | 0 | 0 |
+| 11-28 | Recall vs rereading, O/L 10 days (Make It Stick) | reel A 12:15 PM | 292 | 252 | 4 | 0 | 0 |
+| 11-28 | 10 pages a day = 14 books (Compound Effect) | reel B 6:00 PM | 233 | 220 | 3 | 0 | 0 |
+| 11-29 | ඔබේ කතාව small win | single 7:30 AM | n/a yet | | | | |
+
+**Times (small sample):** daytime reels did best: 10:00 AM 305 and 12:15 PM 292 vs 6:00 PM 233 and the earlier 8:00 PM reels 254–261. Keep reel A in the late morning (10 AM–noon) as the main slot; 6 PM is not yet better than 8 PM — compare again next Sunday with a full week of 10 AM + 6 PM pairs.
+**Topics:** O/L-themed reels (305, 292, 254) edged out habits/books (233) and personal-number (261). Until the exam (8 Dec), make reel A an O/L reel every day; keep reel B for family/phone/habit themes to test a non-student audience.
+**Next week (30 Nov–6 Dec):** never miss a slot (missed reels cost more than anything else). O/L countdown reels daily at 10 AM with a concrete exam-week tip; exam-eve reel 7 Dec. Comments and shares are stuck at 0 for 2 weeks: try a pinned-style A/B question in scene 1 text AND as a Buffer firstComment, and a share ask to a very specific person (a named relation) — keep testing. Image posts stay at <20 impressions: keep them, but put the effort into reels.
