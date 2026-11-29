@@ -531,6 +531,41 @@ for _st, _lab in [("q", "?"), ("360", "312"), ("sleep", "âˆ’104"), ("daily", "âˆ
     ART["hours13_" + _st] = _hours(_st, _lab, days=13)
 
 
+# Bird by Bird (29 Nov): a pile of study books like a mountain, one small bird, a phone that buzzes 90+ times
+ART["mountain"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='250' r='230' fill='{SUN}' opacity='.13'/>"
+                   "<path d='M40 470 L230 130 L330 290 L400 200 L560 470z' fill='#2A9D8F'/>"
+                   f"<path d='M230 130 L275 210 L250 200 L230 225 L205 205 L185 212z' fill='{CREAM}'/>"
+                   f"<path d='M400 200 L432 255 L412 248 L398 265 L380 250z' fill='{CREAM}'/>"
+                   "<path d='M40 470 L230 130 L250 166 L120 470z' fill='#0A3B3F' opacity='.35'/>"
+                   f"<g fill='{CREAM}'><rect x='230' y='420' width='140' height='16' rx='4'/><rect x='240' y='402' width='120' height='16' rx='4' fill='{SUN}'/><rect x='250' y='384' width='100' height='16' rx='4' fill='#E76F51'/></g>"
+                   f"<text x='300' y='95' font-family='Poppins' font-weight='800' font-size='80' fill='{CREAM}' text-anchor='middle'>?</text></svg>")
+def _bird(cx, cy, s, col, op=1):
+    return (f"<g transform='translate({cx} {cy}) scale({s})' opacity='{op}'><ellipse cx='0' cy='0' rx='70' ry='52' fill='{col}'/>"
+            f"<circle cx='58' cy='-40' r='34' fill='{col}'/><path d='M88 -44 L118 -34 L88 -26z' fill='#E76F51'/>"
+            f"<circle cx='66' cy='-46' r='6' fill='{DEEP}'/><path d='M-20 -10 Q-70 -70 -110 -30 Q-60 -20 -20 10z' fill='{CREAM}' opacity='.85'/>"
+            f"<path d='M-66 10 L-112 30 L-70 30z' fill='{col}'/><line x1='-10' y1='50' x2='-14' y2='82' stroke='#3a2a20' stroke-width='6'/>"
+            f"<line x1='18' y1='50' x2='22' y2='82' stroke='#3a2a20' stroke-width='6'/></g>")
+ART["bird_one"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='260' r='230' fill='{SUN}' opacity='.16'/>"
+                   + _bird(290, 250, 1.6, SUN) + "</svg>")
+ART["birds_row"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='260' r='240' fill='{SUN}' opacity='.14'/>"
+                    + _bird(110, 330, .7, SUN) + _bird(240, 260, .7, SUN) + _bird(370, 190, .7, SUN)
+                    + _bird(500, 120, .7, CREAM, .45) +
+                    f"<g stroke='{CREAM}' stroke-width='10' stroke-linecap='round' fill='none'><path d='M80 430 l18 18 l34 -40'/><path d='M210 360 l18 18 l34 -40'/><path d='M340 290 l18 18 l34 -40'/></g></svg>")
+ART["phone_90"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='280' r='230' fill='{SUN}' opacity='.13'/>"
+                   "<g stroke='#5EC4E8' stroke-width='9' stroke-linecap='round' fill='none' opacity='.8'><path d='M150 180 q-30 80 0 160'/><path d='M110 150 q-45 110 0 220'/><path d='M450 180 q30 80 0 160'/><path d='M490 150 q45 110 0 220'/></g>"
+                   f"<rect x='200' y='70' width='200' height='390' rx='30' fill='{DEEP}' stroke='{CREAM}' stroke-width='8'/>"
+                   f"<rect x='222' y='110' width='156' height='300' rx='10' fill='{TEAL}'/>"
+                   f"<g fill='{CREAM}' opacity='.85'><rect x='238' y='140' width='124' height='34' rx='8'/><rect x='238' y='186' width='124' height='34' rx='8'/><rect x='238' y='232' width='124' height='34' rx='8'/></g>"
+                   f"<circle cx='395' cy='85' r='62' fill='#E76F51'/><text x='395' y='106' font-family='Poppins' font-weight='800' font-size='54' fill='{CREAM}' text-anchor='middle'>90+</text></svg>")
+ART["family_tea"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='260' r='235' fill='{SUN}' opacity='.15'/>"
+                     "<rect x='60' y='400' width='480' height='22' rx='8' fill='#A85A2E'/>"
+                     f"<circle cx='150' cy='220' r='50' fill='{CREAM}'/><path d='M70 400 Q70 290 150 290 Q230 290 230 400z' fill='#2A9D8F'/>"
+                     f"<circle cx='450' cy='230' r='46' fill='{CREAM}'/><path d='M375 400 Q375 298 450 298 Q525 298 525 400z' fill='#E76F51'/>"
+                     f"<rect x='262' y='340' width='76' height='60' rx='10' fill='{CREAM}'/><path d='M338 352 q26 0 26 18 q0 18 -26 18' fill='none' stroke='{CREAM}' stroke-width='8'/>"
+                     f"<g stroke='{CREAM}' stroke-width='6' fill='none' stroke-linecap='round' opacity='.8'><path d='M285 325 q-10 -20 0 -40'/><path d='M310 325 q-10 -20 0 -40'/></g>"
+                     f"<path d='M300 150 C300 120 260 115 255 140 C250 165 300 190 300 200 C300 190 350 165 345 140 C340 115 300 120 300 150z' fill='{SUN}'/>"
+                     "<g transform='translate(470 420) rotate(0)'><rect x='-28' y='-14' width='56' height='14' rx='4' fill='#3a2a20'/></g></svg>")
+
 def main(script, outdir):
     os.makedirs(outdir, exist_ok=True)
     data = json.load(open(script))

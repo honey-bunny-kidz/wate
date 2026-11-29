@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-29",
+ "topic": "O/L 9 days left: the syllabus feels like a mountain. Anne Lamott's Bird by Bird: her brother had to write a big bird report overnight; their father said 'bird by bird'. Pick one lesson from one subject today, tick it, then the next. 9 days = 9 lessons per subject focus. Comment '9' ask in scene 1. Share with a parent of an O/L student.",
+ "voice": "O/L වලට තව දවස් නවයයි. පාඩම් ටික කන්දක් වගේ දැනෙනවද? ඔව් නම්, නවය කියලා කමෙන්ට් කරන්න. ... මුළු කන්දම එකපාර දිහා බැලුවම, පටන් ගන්නත් බයයි. ඒක හරිම සාමාන්‍යයි. ... ලේඛිකාවක් වන ඈන් ලැමට්ගේ සහෝදරයාට, කුරුල්ලන් ගැන ලොකු වාර්තාවක් එක රෑකින් ලියන්න තිබුණා. එයා අඬන්න ගත්තා. ... එතකොට තාත්තා කිව්වේ එක දෙයයි. කුරුල්ලා කුරුල්ලා, පුතේ. එක කුරුල්ලෙක් ගැන විතරක් ලියන්න. ... බර්ඩ් බයි බර්ඩ් පොතේ මේ අදහස, ඔයාගේ පාඩම් වලටත් ගැලපෙනවා. අද එක විෂයකින්, එක පාඩමක් විතරක් තෝරන්න. ... ඒක ඉවර කරලා, කොළේක ටික් එකක් දාන්න. හෙට තව එකක්. ... දවස් නවයක්, පාඩම් නවයක්. කන්ද පොඩි වෙන්නේ එහෙමයි. ඔයාට පුළුවන්. ... O/L ලියන දරුවෙක් ඉන්න අම්මට හරි තාත්තට හරි මේක share කරන්න.",
+ "scenes": [
+  {"art": "mountain", "caption": "දවස් 9යි,<br><b>කන්දක්ද?</b>", "kicker": "O/L · ඔව් නම් \"9\" කමෙන්ට් කරන්න"},
+  {"art": "battery_low", "caption": "පටන් ගන්නත්<br><b>බයයි</b>", "kicker": "ඒක හරිම සාමාන්‍යයි"},
+  {"art": "note_cant", "caption": "එක රෑකින්<br><b>ලොකු වාර්තාවක්</b>", "kicker": "ඈන් ලැමට්ගේ සහෝදරයා"},
+  {"art": "bird_one", "caption": "<b>කුරුල්ලා</b><br>කුරුල්ලා", "kicker": "එක කුරුල්ලෙක් විතරක්"},
+  {"art": "tasks_q", "caption": "අද <b>එක</b> පාඩමක්", "kicker": "Bird by Bird · Anne Lamott"},
+  {"art": "birds_row", "caption": "<b>ටික්</b> එකක්,<br>හෙට තව එකක්", "kicker": "ඉවර කරලා කොළේක ලියන්න"},
+  {"art": "plant", "caption": "ඔයාට <b>පුළුවන්</b>", "kicker": "දවස් 9 · පාඩම් 9"},
+  {"art": "endcard", "caption": "අම්මට තාත්තට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"9\" කමෙන්ට් කරන්න"}
+ ]
+}

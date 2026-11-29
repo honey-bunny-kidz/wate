@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-29",
+ "topic": "Evening reel B (Sunday): how many times a day do you pick up your phone? Some surveys say 90+ times (about once every 10 minutes awake). Each check breaks focus. Digital Minimalism (Cal Newport): not banning the phone, using it on purpose. Tonight at dinner, phone in another room; one cup of tea's time of eye-to-eye talk with family. Guess ask in scene 1. Share with your husband or wife, lovingly.",
+ "voice": "ඔයා දවසකට ෆෝන් එක කී පාරක් අතට ගන්නවද? ඔයාගේ අනුමානය කමෙන්ට් කරන්න. ... සමහර සමීක්ෂණ වලට අනුව, ගොඩක් අය දවසකට අනූ පාරකටත් වඩා ෆෝන් එක බලනවා. ඒ කියන්නේ, අවදියෙන් ඉන්න හැම විනාඩි දහයකටම සැරයක්. ... හැම පාරම, අපේ හිත පොඩ්ඩක් කැඩෙනවා. ආයෙත් වැඩේට, කතාවට එන්න වෙලාව යනවා. ... ඩිජිටල් මිනිමලිසම් පොතේ කැල් නිව්පෝර්ට් කියන්නේ, ෆෝන් එක තහනම් කරන්න නෙවෙයි, හිතලා පාවිච්චි කරන්න කියලයි. ... ඉතින් අද රෑ කෑම වෙලාවට, ෆෝන් එක වෙන කාමරේක තියන්න. ... ගෙදර අයත් එක්ක, එක තේ කෝප්පයක් බොන තරම් වෙලාවක්, ඇස් දිහා බලලා කතා කරන්න. ... පොඩි වෙනසක්. ඒත් හිතට ලොකු සැහැල්ලුවක්. ගෙදරට ලොකු සතුටක්. ... හැමවෙලේම ෆෝන් එකේ ඉන්න ඔයාගේ සැමියාට හරි බිරිඳට හරි, ආදරෙන් මේක share කරන්න.",
+ "scenes": [
+  {"art": "phone_off", "caption": "දවසට ෆෝන් එක<br><b>කී පාරක්</b>?", "kicker": "අනුමානය කමෙන්ට් කරන්න"},
+  {"art": "phone_90", "caption": "<b>90+</b> පාරක්", "kicker": "විනාඩි 10කට සැරයක්"},
+  {"art": "battery_low", "caption": "හිත <b>කැඩෙනවා</b>", "kicker": "හැම පාරම පොඩ්ඩක්"},
+  {"art": "bulb", "caption": "තහනම් නෙවෙයි,<br><b>හිතලා</b>", "kicker": "Digital Minimalism · Cal Newport"},
+  {"art": "lamps_two", "caption": "අද රෑ කෑම<br><b>ෆෝන් නැතුව</b>", "kicker": "වෙන කාමරේක තියන්න"},
+  {"art": "family_tea", "caption": "එක <b>තේ කෝප්පයක්</b><br>කතාව", "kicker": "ඇස් දිහා බලලා"},
+  {"art": "heart", "caption": "ලොකු <b>සැහැල්ලුවක්</b>", "kicker": "පොඩි වෙනසක්"},
+  {"art": "endcard", "caption": "සැමියාට බිරිඳට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · අනුමානය කමෙන්ට් කරන්න"}
+ ]
+}
