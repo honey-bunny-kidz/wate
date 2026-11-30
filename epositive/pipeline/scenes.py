@@ -566,6 +566,18 @@ ART["family_tea"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' c
                      f"<path d='M300 150 C300 120 260 115 255 140 C250 165 300 190 300 200 C300 190 350 165 345 140 C340 115 300 120 300 150z' fill='{SUN}'/>"
                      "<g transform='translate(470 420) rotate(0)'><rect x='-28' y='-14' width='56' height='14' rx='4' fill='#3a2a20'/></g></svg>")
 
+# 30 Nov: sleep before the exam (Why We Sleep): crescent moon + label (2:00 clock / 8 h)
+def _moon(label, zz=False):
+    z = (f"<g fill='{CREAM}' font-family='Noto Sans Sinhala, sans-serif' font-weight='800' opacity='.85'>"
+         "<text x='420' y='150' font-size='56'>z</text><text x='465' y='105' font-size='42'>z</text><text x='500' y='70' font-size='30'>z</text></g>") if zz else ""
+    stars = "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='{CREAM}' opacity='.7'/>" for x, y, r in [(90,90,5),(520,200,4),(130,330,4),(480,420,5),(60,220,3)])
+    return (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='260' r='235' fill='{SUN}' opacity='.12'/>{stars}"
+            f"<path d='M330 70 A190 190 0 1 0 470 380 A150 150 0 1 1 330 70z' fill='{SUN}'/>"
+            f"<rect x='330' y='330' width='220' height='120' rx='26' fill='{DEEP}' stroke='{CREAM}' stroke-width='6'/>"
+            f"<text x='440' y='415' text-anchor='middle' font-family='Noto Sans Sinhala, sans-serif' font-size='74' font-weight='800' fill='{CREAM}'>{label}</text>{z}</svg>")
+ART["moon_2am"] = _moon("2:00")
+ART["moon_8"] = _moon("8 h", zz=True)
+
 def main(script, outdir):
     os.makedirs(outdir, exist_ok=True)
     data = json.load(open(script))
