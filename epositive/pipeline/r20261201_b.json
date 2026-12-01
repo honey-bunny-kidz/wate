@@ -3,13 +3,45 @@
  "topic": "Evening at home: the invisible bucket. Tom Rath & Donald Clifton's How Full Is Your Bucket?: every word fills or empties someone's bucket; research on happy families/couples shows about 5 kind words for every 1 harsh one. Tonight at dinner say one kind word to everyone at home. Guess-the-number comment ask in scene 1 (answer 5). Share with a hard-working father.",
  "voice": "ගෙදරදී එක බැනුමක හානිය මකන්න, හොඳ වචන කීයක් ඕනද? ඔයා හිතන අංකය කමෙන්ට් කරන්න. ... අම්මා, තාත්තා, දරුවෝ, හැමෝම හැමදාම මහන්සියෙන් ගෙදර එනවා. ඉක්මනට කේන්ති යනවා, පොඩි දේකටත් බනිනවා. ... ටොම් රාත් ලියපු, හවු ෆුල් ඉස් යුවර් බකට් පොතේ කියන්නේ, හැමෝ ළඟම නොපෙනෙන බාල්දියක් තියෙනවා කියලයි. හොඳ වචනයක් ඒක පුරවනවා, බැනුමක් ඒක හිස් කරනවා. ... පර්යේෂණවලින් පේන්නේ, සතුටින් ඉන්න පවුල්වල, එක බැනුමකට, හොඳ වචන පහක් විතර තියෙනවා කියලා. ... හොඳ වචනයක් කියන්න සල්ලි ඕනේ නෑ. ස්තූතියි. හොඳට කළා. මට ඔයා ගැන ආඩම්බරයි. ... අද රෑ කෑම මේසෙදි, ගෙදර හැමෝටම, එක හොඳ වචනයක් කියලා බලන්න. ... පොඩි වචනයක් වුණාට, ඒකෙන් ගෙදරම සතුටින් පිරෙනවා. ... හැමදාම මහන්සියෙන් වැඩ කරන තාත්තාට, මේක share කරන්න.",
  "scenes": [
-  {"art": "family_tea", "caption": "එක බැනුමකට<br>හොඳ වචන <b>කීයද?</b>", "kicker": "ඔයා හිතන අංකය කමෙන්ට් කරන්න"},
-  {"art": "battery_low", "caption": "මහන්සියි,<br><b>කේන්තියි</b>", "kicker": "හැමෝටම වෙන දෙයක්"},
-  {"art": "heart", "caption": "නොපෙනෙන<br><b>බාල්දිය</b>", "kicker": "How Full Is Your Bucket? · Tom Rath"},
-  {"art": "five", "caption": "1 බැනුමකට<br>හොඳ වචන <b>5</b>", "kicker": "සතුටු පවුල්වල රහස"},
-  {"art": "lamps_two", "caption": "<b>ස්තූතියි</b><br>හොඳට කළා", "kicker": "සල්ලි ඕනේ නෑ"},
-  {"art": "tea", "caption": "අද රෑ<br><b>කෑම මේසෙදි</b>", "kicker": "හැමෝටම එක හොඳ වචනයක්"},
-  {"art": "lamps_row", "caption": "ගෙදරම<br><b>සතුටින්</b>", "kicker": "පොඩි වචනයක බලය"},
-  {"art": "endcard", "caption": "තාත්තාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · අංකය කමෙන්ට් කරන්න"}
+  {
+   "art": "family_tea",
+   "caption": "හොඳ වචන<br><b>කීයක්</b> ඕනද?",
+   "kicker": "එක බැනුමකට · ඔයා හිතන අංකය කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "battery_low",
+   "caption": "මහන්සියි,<br><b>කේන්තියි</b>",
+   "kicker": "හැමෝටම වෙන දෙයක්"
+  },
+  {
+   "art": "heart",
+   "caption": "නොපෙනෙන<br><b>බාල්දිය</b>",
+   "kicker": "How Full Is Your Bucket? · Tom Rath"
+  },
+  {
+   "art": "five",
+   "caption": "1 බැනුමකට<br>හොඳ වචන <b>5</b>",
+   "kicker": "සතුටු පවුල්වල රහස"
+  },
+  {
+   "art": "lamps_two",
+   "caption": "<b>ස්තූතියි</b><br>හොඳට කළා",
+   "kicker": "සල්ලි ඕනේ නෑ"
+  },
+  {
+   "art": "tea",
+   "caption": "අද රෑ<br><b>කෑම මේසෙදි</b>",
+   "kicker": "හැමෝටම එක හොඳ වචනයක්"
+  },
+  {
+   "art": "lamps_row",
+   "caption": "ගෙදරම<br><b>සතුටින්</b>",
+   "kicker": "පොඩි වචනයක බලය"
+  },
+  {
+   "art": "endcard",
+   "caption": "තාත්තාට<br><b>share</b> කරන්න 🔁",
+   "kicker": "E Positive · අංකය කමෙන්ට් කරන්න"
+  }
  ]
 }
