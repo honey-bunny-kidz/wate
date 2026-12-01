@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-01",
+ "topic": "O/L 7 days left: one past paper a day under real exam time. Anders Ericsson's Peak: skills grow by practising the exact task in real conditions with feedback. Mark your own paper, write mistakes in a small notebook, re-study only those parts. 7 days = 7 papers, so the exam hall feels familiar. Comment '7' ask in scene 1. Share with a younger sister/brother sitting O/L.",
+ "voice": "O/L වලට තව තියෙන්නේ දවස් හතයි. මේ හත් දවසට, සරල සැලැස්මක් තියෙනවා. ලෑස්තියි නම්, හත කියලා කමෙන්ට් කරන්න. ... ගොඩක් අය අන්තිම සතියේ, නෝට්ස් ආයේ ආයේ කියවනවා. ඒක හිතට සැනසීමක් දුන්නට, ප්‍රශ්නවලට උත්තර ලියන්න පුරුදු වෙන්නේ නෑ. ... ඇන්ඩර්ස් එරික්සන්ගේ පීක් පොතේ කියන්නේ, ඕනම හැකියාවක් දියුණු වෙන්නේ, ඒ දේම, ඇත්ත තත්ත්වයේදීම පුහුණු වුණාමයි කියලා. ... ඉතින් හැමදාම, පරණ ප්‍රශ්න පත්‍රයක් ගන්න. ඔරලෝසුව තියලා, ඇත්ත විභාග වෙලාවටම ලියන්න. ... ඉවර වුණාම ඔයාම ලකුණු දාන්න. වැරදුණු ප්‍රශ්න පොඩි පොතක ලියලා, ඒ කොටස විතරක් ආයේ පාඩම් කරන්න. ... දවස් හතකින්, ඔයා පේපර් හතක් ලියලා ඉවරයි. එතකොට විභාග ශාලාව, ඔයාට අලුත් තැනක් නෙවෙයි. ... බය වෙන්න එපා. දවසට එක පේපර් එකයි. ඔයාට පුළුවන්. ... O/L ලියන නංගිට හරි මල්ලිට හරි, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් <b>7</b>යි", "kicker": "සරල සැලැස්මක් · \"7\" කමෙන්ට් කරන්න"},
+  {"art": "note_cant", "caption": "ආයේ ආයේ<br><b>කියවීම</b>?", "kicker": "සැනසීමක් විතරයි"},
+  {"art": "bulb", "caption": "ඇත්ත විදිහටම<br><b>පුහුණු</b> වෙන්න", "kicker": "Peak · Anders Ericsson"},
+  {"art": "steps", "caption": "දවසට<br><b>පේපර් 1</b>ක්", "kicker": "ඇත්ත විභාග වෙලාවටම"},
+  {"art": "note_yet", "caption": "වැරදි ටික<br><b>ලියාගන්න</b>", "kicker": "ඒ කොටස විතරක් ආයේ"},
+  {"art": "trophy", "caption": "දවස් 7 =<br><b>පේපර් 7</b>", "kicker": "විභාගේ අලුත් නෑ"},
+  {"art": "plant", "caption": "ඔයාට <b>පුළුවන්</b>", "kicker": "දවසට එක පේපර් එකයි"},
+  {"art": "endcard", "caption": "නංගිට මල්ලිට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"7\" කමෙන්ට් කරන්න"}
+ ]
+}
