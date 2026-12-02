@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-02",
+ "topic": "O/L 6 days left: the first 5 minutes in the exam hall. Timothy Gallwey's The Inner Game of Tennis: inside us there is a worried voice (Self 1) and the self that actually knows (Self 2); quiet the worried voice by focusing on something simple. In the hall: 3 slow breaths (in for 4, out for 6), read the whole paper once, mark a question you know well and start there. Comment '6' ask in scene 1. Share with your best friend sitting O/L.",
+ "voice": "O/L වලට තව දවස් හයයි. විභාග ශාලාවේ මුල් විනාඩි පහ, ඔයාගේ මුළු පේපර් එකම වෙනස් කරන්න පුළුවන්. ලෑස්තියි නම්, හය කියලා කමෙන්ට් කරන්න. ... පේපර් එක අතට ආපු ගමන්, ඔළුවේ හඬක් කියනවා, මට මේක බෑ, මට ඔක්කොම අමතක වුණා කියලා. ... ටිමති ගැල්වේගේ, ද ඉනර් ගේම් ඔෆ් ටෙනිස් පොතේ කියන්නේ, අපි ඇතුළේ දෙන්නෙක් ඉන්නවා කියලයි. බය වෙන හඬයි, ඇත්තටම දන්න ඔයයි. ... ඒ බය හඬ නිහඬ කරන්න, මුලින්ම හෙමින් හුස්ම තුනක් ගන්න. හතරට ගණන් කරලා ඇතුළට, හයට ගණන් කරලා එළියට. ... ඊට පස්සේ, මුළු පේපර් එකම එක පාරක් කියවන්න. ඔයා හොඳටම දන්න ප්‍රශ්නයක් ලකුණු කරගන්න. ... අන්න ඒ ප්‍රශ්නයෙන් පටන් ගන්න. පළවෙනි උත්තරය ලියපු ගමන්, හිත සන්සුන් වෙනවා, මතකය ආපහු එනවා. ... හුස්ම තුනයි, එක කියවීමයි, දන්න ප්‍රශ්නයයි. ඔයාට පුළුවන්. ... O/L ලියන ඔයාගේ හොඳම යාළුවාට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "alarm", "caption": "මුල් විනාඩි <b>5</b>", "kicker": "O/L දවස් 6යි · \"6\" කමෙන්ට් කරන්න"},
+  {"art": "note_cant", "caption": "මට මේක<br><b>බෑ</b>?", "kicker": "ඔළුවේ බය හඬ"},
+  {"art": "bulb", "caption": "ඇතුළේ<br><b>දෙන්නෙක්</b>", "kicker": "The Inner Game of Tennis · Timothy Gallwey"},
+  {"art": "heart", "caption": "හුස්ම <b>3</b>ක්", "kicker": "4ට ඇතුළට · 6ට එළියට"},
+  {"art": "glasses", "caption": "මුලින්ම<br><b>කියවන්න</b>", "kicker": "දන්න ප්‍රශ්නය ලකුණු කරන්න"},
+  {"art": "steps", "caption": "දන්න එකෙන්<br><b>පටන්ගන්න</b>", "kicker": "මතකය ආපහු එනවා"},
+  {"art": "trophy", "caption": "ඔයාට <b>පුළුවන්</b>", "kicker": "හුස්ම 3 · කියවීම 1 · දන්න ප්‍රශ්නය"},
+  {"art": "endcard", "caption": "හොඳම යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"6\" කමෙන්ට් කරන්න"}
+ ]
+}

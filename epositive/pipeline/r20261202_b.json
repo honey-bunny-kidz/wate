@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-02",
+ "topic": "Evening reel B: listen to understand, not to reply. Stephen Covey's 7 Habits (habit 5, seek first to understand): most of us only wait for our turn to talk. Tonight give someone at home 10 minutes, phone face down, no interrupting, no advice, repeat back what you heard. A/B comment ask in scene 1. Share with mother.",
+ "voice": "කෙනෙක් කතා කරනකොට, ඔයා අහන්නේ තේරුම් ගන්නද, නැත්නම් උත්තර දෙන්නද? A හරි B හරි කමෙන්ට් කරන්න. ... ගොඩක් වෙලාවට අපි අහන් ඉන්නේ, අපිට කතා කරන්න වාරය එනකම් විතරයි. ඒ අතරේ ඔළුවේ උත්තරය හදනවා. ... ස්ටීවන් කවීගේ, සෙවන් හැබිට්ස් පොතේ කියන්නේ, මුලින්ම තේරුම් ගන්න, ඊට පස්සේ තේරුම් කරන්න කියලයි. ... ඉතින් අද රෑ, ගෙදර කෙනෙක්ට විනාඩි දහයක් දෙන්න. ෆෝන් එක මූණ යටට තියන්න. ... එයා කියන දේ අහන්න. බාධා කරන්න එපා, උපදෙස් දෙන්නත් එපා. ඔයා කිව්වේ මෙහෙමද කියලා, ආයේ කියලා බලන්න. ... අහන එක, ආදරය පෙන්නන ලොකුම විදිහක්. තමන්ව තේරුම් ගත්තා කියලා දැනෙනකොට, අම්මා, තාත්තා, යාළුවා, හැමෝම හිත අරිනවා. ... අද රෑ, විනාඩි දහයක්, ෆෝන් එක නැතුව අහන්න. ... හැමදාම ඔයාට ඇහුම්කන් දෙන අම්මට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "heart", "caption": "ඔයා අහන්නේ<br><b>A</b> ද <b>B</b> ද?", "kicker": "A තේරුම් ගන්න · B උත්තර දෙන්න"},
+  {"art": "circles", "caption": "වාරය<br><b>එනකම්</b>", "kicker": "ඔළුවේ උත්තරය හදනවා"},
+  {"art": "bulb", "caption": "මුලින්ම<br><b>තේරුම් ගන්න</b>", "kicker": "7 Habits · Stephen Covey"},
+  {"art": "phone_off", "caption": "විනාඩි <b>10</b>ක්", "kicker": "ෆෝන් එක මූණ යටට"},
+  {"art": "family_tea", "caption": "බාධා <b>නැතුව</b><br>අහන්න", "kicker": "ආයේ කියලා බලන්න"},
+  {"art": "lamps_two", "caption": "අහන එක<br><b>ආදරයයි</b>", "kicker": "හැමෝම හිත අරිනවා"},
+  {"art": "tea", "caption": "අද රෑ<br>විනාඩි <b>10</b>", "kicker": "ෆෝන් එක නැතුව"},
+  {"art": "endcard", "caption": "අම්මට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · A ද B ද කමෙන්ට් කරන්න"}
+ ]
+}
