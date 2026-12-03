@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-03",
+ "topic": "O/L 5 days left: don't start new lessons. Richard Koch's The 80/20 Principle: most results come from a few key actions. For each subject list the 5 topics that come every year in past papers, review only those and redo past mistakes; strengthen what you know. Comment '5' ask in scene 1. Share with a tuition-class friend sitting O/L.",
+ "voice": "O/L වලට තව දවස් පහයි. මේ දවස් පහේ, අලුත් පාඩම් පටන් ගන්න එපා. ලෑස්තියි නම්, පහ කියලා කමෙන්ට් කරන්න. ... ඔක්කොම පාඩම් ආයේ කරන්න හිතුවොත්, හිත කලබල වෙනවා, කිසිම දෙයක් හරියට ඉවර වෙන්නේ නෑ. ... රිචඩ් කොච්ගේ, ද එයිටි ට්වෙන්ටි ප්‍රින්සිපල් පොතේ කියන්නේ, ප්‍රතිඵලවලින් වැඩි හරියක් එන්නේ, වැඩ ටිකකින් කියලයි. ... ඒ නිසා, හැම විෂයකටම, පරණ පේපර්වල හැමදාම එන පාඩම් පහක් ලියාගන්න. ... ඊට පස්සේ, ඒ පාඩම් පහ විතරක් ආයේ බලන්න. කලින් වැරදුණු ප්‍රශ්න ටිකත් ආයේ කරන්න. ... අලුත් දේවල් පස්සේ. දැන් ඔයා දන්න දේ ශක්තිමත් කරන එක තමයි ජයග්‍රහණය. ... දවස් පහයි, පාඩම් පහයි, සන්සුන් හිතයි. ඔයාට පුළුවන්. ... ටියුෂන් පන්තියේ ඔයාත් එක්ක O/L ලියන යාළුවාට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "alarm", "caption": "O/L දවස් <b>5</b>යි<br>අලුත් පාඩම් එපා", "kicker": "\"5\" කමෙන්ට් කරන්න"},
+  {"art": "mountain", "caption": "ඔක්කොම<br><b>ආයේ</b>?", "kicker": "හිත කලබල වෙනවා"},
+  {"art": "pct_80", "caption": "<b>80/20</b> රීතිය", "kicker": "The 80/20 Principle · Richard Koch"},
+  {"art": "tasks_q", "caption": "හැමදාම එන<br><b>පාඩම් 5</b>", "kicker": "පරණ පේපර් බලලා ලියාගන්න"},
+  {"art": "glasses", "caption": "ඒ <b>5</b> විතරක්", "kicker": "වැරදුණු ප්‍රශ්න ආයේ කරන්න"},
+  {"art": "battery_full", "caption": "දන්න දේ<br><b>ශක්තිමත්</b>", "kicker": "අලුත් දේ පස්සේ"},
+  {"art": "trophy", "caption": "ඔයාට <b>පුළුවන්</b>", "kicker": "දවස් 5 · පාඩම් 5 · සන්සුන් හිත"},
+  {"art": "endcard", "caption": "පන්තියේ යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"5\" කමෙන්ට් කරන්න"}
+ ]
+}

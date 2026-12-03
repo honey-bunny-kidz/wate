@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-03",
+ "topic": "O/L 5 days left, for parents: Faber & Mazlish's How to Talk So Kids Will Listen: first accept the child's feeling. Don't ask 'how much did you study / what did X get'; say 'you seem scared, that's normal, we're with you'; no comparing, notice effort; tea, meals, a quiet house. Share with a parent of an O/L child.",
+ "voice": "O/L ලියන දරුවෙක් ගෙදර ඉන්නවද? මේ දවස් පහේ ඔයාගේ වචනවලට, දරුවගේ හිත වෙනස් කරන්න පුළුවන්. ... අපි බය නිසා අහනවා, කොච්චර පාඩම් කළාද, අහවල් එක්කෙනා කීයක් කළාද කියලා. ඒ ප්‍රශ්න දරුවගේ බය දෙගුණ කරනවා. ... ෆේබර් සහ මැස්ලිෂ්ගේ, හව් ටු ටෝක් සෝ කිඩ්ස් විල් ලිසන් පොතේ කියන්නේ, මුලින්ම දරුවගේ හැඟීම පිළිගන්න කියලයි. ... ඔයාට බයයි වගේ, ඒක සාමාන්‍යයි, අපි ඔයා එක්ක ඉන්නවා. ඒ වචන ටික ඇති. ... අනිත් දරුවන් එක්ක සසඳන්න එපා. ලකුණු ගැන නෙවෙයි, ඔයා දකින උත්සාහය ගැන කියන්න. ... රෑට උණු තේ එකක්, වෙලාවට කෑම, නිදාගන්න නිහඬ ගෙදරක්. ඒවා තමයි ලොකුම උදව්ව. ... ඔබේ ආදරය තමයි, දරුවගේ ලොකුම ශක්තිය. ... O/L දරුවෙක් ඉන්න, ඔයා දන්න අම්මා කෙනෙක්ට හරි තාත්තා කෙනෙක්ට හරි, මේක share කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "O/L දරුවා<br><b>ගෙදරද</b>?", "kicker": "දවස් 5යි · දෙමව්පියන්ට"},
+  {"art": "battery_low", "caption": "කීයක් <b>කළාද</b>?", "kicker": "බය දෙගුණ කරන ප්‍රශ්න"},
+  {"art": "bulb", "caption": "හැඟීම<br><b>පිළිගන්න</b>", "kicker": "How to Talk So Kids Will Listen · Faber & Mazlish"},
+  {"art": "heart", "caption": "අපි ඔයා<br><b>එක්ක</b>", "kicker": "\"ඒක සාමාන්‍යයි\""},
+  {"art": "steps", "caption": "උත්සාහය<br><b>දකින්න</b>", "kicker": "අනිත් අය එක්ක සසඳන්න එපා"},
+  {"art": "tea", "caption": "තේ · කෑම<br><b>නිහඬ ගෙදර</b>", "kicker": "ලොකුම උදව්ව"},
+  {"art": "umbrella", "caption": "ඔබේ <b>ආදරය</b>", "kicker": "දරුවගේ ලොකුම ශක්තිය"},
+  {"art": "endcard", "caption": "O/L අම්මා තාත්තාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · දෙමව්පියන්ට"}
+ ]
+}
