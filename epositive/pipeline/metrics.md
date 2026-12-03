@@ -110,3 +110,9 @@
 **Times (small sample):** daytime reels did best: 10:00 AM 305 and 12:15 PM 292 vs 6:00 PM 233 and the earlier 8:00 PM reels 254–261. Keep reel A in the late morning (10 AM–noon) as the main slot; 6 PM is not yet better than 8 PM — compare again next Sunday with a full week of 10 AM + 6 PM pairs.
 **Topics:** O/L-themed reels (305, 292, 254) edged out habits/books (233) and personal-number (261). Until the exam (8 Dec), make reel A an O/L reel every day; keep reel B for family/phone/habit themes to test a non-student audience.
 **Next week (30 Nov–6 Dec):** never miss a slot (missed reels cost more than anything else). O/L countdown reels daily at 10 AM with a concrete exam-week tip; exam-eve reel 7 Dec. Comments and shares are stuck at 0 for 2 weeks: try a pinned-style A/B question in scene 1 text AND as a Buffer firstComment, and a share ask to a very specific person (a named relation) — keep testing. Image posts stay at <20 impressions: keep them, but put the effort into reels.
+
+## Peak-time review, 3 Dec 2026 (reach from Buffer, 12 Nov – 2 Dec)
+- Topic beats time: O/L exam reels at 10:00 reached **37,321** (30 Nov) and **21,423** (1 Dec); the 2 Dec 12:00 O/L reel had 3,152 after 8 h. Non-O/L reels at 12:00 / 18:00 / 20:00 mostly 200–1,000 (exception: magic-rupee reel 12 Nov 20:00 = 14,666).
+- Same O/L topic at 12:00 on 29 Nov reached only 235, so the 10 AM slot plus a countdown hook ("O/L වලට දවස් N යි") is the winning combination.
+- 7:30 AM image posts reach 3–41 people: moved to 12:00 noon.
+- New timeline (user, 3 Dec): task 9:43 AM (computer offline at 8:13 on 2–3 Dec) → reel A 10:30 AM (O/L, students) → reel B 6:00 PM (O/L, other angle) → next day's image 12:00 noon. O/L focus until the exam ends 17 Dec.

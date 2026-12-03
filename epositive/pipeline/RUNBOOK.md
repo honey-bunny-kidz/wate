@@ -1,7 +1,7 @@
 # E Positive daily runbook
 
 Facebook page **E Positive** (Buffer channel `6add9b2c2f1f5ed648c4cd68`, org `6adb2e3a79a82670835a5497`, timezone Asia/Colombo).
-Every day: one Sinhala text post at **7:30 AM** and TWO Sinhala reels (user, 28 Nov 2026): **reel A at 10:00 AM** (daily Facebook peak in Sri Lanka) and **reel B at 6:00 PM** (evening peak; Sunday's 2nd-best hour). Metricool activity: 10 AM = 100%, 5–6 PM ≈ 80–85%, 8 PM ≈ 60%. The daily task runs at 8:13 AM and makes reel A first, then reel B. The two reels must have different topics and hooks (e.g. A = trend/O-L theme, B = habits, kindness, money or a book idea), different art and different share targets. Name them epositive_reel_YYYYMMDD.mp4 (A) and epositive_reel_YYYYMMDD_b.mp4 (B), scripts rYYYYMMDD.json / rYYYYMMDD_b.json. If reel A isn't ready by 9:50 AM, schedule it at 12:00 noon. Buffer free plan: 10 scheduled posts across ALL pages — check room first; the reels come before the next day's image post.
+Every day (user, 3 Dec 2026 — supersedes 28 Nov): the task runs at **9:43 AM**; **reel A at 10:30 AM** (O/L exam, students; if not scheduled by 10:20, 12:00 noon), **reel B at 6:00 PM** (O/L, different angle/audience), and the next day's image post at **12:00 noon**. Until 17 Dec both reels are O/L-related (see metrics.md "Peak-time review, 3 Dec"). The two reels must have different hooks, art and share targets. Reel files: epositive_reel_YYYYMMDD.mp4 (A) and _b.mp4 (B).
 
 ## Reel & Short rules (user, 2 Nov 2026 — apply to EVERY reel, Short and video)
 1. **Mobile 9:16**: 1080×1920. Keep everything important out of the bottom 20% (y ≥ 1536) and the right 15% (x ≥ 918) where the app's buttons and caption sit. `scenes.py` already lays out inside these zones.
