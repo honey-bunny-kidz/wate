@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-04",
+ "topic": "O/L 4 days left: stop only re-reading notes; practise like the real exam. Anders Ericsson's Peak: the best practice copies real conditions and gives feedback. Do one past paper at 8:30 AM with a clock, mark mistakes in red, redo only those; 4 days = 4 papers, so the exam hall feels familiar. Comment '4' ask in scene 1. Share with a study partner sitting O/L.",
+ "voice": "O/L වලට දවස් හතරයි. අද ඉඳන් පාඩම් කරන විදිහ පොඩ්ඩක් වෙනස් කරමු. ලෑස්තියි නම්, හතර කියලා කමෙන්ට් කරන්න. ... ගොඩක් අය කරන්නේ, නෝට්ස් ආයේ ආයේ කියවන එක විතරයි. ඒත් විභාගේදී, ඔයාට වෙන්නේ ලියන්න. ... ඇන්ඩර්ස් එරික්සන්ගේ, පීක් පොතේ කියන්නේ, හොඳම පුහුණුව, ඇත්ත තත්ත්වයට සමාන වෙන්න ඕනේ කියලයි. ... ඒ නිසා, හෙට උදේ අට හමාරට, පරණ පේපර් එකක් ගන්න. ඔරලෝසුවක් තියාගෙන, විභාග ශාලාවේ වගේ ලියන්න. ... ඊට පස්සේ, උත්තර බලලා, වැරදුණු තැන් රතු පෑනෙන් ලකුණු කරන්න. ඒ ටික විතරක් ආයේ කරන්න. ... දවස් හතරට පේපර් හතරක්. විභාග දවසේ, ඒ ශාලාව ඔයාට අලුත් වෙන්නේ නෑ. ... ඔයා හිතනවට වඩා, ඔයා ලෑස්තියි. ... ඔයා එක්ක පාඩම් කරන O/L යාළුවාට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් <b>4</b>යි", "kicker": "\"4\" කමෙන්ට් කරන්න"},
+  {"art": "glasses", "caption": "කියවීම<br><b>විතරක්</b>?", "kicker": "විභාගේදී ලියන්න වෙනවා"},
+  {"art": "bulb", "caption": "<b>ඇත්ත</b> වගේ<br>පුහුණුව", "kicker": "Peak · Anders Ericsson"},
+  {"art": "notebook_3", "caption": "උදේ <b>8.30</b>ට<br>පේපර් එකක්", "kicker": "ඔරලෝසුවක් තියාගෙන"},
+  {"art": "steps", "caption": "වැරදුණු තැන්<br><b>විතරක්</b>", "kicker": "රතු පෑනෙන් ලකුණු කරලා ආයේ කරන්න"},
+  {"art": "birds_row", "caption": "දවස් 4 · <b>පේපර් 4</b>", "kicker": "විභාග ශාලාව අලුත් නෑ"},
+  {"art": "trophy", "caption": "ඔයා <b>ලෑස්තියි</b>", "kicker": "හිතනවට වඩා"},
+  {"art": "endcard", "caption": "පාඩම් යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"4\" කමෙන්ට් කරන්න"}
+ ]
+}

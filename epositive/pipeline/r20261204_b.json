@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-04",
+ "topic": "O/L 4 days left, for older siblings/cousins who already sat O/L: Brené Brown's Daring Greatly: honestly sharing our own fear gives others courage. Send one short message to an O/L student you know: 'I was scared too, I got through, you can too'. No lectures. Share with an older brother/sister.",
+ "voice": "ඔයා O/L ලියලා ඉවර කෙනෙක්ද? එහෙනම් මේ සතියේ, ඔයාට කරන්න පුළුවන් ලොකු දෙයක් තියෙනවා. ... ගෙදර, අල්ලපු ගෙදර, නැත්නම් පවුලේ කවුරුහරි, ළඟදීම O/L ලියන්න යනවා. එයාලා හිතන්නේ, බය වෙන්නේ තමන් විතරයි කියලා. ... බ්‍රෙනේ බ්‍රවුන්ගේ, ඩෙයාරිං ග්‍රේට්ලි පොතේ කියන්නේ, අපේ බය අවංකව කියද්දී, අනිත් අයට ලොකු ශක්තියක් ලැබෙනවා කියලයි. ... ඒ නිසා, අද එයාට පොඩි මැසේජ් එකක් යවන්න. මටත් O/L වලට බය හිතුණා, ඒත් මම හොඳින් ඉවර කළා. ඔයාටත් පුළුවන්. ... උපදෙස් ගොඩක් ඕනේ නෑ. ඔයාත් ඒ පාරේ ගියා කියලා දැනගන්න එක, එයාට ඇති. ... එක මැසේජ් එකක්, විනාඩියක් විතරයි. ඒත් එයාට, ඒක මුළු සතියටම ශක්තියක්. ... O/L ලියලා ඉවර, ඔයාගේ අයියට හරි අක්කට හරි, මේක share කරන්න.",
+ "scenes": [
+  {"art": "lamps_two", "caption": "O/L ලියලා<br><b>ඉවරද</b>?", "kicker": "මේ සතියේ ලොකු දෙයක් කරන්න පුළුවන්"},
+  {"art": "rain_cloud", "caption": "බය <b>මට</b><br>විතරද?", "kicker": "O/L ලියන කෙනා හිතන දේ"},
+  {"art": "bulb", "caption": "අවංක බය =<br><b>ශක්තිය</b>", "kicker": "Daring Greatly · Brené Brown"},
+  {"art": "umbrella", "caption": "<b>මැසේජ්</b><br>එකක් යවන්න", "kicker": "මටත් බය හිතුණා, ඔයාටත් පුළුවන්"},
+  {"art": "heart", "caption": "උපදෙස් <b>එපා</b>", "kicker": "ඔයාත් ඒ පාරේ ගියා, ඒ ඇති"},
+  {"art": "ripple_3", "caption": "විනාඩියක්<br>= <b>සතියක</b> ශක්තිය", "kicker": "එක මැසේජ් එකක්"},
+  {"art": "endcard", "caption": "අයියට / අක්කට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"යැව්වා\" කමෙන්ට් කරන්න"}
+ ]
+}
