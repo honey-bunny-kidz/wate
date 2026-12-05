@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-05",
+ "topic": "O/L 3 days left: train your body clock for 8:30 AM. Daniel Pink's When: the brain has peak hours and we can shift them with routine. For 3 days wake at 6 like exam day, do the hardest subject 8:30-11:30 like the exam hall, phone away and sleep at 10. Comment '3' ask in scene 1. Share with a cousin sitting O/L.",
+ "voice": "O/L වලට දවස් තුනයි. ඔයාගේ මොළේ, උදේ අට හමාරට ලෑස්තිද? ලෑස්තියි නම්, තුන කියලා කමෙන්ට් කරන්න. ... විභාගේ පටන් ගන්නේ උදේ අට හමාරට. ඒත් ගොඩක් අය, රෑ දොළහට විතර නිදාගෙන, උදේ නවයට නැගිටිනවා. ... ඩැනියෙල් පින්ක්ගේ, වෙන් පොතේ කියන්නේ, අපේ මොළයට හොඳටම වැඩ කරන වෙලාවක් තියෙනවා කියලයි. ඒ වෙලාව, අපිට පුරුදු කරන්න පුළුවන්. ... ඒ නිසා මේ දවස් තුනේ, විභාග දවසේ වගේම, උදේ හයට නැගිටින්න. ... අට හමාරේ ඉඳන් එකොළහ හමාර වෙනකම්, අමාරුම විෂය කරන්න. හරියට විභාග ශාලාවේ වගේ. ... රෑ දහයට, ෆෝන් එක පැත්තකින් තියලා නිදාගන්න. ... එතකොට විභාග දවසේ, ඔයාගේ මොළේ හරියටම අට හමාරට අවදියි. ... O/L ලියන ඔයාගේ කසින්ටත්, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් <b>3</b>යි", "kicker": "\"3\" කමෙන්ට් කරන්න"},
+  {"art": "moon_2am", "caption": "රෑ <b>12</b>ට නින්ද?", "kicker": "විභාගේ උදේ 8.30ට"},
+  {"art": "bulb", "caption": "මොළේ <b>හොඳම</b><br>වෙලාව", "kicker": "When · Daniel Pink"},
+  {"art": "battery_full", "caption": "උදේ <b>6</b>ට<br>නැගිටින්න", "kicker": "විභාග දවසේ වගේම"},
+  {"art": "notebook_3", "caption": "<b>8.30–11.30</b><br>අමාරුම විෂය", "kicker": "විභාග ශාලාවේ වගේ"},
+  {"art": "phone_off", "caption": "රෑ <b>10</b>ට නින්ද", "kicker": "ෆෝන් එක පැත්තකින්"},
+  {"art": "trophy", "caption": "<b>8.30</b>ට අවදියි", "kicker": "ඔයාගේ මොළේ ලෑස්තියි"},
+  {"art": "endcard", "caption": "O/L ලියන කසින්ට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"3\" කමෙන්ට් කරන්න"}
+ ]
+}

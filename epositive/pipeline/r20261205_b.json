@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-05",
+ "topic": "O/L starts Monday, for parents: what to say when the child walks out of the exam hall. Eckhart Tolle's The Power of Now: only this moment is ours; a finished paper can't be changed, every minute spent on it is taken from the next one. Ask: did you eat? water? rest? Don't compare answers outside. Say 'we are proud of you'. Share with a father of an O/L child.",
+ "voice": "දරුවා විභාග ශාලාවෙන් එළියට එද්දී, ඔයා මුලින්ම අහන්නේ මොකක්ද? ... ගොඩක් දෙමව්පියෝ අහන්නේ, කොහොමද පේපර් එක, කීයක් ලියන්න බැරි වුණාද කියලයි. ... ඒත් ඉවර වුණ පේපර් එක, ආයේ වෙනස් කරන්න බෑ. ඒ ගැන හිතන හැම විනාඩියක්ම, ඊළඟ පේපර් එකෙන් අඩු වෙනවා. ... එකාර්ට් ටෝලේගේ, පවර් ඔෆ් නව් පොතේ කියන්නේ, අපිට ඇත්තටම තියෙන්නේ මේ මොහොත විතරයි කියලයි. ... ඒ නිසා, මේ ප්‍රශ්න තුන අහන්න. කෑවද? වතුර බිව්වද? ටිකක් විවේක ගමුද? ... උත්තර, එළියේ යාළුවෝ එක්ක සසඳන්න එපා කියලත් කියන්න. ... ඊට පස්සේ හිනාවෙලා කියන්න, ඔයා ගැන අපි ආඩම්බරයි කියලා. ... එතකොට ඊළඟ පේපර් එකට, ඔයාගේ දරුවා අලුත් හිතකින් යයි. ... O/L දරුවෙක් ඉන්න තාත්තා කෙනෙක්ට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "heart", "caption": "පේපර් එකෙන් පස්සේ<br><b>මුල්ම</b> ප්‍රශ්නය?", "kicker": "O/L දෙමව්පියන්ට"},
+  {"art": "battery_low", "caption": "<b>කීයක්</b><br>බැරි වුණා?", "kicker": "ගොඩක් අය අහන්නේ"},
+  {"art": "rain_cloud", "caption": "ඉවර පේපර් එක<br><b>වෙනස් නෑ</b>", "kicker": "ඊළඟ එකට හිත දෙන්න"},
+  {"art": "plant", "caption": "<b>මේ</b> මොහොත", "kicker": "The Power of Now · Eckhart Tolle"},
+  {"art": "tea", "caption": "කෑවද? <b>වතුර</b>?", "kicker": "ටිකක් විවේක ගමුද?"},
+  {"art": "ice", "caption": "උත්තර <b>සසඳන්න</b><br>එපා", "kicker": "එළියේ යාළුවෝ එක්ක"},
+  {"art": "family_tea", "caption": "අපි <b>ආඩම්බරයි</b>", "kicker": "හිනාවෙලා කියන්න"},
+  {"art": "rain_sun", "caption": "<b>අලුත්</b> හිතකින්", "kicker": "ඊළඟ පේපර් එකට"},
+  {"art": "endcard", "caption": "තාත්තා කෙනෙක්ට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · O/L 2026"}
+ ]
+}
