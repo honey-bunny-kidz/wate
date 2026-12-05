@@ -12,6 +12,7 @@ Rotate these. Keep the tone hopeful and practical; no politics, no tragedy detai
 | After rain comes sunshine | North-east monsoon / inter-monsoon rains Oct–Dec | Seligman *Learned Optimism* | Rainy weeks |
 | Kindness in the rain: share an umbrella, small favours (added 13 Nov) | World Kindness Day 13 Nov; heavy NE-monsoon rain weeks; kindness reels (31 Oct, 4 Nov) drew 30–54 shares | Grant *Give and Take*, Lyubomirsky *How of Happiness* | 13 Nov; Il Poya (late Nov); rainy days |
 | Money & number surprises: small daily amounts, savings challenges, 1% a day (added 15 Nov) | 12 Nov magic-rupee reel reached 13.8k people (10x any earlier post); youth money stress; month-end salary week | Hardy *The Compound Effect*, Olson *The Slight Edge*, Housel *The Psychology of Money* | Month ends, Mondays (week challenge) |
+| National Sports Festival: district athletes, never give up (added 5 Dec) | 50th National Sports Festival began 4 Dec 2026 (adaderana.lk); new district champions every day | Duckworth *Grit*, Dweck *Mindset* | After O/L ends (18 Dec on), or a reel B on a quiet exam day |
 | Small savings habit | Financial Literacy Month (Oct) | Clear *Atomic Habits* | Month ends |
 
 Formats that work on Sri Lankan Facebook: 15–35 s vertical reels, big Sinhala captions, a question in the caption to drive comments, "share to a friend who…" call to action.
