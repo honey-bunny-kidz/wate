@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-06",
+ "topic": "O/L 2 days left: pack the exam bag tonight. Atul Gawande's The Checklist Manifesto: even expert doctors stop simple mistakes with a short checklist. Admission card + ID, two blue pens, pencil, eraser, ruler, watch, water and a small snack; check the route and arrive 30 minutes early, so exam morning is calm. Comment '2' ask in scene 1. Share with a classmate sitting O/L.",
+ "voice": "O/L වලට දවස් දෙකයි. විභාග දවසේ උදේ, ඇඩ්මිෂන් එක හොයාගන්න බැරි වුණොත්? ලෑස්තියි නම්, දෙක කියලා කමෙන්ට් කරන්න. ... ගොඩක් අයගේ විභාග දවසේ උදේ, කලබලයෙන් පටන් ගන්නේ, පොඩි දේවල් හොයන්න ගිහින්. ... අතුල් ගවන්දේගේ, චෙක්ලිස්ට් මැනිෆෙස්ටෝ පොතේ කියන්නේ, දක්ෂම වෛද්‍යවරුත්, පොඩි වැරදි නවත්තන්නේ, සරල ලැයිස්තුවකින් කියලයි. ... ඒ නිසා අද රෑ, විභාග බෑග් එක ලෑස්ති කරන්න. මුලින්ම, ඇඩ්මිෂන් කාඩ් එකයි, හැඳුනුම්පතයි. ... ඊළඟට, නිල් පෑන් දෙකක්, පැන්සලක්, මකනයක්, කෝදුවක්. ඔරලෝසුවකුත් දාගන්න. ... වතුර බෝතලයක්, පොඩි කෑමකුත් අමතක කරන්න එපා. ... විභාග ශාලාවට, විනාඩි තිහක් කලින් යන්න, පාරත් අදම බලාගන්න. ... එතකොට විභාග දවසේ උදේ, ඔයාගේ හිත නිදහස්. ඒ හිත, ප්‍රශ්න වලට විතරයි. ... O/L ලියන ඔයාගේ පන්තියේ යාළුවාටත්, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් <b>2</b>යි", "kicker": "\"2\" කමෙන්ට් කරන්න"},
+  {"art": "battery_low", "caption": "උදේ <b>කලබලය</b>", "kicker": "ඇඩ්මිෂන් එක කෝ?"},
+  {"art": "notebook_3", "caption": "සරල <b>ලැයිස්තුවක්</b>", "kicker": "The Checklist Manifesto · Atul Gawande"},
+  {"art": "steps", "caption": "ඇඩ්මිෂන් +<br><b>හැඳුනුම්පත</b>", "kicker": "අද රෑම බෑග් එකට"},
+  {"art": "rocks_jar", "caption": "නිල් පෑන් <b>2</b>ක්", "kicker": "පැන්සල්, මකනය, කෝදුව, ඔරලෝසුව"},
+  {"art": "tea", "caption": "<b>වතුර</b> + කෑම", "kicker": "පොඩි බෝතලයක්"},
+  {"art": "bulb", "caption": "විනාඩි <b>30</b>ක්<br>කලින්", "kicker": "පාරත් අදම බලන්න"},
+  {"art": "trophy", "caption": "<b>නිදහස්</b> හිතක්", "kicker": "ප්‍රශ්න වලට විතරයි"},
+  {"art": "endcard", "caption": "පන්තියේ යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"2\" කමෙන්ට් කරන්න"}
+ ]
+}
