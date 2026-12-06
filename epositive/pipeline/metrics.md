@@ -116,3 +116,36 @@
 - Same O/L topic at 12:00 on 29 Nov reached only 235, so the 10 AM slot plus a countdown hook ("O/L වලට දවස් N යි") is the winning combination.
 - 7:30 AM image posts reach 3–41 people: moved to 12:00 noon.
 - New timeline (user, 3 Dec): task 9:43 AM (computer offline at 8:13 on 2–3 Dec) → reel A 10:30 AM (O/L, students) → reel B 6:00 PM (O/L, other angle) → next day's image 12:00 noon. O/L focus until the exam ends 17 Dec.
+
+| Week ending | Posts | Reach (reels) | Reactions | Comments | Shares | Best post (format, topic) | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 13 reels (29 Nov–5 Dec), 3 carousels, 5 single cards (+FB-native echoes, 0 reach) | ~200k (O/L student reels 196k) | ~6.1k | ~515 | ~300 | Reel 2 Dec 12:00 "O/L දවස් 6, විභාග ශාලාවේ මුල් විනාඩි 5" (Inner Game of Tennis): 90,311 reach, 2,650 reactions, 223 comments, 184 shares | Best week by far (page passed 500 on 2 Dec and 1000 on 5 Dec). Concrete exam-technique O/L reels for students broke out; parent/sibling O/L reels at 6 PM did 3–4× better than non-O/L 6 PM reels but stayed small. |
+
+### Per post, week ending 2026-12-06 (Buffer, metrics as of 5 Dec 11:08 UTC; 5 Dec numbers are partial)
+| Date | Post | Format / time | Reach | React | Comm | Shares |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11-29 | O/L 9 days, bird by bird | reel A 12:00 | 257 | 3 | 0 | 0 |
+| 11-29 | Phone 90+ pick-ups (Digital Minimalism) | reel B 18:00 | 310 | 7 | 1 | 0 |
+| 11-30 | සඳුදා අභියෝගය 10-min walk (Spark) | carousel 7:30 | 14 | 2 | 0 | 0 |
+| 11-30 | O/L 8 days, no all-nighters (Why We Sleep) | reel A 10:00 | 43,775 | 1,304 | 62 | 50 |
+| 11-30 | Pay yourself first (Richest Man in Babylon) | reel B 18:00 | 380 | 8 | 0 | 0 |
+| 12-01 | December one goal (The ONE Thing) | single 7:30 | 46 | 4 | 0 | 0 |
+| 12-01 | O/L 7 days, one past paper a day (Peak) | reel A 10:00 | 25,279 | 883 | 117 | 23 |
+| 12-01 | Invisible bucket (How Full Is Your Bucket?) | reel B 18:00 | 402 | 6 | 1 | 0 |
+| 12-02 | පොතක් විනාඩියෙන් 5 Second Rule | carousel 7:30 | 53 | 2 | 0 | 0 |
+| 12-02 | O/L 6 days, first 5 minutes in the hall (Inner Game) | reel A 12:00 | 90,311 | 2,650 | 223 | 184 |
+| 12-02 | Listen to understand (7 Habits) | reel B 18:00 | 409 | 7 | 0 | 0 |
+| 12-03 | Compete with yesterday's you (Gifts of Imperfection) | single 7:30 | 60 | 2 | 0 | 0 |
+| 12-03 | O/L 5 days, 5 key topics (80/20 Principle) | reel A 10:30 | 6,229 | 125 | 16 | 4 |
+| 12-03 | O/L parents, accept the feeling (How to Talk…) | reel B 18:00 | 1,450 | 47 | 1 | 3 |
+| 12-04 | O/L Countdown sleep 8 h (Why We Sleep) | carousel 12:00 | 1,243 | 11 | 0 | 5 |
+| 12-04 | O/L 4 days, practise like the real exam (Peak) | reel A 10:30 | 29,709 | 1,062 | 95 | 34 |
+| 12-04 | O/L older siblings, send one message (Daring Greatly) | reel B 18:00 | 798 | 19 | 0 | 1 |
+| 12-04 | (FB-native video, 21:04, no Buffer text) | video | 17,562 | 526 | 29 | 23 |
+| 12-05 | O/L 3 days, body clock 8:30 (When) | reel A 10:30 | 1,247* | 10 | 0 | 0 |
+| 12-05 | O/L 3 days, pack the bag | single 12:00 | 68 | 4 | 0 | 1 |
+| 12-05 | O/L parents, after the paper (Power of Now) | reel B 18:00 | n/a yet | | | |
+
+**By time slot (reels):** 10:00 → 43.8k, 25.3k; 10:30 → 6.2k, 29.7k, 1.2k* (partial); 12:00 → 90.3k (O/L) / 257 (29 Nov O/L); 18:00 → 310–1,450. The slot matters less than the angle: the same 10:00–12:00 window gave 1k–90k.
+**By topic:** O/L student reels 196k reach of ~200k. Winners were concrete "what to do in the exam / tonight" techniques with a vivid scene (exam hall first 5 minutes 90k, 2 AM all-nighter 44k, real-exam practice 25–30k). Planning/abstract angles did less (80/20 topics 6k, body-clock 1.2k so far). O/L parent/sibling reels at 18:00 (0.8–1.5k) beat non-O/L 18:00 reels (310–409) by 3–4×. Image posts at 12:00 rose (O/L carousel 1,243) vs 7:30 (14–60).
+**Next week (7–13 Dec, exam week):** keep reel A as an O/L student reel at 10:30 with a concrete in-the-hall or tonight technique (reading the paper, time per question, a blank mind, the paper you found hard, the next paper) and the countdown/"today's paper" hook; reel B at 18:00 O/L for parents/siblings or calm-before-the-next-paper. Keep O/L carousels at 12:00. Keep the one-tap number comment ask (comments now 16–223 per O/L reel).
