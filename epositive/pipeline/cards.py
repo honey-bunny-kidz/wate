@@ -19,6 +19,15 @@ THEMES = {
 S, C = "#F4A623", "#FFF7E8"
 ART = dict(REEL_ART)
 ART.update({
+ "wish_500k": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='250' r='225' fill='{S}' opacity='.16'/>
+  <g fill='#E76F51'><path d='M50 260 C20 240 18 218 32 212 C42 208 50 215 52 222 C54 215 62 208 72 212 C86 218 84 240 54 260z' opacity='.8'/>
+  <path d='M540 250 C506 228 504 202 520 195 C532 190 541 198 544 206 C547 198 556 190 568 195 C584 202 582 228 548 250z' opacity='.85'/>
+  <path d='M520 380 C496 364 494 346 506 341 C514 338 520 343 522 349 C524 343 530 338 538 341 C550 346 548 364 524 380z' opacity='.7'/>
+  <path d='M80 400 C56 384 54 366 66 361 C74 358 80 363 82 369 C84 363 90 358 98 361 C110 366 108 384 84 400z' opacity='.75'/></g>
+  <path d='M300 470 C150 380 140 270 205 235 C248 212 286 236 300 266 C314 236 352 212 395 235 C460 270 450 380 300 470z' fill='#E76F51'/>
+  <text x='300' y='205' font-family='Poppins' font-weight='800' font-size='100' fill='{C}' text-anchor='middle'>500,000</text>
+  <rect x='240' y='315' width='120' height='70' rx='12' fill='{C}'/><text x='300' y='365' font-family='Poppins' font-weight='800' font-size='44' fill='#E76F51' text-anchor='middle'>O/L</text>
+  <path d='M300 40 l9 26 l27 0 l-22 16 l9 26 l-23 -16 l-23 16 l9 -26 l-22 -16 l27 0z' fill='{S}'/></svg>""",
  "thanks_500": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='250' r='225' fill='{S}' opacity='.16'/>
   <circle cx='300' cy='250' r='165' fill='none' stroke='{S}' stroke-width='18'/>
   <text x='300' y='285' font-family='Poppins' font-weight='800' font-size='130' fill='{C}' text-anchor='middle'>500</text>
