@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-07",
+ "topic": "O/L tomorrow (1 day): what to do if your mind goes blank in the exam hall. Sian Beilock's Choke: worry takes up working memory, so free that space. Pen down + 3 slow breaths, skip to a question you know well, jot keywords in the margin, come back later. Comment '1' ask in scene 1. Share with a tuition-class friend sitting O/L.",
+ "voice": "O/L වලට තව දවස් එකයි. හෙට ප්‍රශ්න පත්‍රය බලද්දී, හිත හිස් වුණොත්? ලෑස්තියි නම්, එක කියලා කමෙන්ට් කරන්න. ... ඒක ඔයාට විතරක් වෙන දෙයක් නෙවෙයි. බය වැඩි වුණාම, මතකය ටිකකට හැංගෙනවා. ඒත් ඒක නැති වෙලා නෑ. ... සියන් බෙයිලොක්ගේ, චෝක් පොතේ කියන්නේ, බය හිතේ ඉඩ අල්ලගන්නවා, ඒ ඉඩ නිදහස් කරගන්න ඕනේ කියලයි. ... ඒ නිසා මුලින්ම, පෑන පහළින් තියන්න. හෙමින් හුස්ම තුනක් ගන්න. ... ඊළඟට, ඒ ප්‍රශ්නය මඟ හරින්න. ඔයා හොඳටම දන්න ප්‍රශ්නයකට යන්න. ... ඒක ලියද්දී, හිත ආයෙත් රත් වෙනවා. මතක් වෙන වචන කීපයක්, කොලයේ කෙළවරේ ලියාගන්න. ... ඊට පස්සේ, අමාරු ප්‍රශ්නයට ආපහු එන්න. ගොඩක් වෙලාවට, උත්තරේ එතකොට මතක් වෙනවා. ... හෙට ඔයා තනියම නෙවෙයි. O/L ලියන ඔයාගේ ටියුෂන් පන්තියේ යාළුවාටත්, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් 1යි<br>හිත <b>හිස්</b>ද?", "kicker": "\"1\" කමෙන්ට් කරන්න"},
+  {"art": "rain_cloud", "caption": "මතකය <b>හැංගිලා</b>", "kicker": "නැති වෙලා නෑ"},
+  {"art": "glasses", "caption": "බයට <b>ඉඩ</b> එපා", "kicker": "Choke · Sian Beilock"},
+  {"art": "tea", "caption": "පෑන පහළට<br>හුස්ම <b>3</b>ක්", "kicker": "හෙමින්, හෙමින්"},
+  {"art": "steps", "caption": "දන්න ප්‍රශ්නයට<br><b>යන්න</b>", "kicker": "අමාරු එක පස්සට"},
+  {"art": "bulb", "caption": "වචන <b>කීපයක්</b><br>ලියන්න", "kicker": "කොලයේ කෙළවරේ"},
+  {"art": "rain_sun", "caption": "ආපහු <b>එන්න</b>", "kicker": "උත්තරේ මතක් වෙනවා"},
+  {"art": "endcard", "caption": "ටියුෂන් යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"1\" කමෙන්ට් කරන්න"}
+ ]
+}
