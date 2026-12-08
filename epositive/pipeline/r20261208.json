@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-08",
+ "topic": "O/L 9 days to go (exam started today): running out of time in the paper. Cal Newport's How to Become a Straight-A Student: plan your time before writing. Read all questions + marks first, more marks = more minutes, jot a finish time next to each question, skip when stuck and leave space, keep the last 10 minutes to check. Comment '2' ask in scene 1. Share with your closest friend sitting O/L.",
+ "voice": "O/L ඉවර වෙන්න තව දවස් නවයයි. ඊළඟ පේපර් එකේ, වෙලාව මදි වෙයිද කියලා බයද? බයයි නම්, දෙක කියලා කමෙන්ට් කරන්න. ... ගොඩක් දරුවෝ ලකුණු නැති කරගන්නේ, දන්නේ නැති නිසා නෙවෙයි. අන්තිම ප්‍රශ්න ලියන්න වෙලාව ඉවර වෙන නිසා. ... කැල් නිව්පෝර්ට්ගේ, ස්ට්‍රේට් A ස්ටූඩන්ට් පොතේ කියන්නේ, ලියන්න කලින්, වෙලාව බෙදාගන්න කියලයි. ... පේපර් එක ලැබුණම, මුලින්ම හැම ප්‍රශ්නයක්ම කියවලා, ලකුණු බලන්න. ලකුණු වැඩි ප්‍රශ්නයට, වැඩි වෙලාවක් දෙන්න. ... හැම ප්‍රශ්නයක් ළඟම, ඉවර කරන්න ඕනේ වෙලාව, පොඩියට ලියාගන්න. ... එක ප්‍රශ්නයක හිර වුණොත්, ඉඩක් තියලා ඊළඟ එකට යන්න. ඒ ඉඩ පස්සේ පුරවන්න පුළුවන්. ... අන්තිම විනාඩි දහය, උත්තර චෙක් කරන්න තියාගන්න. නම, අංකය, අමතක වුණ කොටස්, එතකොට අල්ලගන්න පුළුවන්. ... O/L ලියන ඔයාගේ ළඟම යාළුවාටත්, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් 9යි<br>වෙලාව <b>මදිද</b>?", "kicker": "\"2\" කමෙන්ට් කරන්න"},
+  {"art": "rain_cloud", "caption": "වෙලාව <b>ඉවරයි</b>", "kicker": "දන්නේ නැති නිසා නෙවෙයි"},
+  {"art": "glasses", "caption": "වෙලාව <b>බෙදන්න</b>", "kicker": "Straight-A Student · Cal Newport"},
+  {"art": "steps", "caption": "ලකුණු <b>බලන්න</b>", "kicker": "වැඩි ලකුණු = වැඩි වෙලාව"},
+  {"art": "notebook_3", "caption": "ඉවර වෙලාව<br><b>ලියන්න</b>", "kicker": "ප්‍රශ්නය ළඟම පොඩියට"},
+  {"art": "bulb", "caption": "හිර වුණොත්<br><b>ඊළඟට</b>", "kicker": "ඉඩක් තියලා යන්න"},
+  {"art": "trophy", "caption": "අන්තිම<br><b>විනාඩි 10</b>", "kicker": "නම · අංකය · චෙක් කරන්න"},
+  {"art": "endcard", "caption": "ළඟම යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"2\" කමෙන්ට් කරන්න"}
+ ]
+}

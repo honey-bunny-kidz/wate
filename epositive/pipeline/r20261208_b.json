@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-08",
+ "topic": "O/L day 1 evening, for parents: the child comes home saying the paper was hard. Siegel & Bryson's The Whole-Brain Child: connect with the feeling first, then redirect. Say 'it was hard, you tried well'; no answer-checking, no comparing with the neighbour's child; then turn to tomorrow: short revision, food, early sleep. Share with your elder sister who has an O/L child; comment 'ඔව්'.",
+ "voice": "අද O/L පළවෙනි දවස ඉවරයි. දරුවා ගෙදර ඇවිත්, පේපර් එක අමාරුයි කිව්වොත්, ඔයා මුලින්ම කියන්නේ මොකක්ද? ... ඇයි ඒක ලිව්වේ නැත්තේ, කියන එක හිතට එනවා. ඒත් ඒ වෙලාවේ, දරුවාගේ හිත තාම විභාග ශාලාවේ. ... ඩැනියෙල් සීගල්ගේ, හෝල් බ්‍රේන් චයිල්ඩ් පොතේ කියන්නේ, මුලින්ම හැඟීමට සම්බන්ධ වෙලා, ඊට පස්සේ විතරක් ඉදිරියට හරවන්න කියලයි. ... ඒ නිසා, අමාරු වුණා නේද, ඔයා හොඳට උත්සාහ කළා, කියලා කියන්න. ඒ ඇති. ... උත්තර ගළපන්න එපා. අල්ලපු ගෙදර දරුවා ලිව්ව දේවල් එක්ක, සසඳන්නත් එපා. ... ඊට පස්සේ, හෙට පේපර් එකට හරවන්න. පොඩි රිවිෂන් එකක්, හොඳ කෑමක්, කලින් නින්දක්. ... ලියපු පේපර් එක වෙනස් කරන්න බෑ. ඒත් ඔයාගේ සන්සුන් ගෙදර, හෙට පේපර් එකට ලොකුම උදව්ව. ... O/L දරුවෙක් ඉන්න, ඔයාගේ අක්කාටත් මේක share කරන්න. එකඟ නම්, ඔව් කියලා කමෙන්ට් කරන්න.",
+ "scenes": [
+  {"art": "heart", "caption": "පේපර් එක<br><b>අමාරුද</b>?", "kicker": "අද රෑ · දෙමාපියන්ට"},
+  {"art": "rain_cloud", "caption": "ප්‍රශ්න <b>පස්සේ</b>", "kicker": "හිත තාම ශාලාවේ"},
+  {"art": "plant", "caption": "මුලින්ම <b>හැඟීම</b>", "kicker": "The Whole-Brain Child · Daniel Siegel"},
+  {"art": "family_tea", "caption": "\"ඔයා <b>උත්සාහ</b><br>කළා\"", "kicker": "ඒ ඇති"},
+  {"art": "phone_off", "caption": "<b>සසඳන්න</b> එපා", "kicker": "උත්තර ගළපන්නත් එපා"},
+  {"art": "lamps_two", "caption": "හෙටට <b>හරවන්න</b>", "kicker": "රිවිෂන් · කෑම · නින්ද"},
+  {"art": "rain_sun", "caption": "සන්සුන් <b>ගෙදර</b>", "kicker": "හෙටට ලොකුම උදව්ව"},
+  {"art": "endcard", "caption": "O/L දරුවෙක් ඉන්න<br>අක්කාට <b>share</b> 🔁", "kicker": "E Positive · \"ඔව්\" කමෙන්ට් කරන්න"}
+ ]
+}
