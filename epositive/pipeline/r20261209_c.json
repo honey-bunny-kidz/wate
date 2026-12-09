@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-09",
+ "topic": "Extra reel, 9 Dec: O/L new dates after the weather postponement. Sinhala/Tamil Language & Literature -> Fri 18 Dec, History -> Sat 19 Dec, English Fri 11 Dec as planned, all other papers unchanged. Stay safe in the rain. Ryan Holiday's The Obstacle Is the Way: turn the obstacle into an opportunity; the two extra days are a gift, revise calmly. Share with a classmate sitting the O/L; follow for daily O/L strength until 19 Dec.",
+ "voice": "O/L දින වෙනස් වුණා! නරක කාලගුණය නිසා, පේපර් දෙකක් කල් දැම්මා. ... සිංහල සහ දෙමළ, භාෂාව හා සාහිත්‍යය, දෙසැම්බර් දහඅට, සිකුරාදා. ... ඉතිහාසය, දෙසැම්බර් දහනවය, සෙනසුරාදා. ... ඉංග්‍රීසි පේපර් එක, සැලසුම් කළ විදියටම, මේ සිකුරාදා, දෙසැම්බර් එකොළහ. අනිත් පේපර් ඔක්කොම, කලින් දවස්වලමයි. ... වැස්සේ පරිස්සමින් ඉන්න. පේපර් දවසට, වෙලාව තියාගෙන ගෙදරින් යන්න. ... රයන් හොලිඩේගේ පොතක කියන්නේ, අපේ පාරට එන බාධාවත්, අවස්ථාවක් කරගන්න පුළුවන් කියලයි. මේ අමතර දවස් දෙක, ඔයාට ලැබුණු තෑග්ගක්. ... මුලින්ම, ඉංග්‍රීසි පේපර් එකට ලෑස්ති වෙන්න. ඊට පස්සේ, කලබල නැතුව, දවසට පොඩි කොටසක්, සිංහලයි ඉතිහාසයයි බලන්න. ... O/L ලියන පන්තියේ යාළුවාටත් මේක share කරන්න. දෙසැම්බර් දහනවය වෙනකම්, දවසටම O/L ශක්තියට, E Positive follow කරන්න.",
+ "scenes": [
+  {"art": "cal_moved", "caption": "O/L දින<br><b>වෙනස්</b> වුණා!", "kicker": "පේපර් 2ක් කල් දැම්මා"},
+  {"art": "cal_18", "caption": "සිංහල / දෙමළ<br><b>දෙසැ 18</b>", "kicker": "භාෂාව හා සාහිත්‍යය · සිකුරාදා"},
+  {"art": "cal_19", "caption": "ඉතිහාසය<br><b>දෙසැ 19</b>", "kicker": "සෙනසුරාදා"},
+  {"art": "cal_11", "caption": "ඉංග්‍රීසි<br><b>දෙසැ 11</b>", "kicker": "සිකුරාදා · සැලසුම් පරිදිම"},
+  {"art": "umbrella", "caption": "වැස්සේ<br><b>පරිස්සමින්</b>", "kicker": "වෙලාව තියාගෙන යන්න"},
+  {"art": "rain_sun", "caption": "බාධාව = <b>අවස්ථාව</b>", "kicker": "The Obstacle Is the Way · Ryan Holiday"},
+  {"art": "steps", "caption": "දවසට <b>පොඩි</b><br>කොටසක්", "kicker": "කලබල නැතුව · සිංහල · ඉතිහාසය"},
+  {"art": "endcard", "caption": "පන්තියේ යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive follow කරන්න · දෙසැ 19 වෙනකම්"}
+ ]
+}

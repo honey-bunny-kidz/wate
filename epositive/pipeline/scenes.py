@@ -578,6 +578,26 @@ def _moon(label, zz=False):
 ART["moon_2am"] = _moon("2:00")
 ART["moon_8"] = _moon("8 h", zz=True)
 
+# Calendar pages (9 Dec 2026: O/L papers moved). _cal_page draws one page; header "DEC".
+def _cal_page(x, y, w, day, fill, ink, cross=False):
+    h = w * 1.1
+    x_mark = (f"<path d='M{x+w*.18} {y+h*.32} L{x+w*.82} {y+h*.92} M{x+w*.82} {y+h*.32} L{x+w*.18} {y+h*.92}' "
+              f"stroke='#C0392B' stroke-width='{w*.07}' stroke-linecap='round'/>") if cross else ""
+    return (f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='{w*.1}' fill='{fill}' stroke='{CREAM}' stroke-width='5'/>"
+            f"<rect x='{x}' y='{y}' width='{w}' height='{h*.24}' rx='{w*.1}' fill='{ink}'/>"
+            f"<text x='{x+w/2}' y='{y+h*.18}' text-anchor='middle' font-family='Noto Sans Sinhala, sans-serif' font-size='{w*.15}' font-weight='800' fill='{CREAM}'>DEC</text>"
+            f"<text x='{x+w/2}' y='{y+h*.80}' text-anchor='middle' font-family='Noto Sans Sinhala, sans-serif' font-size='{w*.48}' font-weight='800' fill='{ink}'>{day}</text>{x_mark}")
+def _cal_one(day):
+    return (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='260' r='235' fill='{SUN}' opacity='.15'/>"
+            + _cal_page(170, 70, 260, day, CREAM, TEAL) + "</svg>")
+ART["cal_moved"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='260' r='240' fill='{SUN}' opacity='.12'/>"
+                    + _cal_page(30, 60, 120, "9", "#BFC9C9", DEEP, True) + _cal_page(30, 270, 120, "10", "#BFC9C9", DEEP, True)
+                    + f"<path d='M190 260 L330 260' stroke='{SUN}' stroke-width='16' stroke-linecap='round'/><path d='M310 225 L360 260 L310 295z' fill='{SUN}'/>"
+                    + _cal_page(400, 60, 150, "18", CREAM, TEAL) + _cal_page(400, 270, 150, "19", CREAM, TEAL) + "</svg>")
+ART["cal_11"] = _cal_one("11")
+ART["cal_18"] = _cal_one("18")
+ART["cal_19"] = _cal_one("19")
+
 def main(script, outdir):
     os.makedirs(outdir, exist_ok=True)
     data = json.load(open(script))
