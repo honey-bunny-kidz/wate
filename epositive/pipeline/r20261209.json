@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-09",
+ "topic": "O/L 8 days to the end: the mind goes blank in the exam hall. Sian Beilock's Choke: pressure and worry crowd out working memory; get the worry out and the memory comes back. Slow breathing (in 4, out 6, three times), brain-dump anything you remember on the rough sheet, start with the easiest question. Comment '8' ask in scene 1. Share with a friend from tuition class.",
+ "voice": "O/L ඉවර වෙන්න තව දවස් අටයි. පේපර් එක බලද්දි, දන්න දේවල් පවා මතක නැති වුණොත් මොකද කරන්නේ? ඔයාටත් එහෙම වෙලා නම්, අට කියලා කමෙන්ට් කරන්න. ... ඒක ඔයාගේ මොළයේ වරදක් නෙවෙයි. බය වැඩි වුණාම, මතකයට ඉඩ අඩු වෙනවා. ... සියන් බෙයිලොක්ගේ, චෝක් පොතේ කියන්නේ, බය එළියට දැම්මම, මොළය ආයෙත් වැඩ කරනවා කියලයි. ... මුලින්ම, හෙමින් හුස්ම ගන්න. හතරට ඇතුළට, හයට එළියට. තුන් පාරක්. ... ඊට පස්සේ, මතක තියෙන ඕනම දෙයක්, රෆ් කොළේ පොඩියට ලියන්න. වචනයක්, සූත්‍රයක්, රූපයක්. ... ලේසිම ප්‍රශ්නයෙන් පටන් ගන්න. එක උත්තරයක් ලිව්වම, අනිත් ඒවා එකින් එක මතක් වෙනවා. ... ඔයා මාස ගණන් පාඩම් කරපු දේවල්, ඔයා ඇතුළෙම තියෙනවා. ඒවා නැති වෙලා නෑ. ... O/L ලියන ටියුෂන් පන්තියේ යාළුවාටත්, මේක share කරන්න.",
+ "scenes": [
+  {"art": "books", "caption": "O/L දවස් 8යි<br>මතක <b>නැතිද</b>?", "kicker": "\"8\" කමෙන්ට් කරන්න"},
+  {"art": "rain_cloud", "caption": "<b>බය</b> නිසයි", "kicker": "මොළයේ වරදක් නෙවෙයි"},
+  {"art": "glasses", "caption": "බය <b>එළියට</b>", "kicker": "Choke · Sian Beilock"},
+  {"art": "heart", "caption": "හෙමින් <b>හුස්ම</b>", "kicker": "4 ඇතුළට · 6 එළියට · 3 පාරක්"},
+  {"art": "notebook_3", "caption": "රෆ් කොළේ<br><b>ලියන්න</b>", "kicker": "වචනයක් · සූත්‍රයක් · රූපයක්"},
+  {"art": "steps", "caption": "<b>ලේසිම</b> එකෙන්", "kicker": "එකින් එක මතක් වෙයි"},
+  {"art": "plant", "caption": "ඔයා <b>ඇතුළෙම</b>", "kicker": "පාඩම් කරපු හැමදේම"},
+  {"art": "endcard", "caption": "ටියුෂන් යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"8\" කමෙන්ට් කරන්න"}
+ ]
+}
