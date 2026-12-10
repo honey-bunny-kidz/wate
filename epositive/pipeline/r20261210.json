@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-10",
+ "topic": "O/L English paper tomorrow (Fri 11 Dec), 9 days to the end (19 Dec). Susan Jeffers' Feel the Fear and Do It Anyway: don't wait for the fear to go, start with it. Three in-the-hall tips: read each question twice and underline key words; short correct sentences beat long wrong ones; never leave a question blank. Comment '9' ask in scene 1. Share with the friend who sits next to you in class.",
+ "voice": "හෙට O/L ඉංග්‍රීසි. ඉංග්‍රීසි කියද්දිම බයක් දැනෙනවද? ඔව් නම්, නවය කියලා කමෙන්ට් කරන්න. ... බය දැනෙන එක සාමාන්‍යයි. ඒක පන්තියේ හැමෝටම දැනෙනවා. ... සූසන් ජෙෆර්ස්ගේ, ෆීල් ද ෆියර් පොතේ කියන්නේ, බය නැති වෙනකම් ඉන්න එපා, බය එක්කම පටන් ගන්න කියලයි. ... පළමුවෙනි දේ, ප්‍රශ්නය දෙපාරක් කියවලා, ප්‍රධාන වචනවලට ඉරක් අඳින්න. ... දෙවෙනි දේ, ලොකු වාක්‍ය ඕනේ නෑ. කෙටි, හරි වාක්‍යයක්, වැරදි දිග වාක්‍යයකට වඩා හොඳයි. ... තුන්වෙනි දේ, එක ප්‍රශ්නයක්වත් හිස්ව තියන්න එපා. පොඩි උත්තරයකටත් ලකුණු තියෙනවා. ... O/L ඉවර වෙන්න තව දවස් නවයයි. ඔයාට පුළුවන්. ... හෙට ඉංග්‍රීසි ලියන, පන්තියේ ළඟින්ම ඉඳගන්න යාළුවාට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "note_cant", "caption": "හෙට <b>English</b><br>බයද?", "kicker": "\"9\" කමෙන්ට් කරන්න"},
+  {"art": "heart", "caption": "බය <b>සාමාන්‍යයි</b>", "kicker": "හැමෝටම දැනෙනවා"},
+  {"art": "glasses", "caption": "බය <b>එක්කම</b><br>පටන් ගන්න", "kicker": "Feel the Fear · Susan Jeffers"},
+  {"art": "books", "caption": "<b>දෙපාරක්</b> කියවන්න", "kicker": "ප්‍රධාන වචනවලට ඉරක්"},
+  {"art": "steps", "caption": "<b>කෙටි</b> වාක්‍ය", "kicker": "කෙටි + හරි > දිග + වැරදි"},
+  {"art": "notebook_3", "caption": "<b>හිස්ව</b> තියන්න එපා", "kicker": "පොඩි උත්තරයටත් ලකුණු"},
+  {"art": "cal_19", "caption": "දවස් <b>9</b>යි", "kicker": "ඔයාට පුළුවන්"},
+  {"art": "endcard", "caption": "ළඟ ඉන්න යාළුවාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · \"9\" කමෙන්ට් කරන්න"}
+ ]
+}

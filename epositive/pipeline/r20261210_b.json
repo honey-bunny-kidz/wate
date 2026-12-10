@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-10",
+ "topic": "O/L for mothers: the exam now runs two more days (to 19 Dec) and children are tired. Daniel Siegel & Tina Payne Bryson's The Whole-Brain Child, 'name it to tame it': when the child says 'I can't', don't rush to correct; name the feeling ('You look tired, scared too, that's normal'), then a hot tea, advice later. Share with a friend who is an O/L mother; comment with a heart.",
+ "voice": "අම්මේ, O/L විභාගය තව දවස් දෙකකින් දික් වුණා. දරුවා මහන්සියි, නේද? ... මට බෑ අම්මේ කියලා දරුවා කිව්වොත්, එහෙම කියන්න එපා කියන්න ඉක්මන් වෙන්න එපා. ... ඩැනියෙල් සීගල්ගේ, හෝල් බ්‍රේන් චයිල්ඩ් පොතේ කියන්නේ, හැඟීමට නමක් දුන්නම, ඒක සන්සුන් වෙනවා කියලයි. ... ඒ නිසා මෙහෙම කියන්න. ඔයාට මහන්සියි වගේ. බයත් ඇති. ඒක සාමාන්‍යයි. ... ඊට පස්සේ, ඔළුව අතගාලා, උණු තේ එකක් දෙන්න. උපදෙස් පස්සේ. ... දවස් නවයක් කියන්නේ දිග කාලයක්. ඒත් හැම රෑම, පොඩි වචනයකින් පටන් ගන්න පුළුවන්. ... අම්මාගේ හඬ සන්සුන් නම්, දරුවාගේ හිතත් සන්සුන් වෙනවා. ... O/L දරුවෙක් ඉන්න, යාළු අම්මා කෙනෙක්ට, මේක share කරන්න. එකඟ නම්, හාට් එකක් දාන්න.",
+ "scenes": [
+  {"art": "rain_cloud", "caption": "අම්මේ<br>දරුවා <b>මහන්සිද</b>?", "kicker": "O/L දරුවන්ගේ අම්මලාට"},
+  {"art": "battery_low", "caption": "\"මට <b>බෑ</b> අම්මේ\"", "kicker": "නිවැරදි කරන්න ඉක්මන් නොවී"},
+  {"art": "bulb", "caption": "හැඟීමට <b>නමක්</b>", "kicker": "The Whole-Brain Child · Daniel Siegel"},
+  {"art": "heart", "caption": "\"<b>මහන්සියි</b> වගේ\"", "kicker": "බයත් ඇති · සාමාන්‍යයි"},
+  {"art": "tea", "caption": "උණු <b>තේ</b> එකක්", "kicker": "උපදෙස් පස්සේ"},
+  {"art": "lamps_two", "caption": "හැම <b>රෑම</b>", "kicker": "පොඩි වචනයකින්"},
+  {"art": "rain_sun", "caption": "සන්සුන් <b>අම්මා</b>", "kicker": "සන්සුන් දරුවා"},
+  {"art": "endcard", "caption": "යාළු අම්මා කෙනෙක්ට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive · හාට් එකක් දාන්න"}
+ ]
+}
