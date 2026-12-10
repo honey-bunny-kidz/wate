@@ -4,7 +4,7 @@ Rotate these. Keep the tone hopeful and practical; no politics, no tragedy detai
 
 | Theme | Why it's trending now | Book pairing | Date hooks |
 | --- | --- | --- | --- |
-| O/L exam courage (study focus, small steps, sleep, calm before the paper) | 2026 O/L exam runs 8–17 Dec; ~6 weeks of revision stress | Dweck *Mindset*, Clear *Atomic Habits*, Tracy *Eat That Frog!* | Countdown posts every week; exam-eve reel 7 Dec |
+| O/L exam courage (study focus, small steps, sleep, calm before the paper) | 2026 O/L exam runs 8–19 Dec (9–10 Dec papers moved to 18–19 Dec for bad weather) | Dweck *Mindset*, Clear *Atomic Habits*, Tracy *Eat That Frog!* | Countdown posts every week; exam-eve reel 7 Dec |
 | Hope at home: skills, side income, believing in your future | 92% of young people surveyed feel they must go abroad; 58% report stress from the economy | Duckworth *Grit*, Covey *7 Habits* | Any weekday |
 | Less scrolling, more living | Sri Lanka ranked 134 of 147 in the World Happiness Report 2026; heavy social media use linked to lower life satisfaction | Achor *Happiness Advantage*, Tolle *The Power of Now* | Weekends |
 | Never give up: Sri Lankan sports heroes | Rumesh Tharanga's javelin wins (Diamond League, Asian Games gold, Sept 2026) | Duckworth *Grit* | Any |
