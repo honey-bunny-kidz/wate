@@ -1,7 +1,7 @@
 # E Positive daily runbook
 
 Facebook page **E Positive** (Buffer channel `6add9b2c2f1f5ed648c4cd68`, org `6adb2e3a79a82670835a5497`, timezone Asia/Colombo).
-Every day (user, 3 Dec 2026 — supersedes 28 Nov): the task runs at **9:43 AM**; **reel A at 10:30 AM** (O/L exam, students; if not scheduled by 10:20, 12:00 noon), **reel B at 6:00 PM** (O/L, different angle/audience), and the next day's image post at **12:00 noon**. Until 17 Dec both reels are O/L-related (see metrics.md "Peak-time review, 3 Dec"). The two reels must have different hooks, art and share targets. Reel files: epositive_reel_YYYYMMDD.mp4 (A) and _b.mp4 (B).
+Every day (user, 11 Dec 2026 — supersedes 3 Dec): the task runs at **9:43 AM**; **reel A at 12:00 noon** (if not scheduled by 11:50, 12:30 PM), **reel B at 6:00 PM**, and the next day's image post at **3:00 PM** (see metrics.md "Time review, 11 Dec"). Until 19 Dec both reels are O/L-related; from 20 Dec follow the Christmas/New Year plan doc. The two reels must have different hooks, art and share targets. Reel files: epositive_reel_YYYYMMDD.mp4 (A) and _b.mp4 (B).
 
 ## Reel & Short rules (user, 2 Nov 2026 — apply to EVERY reel, Short and video)
 1. **Mobile 9:16**: 1080×1920. Keep everything important out of the bottom 20% (y ≥ 1536) and the right 15% (x ≥ 918) where the app's buttons and caption sit. `scenes.py` already lays out inside these zones.

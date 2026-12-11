@@ -149,3 +149,15 @@
 **By time slot (reels):** 10:00 → 43.8k, 25.3k; 10:30 → 6.2k, 29.7k, 1.2k* (partial); 12:00 → 90.3k (O/L) / 257 (29 Nov O/L); 18:00 → 310–1,450. The slot matters less than the angle: the same 10:00–12:00 window gave 1k–90k.
 **By topic:** O/L student reels 196k reach of ~200k. Winners were concrete "what to do in the exam / tonight" techniques with a vivid scene (exam hall first 5 minutes 90k, 2 AM all-nighter 44k, real-exam practice 25–30k). Planning/abstract angles did less (80/20 topics 6k, body-clock 1.2k so far). O/L parent/sibling reels at 18:00 (0.8–1.5k) beat non-O/L 18:00 reels (310–409) by 3–4×. Image posts at 12:00 rose (O/L carousel 1,243) vs 7:30 (14–60).
 **Next week (7–13 Dec, exam week):** keep reel A as an O/L student reel at 10:30 with a concrete in-the-hall or tonight technique (reading the paper, time per question, a blank mind, the paper you found hard, the next paper) and the countdown/"today's paper" hook; reel B at 18:00 O/L for parents/siblings or calm-before-the-next-paper. Keep O/L carousels at 12:00. Keep the one-tap number comment ask (comments now 16–223 per O/L reel).
+
+## Time review, 11 Dec 2026 (Buffer reach, 30 Nov – 9 Dec, posts at least 20 h old)
+| Slot | Format | Posts | Median reach | Best |
+| --- | --- | --- | --- | --- |
+| 7:30 AM | image | 4 | 51 | 68 |
+| 10:00–10:30 AM | reel | 8 | 9,560 | 43,775 (30 Nov); fell to 3,670 / 2,534 on exam days 8–9 Dec |
+| 12:00 noon | reel | 2 | 56,467 | 97,469 (2 Dec) |
+| 12:00 noon | image | 7 | 3,115 | 12,686 (8 Dec, "first paper done") |
+| 6:00 PM | reel | 9 | 1,608 | 96,999 (5 Dec); 46k–97k for O/L parent reels 5–7 Dec, 380–420 for non-O/L topics |
+| 10:29 PM | image | 1 | 2,352 | 111 shares |
+- During exam days students are in the hall in the morning, so the 10:30 AM slot dropped; noon (right after the paper) holds up.
+- New timeline (user, 11 Dec): reel A 12:00 noon, reel B 6:00 PM, image post 3:00 PM (afternoon test: no 2–4 PM data yet). Re-check on Sundays.
