@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-11",
+ "topic": "Parents of O/L students, evening. From How to Talk So Kids Will Listen (Faber & Mazlish): name the feeling before giving advice. Three small things for tonight: ask 'how are you feeling?' instead of 'how many marks?'; a quiet house after 8 PM; never compare with other children. Share with a parent of an O/L child.",
+ "voice": "ගෙදර O/L ලියන දරුවෙක් ඉන්නවද? අද රෑ, ඔයාට කරන්න පුළුවන් ලොකුම උදව්ව, ගොඩක් පොඩි දෙයක්. ... හව් ටු ටෝක් සෝ කිඩ්ස් විල් ලිසන් පොතේ කියනවා, උපදෙස් දෙන්න කලින්, දරුවාගේ හැඟීම නම් කරන්න කියලා. ... ඉතින් පළමුවෙනි දේ, කීයක් ලියුවද කියලා අහන්න එපා. ඔයාට කොහොමද දැනෙන්නේ කියලා අහන්න. ... දෙවෙනි දේ, රෑ අටෙන් පස්සේ, ගෙදර ටීවී සද්දේ අඩු කරලා, නිහඬ පරිසරයක් හදන්න. ... තුන්වෙනි දේ, අල්ලපු ගෙදර ළමයා එක්ක, කවදාවත් සසඳන්න එපා. ඔයාගේ දරුවා, ඔයාගේ දරුවා විතරයි. ... තව දවස් අටයි. ඔයාගේ ආදරය තමයි, දරුවාගේ ලොකුම ශක්තිය. ... O/L දරුවෙක් ඉන්න, තවත් අම්මා කෙනෙක්ට, තාත්තා කෙනෙක්ට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "ගෙදර <b>O/L</b><br>දරුවෙක්?", "kicker": "අද රෑ ලොකුම උදව්ව"},
+  {"art": "heart", "caption": "හැඟීම <b>නම්</b> කරන්න", "kicker": "How to Talk So Kids Will Listen"},
+  {"art": "tea", "caption": "<b>කොහොමද</b> දැනෙන්නේ?", "kicker": "\"කීයක් ලියුවද?\" වෙනුවට"},
+  {"art": "lamp_one", "caption": "රෑ 8න් පස්සේ<br><b>නිහඬ</b> ගෙදරක්", "kicker": "ටීවී සද්දේ අඩු කරන්න"},
+  {"art": "trees", "caption": "<b>සසඳන්න</b> එපා", "kicker": "ඔයාගේ දරුවා අද්විතීයයි"},
+  {"art": "cal_19", "caption": "ආදරය = <b>ශක්තිය</b>", "kicker": "තව දවස් 8යි"},
+  {"art": "endcard", "caption": "O/L දෙමාපියෙක්ට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive follow කරන්න"}
+ ]
+}
