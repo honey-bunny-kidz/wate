@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-12",
+ "topic": "Older brothers and sisters of O/L students, evening. Small acts of kindness lift both people (Sonja Lyubomirsky, The How of Happiness). Three small things tonight: make a cup of tea for them, keep the noise down, leave a note that says you're proud. Share with an older sibling.",
+ "voice": "ගෙදර නංගි කෙනෙක්, මල්ලි කෙනෙක් O/L ලියනවද? අක්කේ, අයියේ, මේක ඔයාට. ... සොන්යා ලියුබොමර්ස්කිගේ, ද හව් ඔෆ් හැපිනස් පොතේ කියනවා, පොඩි කරුණාවක්, දෙන කෙනාවයි ලබන කෙනාවයි, දෙන්නම සතුටු කරනවා කියලා. ... ඉතින් අද රෑ, එයාට පාඩම් කරන වෙලාවේ, උණු තේ එකක් හදලා දෙන්න. ... ගේම්, ෆෝන් වීඩියෝ සද්දේ, ටිකක් අඩු කරන්න. ... පොත ළඟ, පොඩි කොළයක් තියන්න. මට ඔයා ගැන ආඩම්බරයි කියලා. ... තව දවස් හතයි. ඔයාගේ පොඩි උදව්ව, එයාට ලොකු ශක්තියක්. ... O/L ලියන කෙනෙක් ඉන්න, තවත් අක්කා කෙනෙක්ට, අයියා කෙනෙක්ට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "<b>අක්කේ, අයියේ</b><br>මේක ඔයාට", "kicker": "ගෙදර O/L නංගි, මල්ලි?"},
+  {"art": "heart", "caption": "පොඩි <b>කරුණාවක්</b>", "kicker": "The How of Happiness · Sonja Lyubomirsky"},
+  {"art": "tea", "caption": "උණු <b>තේ</b> එකක්", "kicker": "පාඩම් කරන වෙලාවේ"},
+  {"art": "phone_off", "caption": "සද්දේ <b>අඩු</b> කරන්න", "kicker": "ගේම්, වීඩියෝ ටිකක් නවත්වන්න"},
+  {"art": "note_yet", "caption": "\"මට ඔයා ගැන<br><b>ආඩම්බරයි</b>\"", "kicker": "පොත ළඟ පොඩි කොළයක්"},
+  {"art": "cal_19", "caption": "පොඩි උදව්ව =<br><b>ලොකු ශක්තිය</b>", "kicker": "තව දවස් 7යි"},
+  {"art": "endcard", "caption": "අක්කා, අයියාට<br><b>share</b> කරන්න 🔁", "kicker": "E Positive follow කරන්න"}
+ ]
+}

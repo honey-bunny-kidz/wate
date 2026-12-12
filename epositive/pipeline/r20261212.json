@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-12",
+ "topic": "O/L weekend, 7 days to the end (19 Dec). Brian Tracy's Eat That Frog: do the hardest task first. This weekend: pick the hardest topic for next week's papers, study it first in the morning while the mind is fresh, then lighter revision, then rest. Comment the frog subject. Share with a friend sitting the O/L; follow E Positive.",
+ "voice": "O/L ඉවර වෙන්න තව දවස් හතයි. මේ සති අන්තය, ඔයාගේ රහස් ආයුධය වෙන්න පුළුවන්. ... බ්‍රයන් ට්‍රේසිගේ, ඊට් දැට් ෆ්‍රොග් පොතේ කියනවා, දවසේ අමාරුම වැඩේ, මුලින්ම කරන්න කියලා. ඒක තමයි ඔයාගේ ගෙම්බා. ... ඉතින් ලබන සතියේ පේපර් වලින්, ඔයාට අමාරුම පාඩම තෝරගන්න. ... හෙට උදේ, හිත අලුත් වෙලාවේ, ඒ අමාරු පාඩම මුලින්ම කරන්න. ... ඊට පස්සේ, ලේසි පාඩම් ටිකක් බලලා, හොඳට විවේක ගන්න. ... අමාරු දේ ඉවර කළාම, ඉතුරු දවස ලේසි වෙනවා. ඔයාට පුළුවන්. ... ඔයාගේ ගෙම්බා මොකක්ද කියලා කමෙන්ට් කරන්න. O/L ලියන යාළුවාට share කරලා, E Positive follow කරන්න.",
+ "scenes": [
+  {"art": "cal_19", "caption": "O/L ඉවර වෙන්න<br>දවස් <b>7</b>යි", "kicker": "සති අන්තය = රහස් ආයුධය"},
+  {"art": "frog", "caption": "අමාරුම දේ<br><b>මුලින්ම</b> 🐸", "kicker": "Eat That Frog · Brian Tracy"},
+  {"art": "books", "caption": "අමාරුම <b>පාඩම</b><br>තෝරගන්න", "kicker": "ලබන සතියේ පේපර් වලින්"},
+  {"art": "alarm", "caption": "හෙට <b>උදේ</b><br>ඒක මුලින්ම", "kicker": "හිත අලුත් වෙලාවේ"},
+  {"art": "tea", "caption": "ලේසි පාඩම්,<br>පස්සේ <b>විවේකය</b>", "kicker": "ශක්තිය ඉතුරු කරගන්න"},
+  {"art": "trophy", "caption": "ඔයාට <b>පුළුවන්</b>", "kicker": "අමාරු දේ ඉවරයි = දවස ලේසියි"},
+  {"art": "endcard", "caption": "ඔයාගේ ගෙම්බා?<br><b>කමෙන්ට්</b> කරන්න 👇", "kicker": "Share + E Positive follow කරන්න"}
+ ]
+}
