@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-13",
+ "topic": "O/L final week, 6 days to the end (19 Dec). Atul Gawande's The Checklist Manifesto: even experts forget small things, so they use a short checklist. Tonight before the next paper: write a small list (admission card, ID, two pens, water bottle), pack the bag tonight, leave it by the door, sleep on time. Morning with no rush = all energy for the paper. Comment 'ඔව්' if your bag is ready; share with a classmate.",
+ "voice": "O/L ඉවර වෙන්න තව දවස් හයයි. ඊළඟ පේපර් එකට කලින් රෑ, මේ පොඩි දේ කරන්න. ... අතුල් ගවාන්ඩේගේ, ද චෙක්ලිස්ට් මැනිෆෙස්ටෝ පොතේ කියනවා, දක්ෂම අයත් පොඩි දේවල් අමතක කරනවා, ඒ නිසා ලැයිස්තුවක් පාවිච්චි කරනවා කියලා. ... ඉතින් අද රෑ, පොඩි කොළයක ලැයිස්තුවක් ලියන්න. ... ඇඩ්මිෂන් කාඩ් එක, හැඳුනුම්පත, පෑන් දෙකක්, වතුර බෝතලය. ... බෑග් එක අදම පැක් කරලා, දොර ළඟ තියලා, වෙලාවට නිදාගන්න. ... එතකොට උදේ කලබල නෑ. ඔයාගේ ඔක්කොම ශක්තිය, පේපර් එකට. ... බෑග් එක ලෑස්තිනම්, ඔව් කියලා කමෙන්ට් කරන්න. පන්තියේ යාළුවෙක්ට share කරලා, එයාටත් මතක් කරන්න.",
+ "scenes": [
+  {"art": "cal_19", "caption": "O/L ඉවර වෙන්න<br>දවස් <b>6</b>යි", "kicker": "ඊළඟ පේපර් එකට කලින් රෑ"},
+  {"art": "glasses", "caption": "දක්ෂයොත්<br><b>අමතක</b> කරනවා", "kicker": "The Checklist Manifesto · Atul Gawande"},
+  {"art": "notebook_3", "caption": "පොඩි<br><b>ලැයිස්තුවක්</b>", "kicker": "අද රෑ ලියන්න"},
+  {"art": "books", "caption": "කාඩ්, ID,<br><b>පෑන් 2</b>, වතුර", "kicker": "ඇඩ්මිෂන් කාඩ් + හැඳුනුම්පත"},
+  {"art": "moon_8", "caption": "බෑග් එක<br><b>අදම</b>", "kicker": "දොර ළඟ තියලා නිදාගන්න"},
+  {"art": "battery_full", "caption": "උදේ<br><b>කලබල නෑ</b>", "kicker": "ඔක්කොම ශක්තිය පේපර් එකට"},
+  {"art": "endcard", "caption": "බෑග් ලෑස්තිද?<br><b>\"ඔව්\"</b> කමෙන්ට්", "kicker": "පන්තියේ යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-13",
+ "topic": "Parents of O/L students, evening, final week. Daniel Siegel & Tina Payne Bryson, The Whole-Brain Child: 'name it to tame it' — naming a fear helps it settle. Don't say 'don't be scared'; ask what feels scary today, listen without interrupting, then say it's normal and we're with you. A calm voice is strength. Share with a father of an O/L student.",
+ "voice": "අම්මේ, තාත්තේ, O/L ලියන දරුවා අද රෑ බයෙන්ද? මේක ඔයාලට. ... ඩැනියෙල් සීගල්ගේ, ද හෝල් බ්‍රේන් චයිල්ඩ් පොතේ කියනවා, බය හැඟීමට නමක් දුන්නම, ඒක ටිකක් නිවෙනවා කියලා. ... ඉතින්, බය වෙන්න එපා කියලා විතරක් කියන්න එපා. ... අහන්න, අද ඔයාට මොකක්ද බය හිතෙන්නේ කියලා. ... එයා කියනකන්, බාධා නොකර අහන් ඉන්න. ඊට පස්සේ කියන්න, ඒක සාමාන්‍යයි, අපි ඔයා එක්ක ඉන්නවා කියලා. ... තව ඉතුරු පේපර් ටිකයි. ඔයාගේ නිවුණු කටහඬ, එයාට ලොකු ශක්තියක්. ... මේක, O/L ලියන දරුවෙක් ඉන්න තාත්තා කෙනෙක්ට share කරන්න. E Positive follow කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "අම්මේ, තාත්තේ<br><b>මේක ඔයාලට</b>", "kicker": "O/L දරුවා අද රෑ බයෙන්ද?"},
+  {"art": "heart", "caption": "බයට<br><b>නමක්</b> දෙන්න", "kicker": "The Whole-Brain Child · Daniel Siegel"},
+  {"art": "ice", "caption": "\"බය වෙන්න එපා\"<br><b>විතරක් නෙවෙයි</b>", "kicker": "ඒකෙන් බය යන්නේ නෑ"},
+  {"art": "tea", "caption": "<b>අහන්න</b>", "kicker": "\"අද මොකක්ද බය හිතෙන්නේ?\""},
+  {"art": "umbrella", "caption": "\"අපි ඔයා<br><b>එක්ක</b>\"", "kicker": "බාධා නොකර අහන් ඉන්න"},
+  {"art": "ice_melt", "caption": "නිවුණු කටහඬ =<br><b>ශක්තිය</b>", "kicker": "ඉතුරු පේපර් ටිකයි"},
+  {"art": "endcard", "caption": "<b>තාත්තාට</b><br>share කරන්න 🔁", "kicker": "E Positive follow කරන්න"}
+ ]
+}
