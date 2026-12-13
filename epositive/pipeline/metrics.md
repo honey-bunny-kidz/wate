@@ -161,3 +161,38 @@
 | 10:29 PM | image | 1 | 2,352 | 111 shares |
 - During exam days students are in the hall in the morning, so the 10:30 AM slot dropped; noon (right after the paper) holds up.
 - New timeline (user, 11 Dec): reel A 12:00 noon, reel B 6:00 PM, image post 3:00 PM (afternoon test: no 2–4 PM data yet). Re-check on Sundays.
+
+## Weekly review, Sun 13 Dec 2026 (Buffer reach, posts 6–12 Dec, metrics as of 13 Dec ~10 AM; 12 Dec numbers partial)
+| Week ending | Posts | Reach | Reactions | Comments | Shares | Best post (format, topic) | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 14 reels, 8 image posts (Buffer) | ~261k | 6,625 | 880 | 613 | Reel 6 Dec 18:00 "ගෙදර O/L ළමයෙක් ඉන්නවද?" (parents): 50,603 reach, 1,739 reactions, 266 comments, 138 shares | Eve-of-exam / eve-of-paper reels won (6 Dec parents 50.6k, 7 Dec gate-words parents 47.1k, 10 Dec English-eve students 45.4k). Mid-exam general tips fell to 2.6–7.5k. |
+
+### Per post, 6–12 Dec
+| Date | Post | Format / time | Reach | React | Comm | Shares |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12-06 | O/L 2 days, find the admission card | reel 12:00 | 15,554 | 453 | 12 | 22 |
+| 12-06 | O/L 2 days, wishes | single 12:00 | 10,690 | 133 | 104 | 2 |
+| 12-06 | Parents: biggest gift for the next 10 days | reel 18:00 | 50,603 | 1,739 | 266 | 138 |
+| 12-06 | ~5 lakh children sit O/L from 8 Dec | single 22:29 | 2,490 | 88 | 30 | 111 |
+| 12-07 | O/L tomorrow, blank mind | reel 10:30 | 12,842 | 216 | 12 | 15 |
+| 12-07 | O/L tomorrow, 3 things tonight | carousel 12:00 | 8,030 | 78 | 5 | 10 |
+| 12-07 | Parents: last words at the gate | reel 18:00 | 47,102 | 1,520 | 122 | 203 |
+| 12-08 | O/L 9 days, not enough time in the paper | reel 10:30 | 3,769 | 25 | 1 | 2 |
+| 12-08 | First day done | single 12:00 | 13,136 | 104 | 26 | 23 |
+| 12-08 | Parents: "the paper was hard" | reel 18:00 | 7,504 | 165 | 8 | 4 |
+| 12-09 | O/L 8 days, blank mind | reel 10:30 | 2,621 | 37 | 3 | 0 |
+| 12-09 | O/L new dates | carousel 11:42 | 736 | 4 | 0 | 2 |
+| 12-09 | Energy between papers 25+5 | carousel 12:00 | 340 | 6 | 0 | 0 |
+| 12-09 | Fathers: "proud of you" | reel 18:00 | 7,549 | 150 | 5 | 14 |
+| 12-10 | English tomorrow, start with the fear | reel 10:30 | 45,444 | 1,337 | 270 | 23 |
+| 12-10 | 9 days, a hard paper | single 12:00 | 456 | 3 | 0 | 1 |
+| 12-10 | Mothers: "I can't" | reel 18:00 | 4,126 | 68 | 3 | 2 |
+| 12-11 | After the paper, 3 things | carousel 13:58 | 478 | 3 | 1 | 0 |
+| 12-11 | 8 days, every paper done counts | reel 19:40 | 5,871 | 119 | 6 | 4 |
+| 12-11 | Parents: instead of "how many did you write?" | reel 21:00 | 17,622 | 329 | 4 | 32 |
+| 12-12 | 7 days, Eat That Frog | reel 14:55 | 3,761 | 39 | 1 | 4 |
+| 12-12 | Older siblings, kindness | reel 18:00 | 585* | 9 | 1 | 1 |
+
+**By time slot:** no clean noon reel since the 11 Dec timeline (11 Dec reel A slipped to 19:40, 12 Dec to 14:55); 12:00 reel 6 Dec 15.6k. 10:30 reels: 45k only on the English eve (10 Dec, no paper that morning), 2.6–3.8k on exam mornings (confirms the 11 Dec move to noon). 18:00 reels: 50.6k / 47.1k before and on the exam eve, then 7.5k, 7.5k, 4.1k, 0.6k* during exam week. 21:00 parents reel 17.6k (11 Dec) beat that week's 18:00 reels. 3:00 PM image slot: first data comes from the 13 Dec card. Noon image posts dropped from 8–13k (6–8 Dec) to 0.3–0.5k (9–11 Dec).
+**By topic:** the "eve of a specific paper" angle is the winner for students and parents (45–51k). Generic mid-exam advice (blank mind, time, frog) stays at 2.6–7.5k. Reach is drifting down as exam week goes on.
+**Next week (13–19 Dec, last O/L week + finish):** reel A at noon with the hook tied to the NEXT specific paper ("හෙට <subject>"), not a general tip; reel B at 18:00 for parents on the eve of a paper; test a parents reel at 21:00 once (17.6k on 11 Dec). Plan the 18 Dec (Sinhala) and 19 Dec (History, last paper) eves and an "O/L ඉවරයි 🎉" reel for 19 Dec noon. Keep the 3 PM image test and compare on 20 Dec.
