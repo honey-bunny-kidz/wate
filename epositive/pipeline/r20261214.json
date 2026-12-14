@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-14",
+ "topic": "O/L final week, 5 days to the end (19 Dec). James Clear's Atomic Habits: missing once is an accident, missing twice starts a pattern ('never miss twice'). One hard paper is one day, not a failure; dwelling on it spoils the next paper. Tonight: close the last question paper and put it away, start one lesson for the next paper. Comment 'ඔව්'; share with a tuition classmate.",
+ "voice": "O/L ඉවර වෙන්න තව දවස් පහයි. ගිය පේපර් එක හොඳ නැද්ද? මේක අහන්න. ... ජේම්ස් ක්ලියර්ගේ, ඇටොමික් හැබිට්ස් පොතේ කියනවා, එක පාරක් වැරදුණාට කමක් නෑ, දෙපාරක් වරද්දගන්න එපා කියලා. ... එක පේපර් එකක් අමාරු වුණා කියලා, ඔයා අසාර්ථක නෑ. ඒක එක දවසක් විතරයි. ... ඒත් ඒ ගැනම හිත හිතා හිටියොත්, ඊළඟ පේපර් එකත් නරක් වෙනවා. ... ඉතින් අද, ගිය පේපර් එකේ ප්‍රශ්න පත්‍රය වහලා, පැත්තකින් තියන්න. ... ඊළඟ පේපර් එකේ, එක පාඩමක් විතරක් අරන්, අදම පටන් ගන්න. ... ඉතුරු පේපර් ටිකයි. හැම එකක්ම, අලුත් පටන් ගැනීමක්. ... අලුතෙන් පටන් ගන්න ලෑස්තිනම්, ඔව් කියලා කමෙන්ට් කරන්න. ටියුෂන් පන්තියේ යාළුවෙක්ට share කරලා, එයාටත් ශක්තියක් දෙන්න.",
+ "scenes": [
+  {"art": "rain_cloud", "caption": "O/L ඉවර වෙන්න<br>දවස් <b>5</b>යි", "kicker": "ගිය පේපර් එක හොඳ නැද්ද?"},
+  {"art": "steps", "caption": "එක පාරක් ok,<br><b>දෙපාරක්</b> එපා", "kicker": "Atomic Habits · James Clear"},
+  {"art": "paddy", "caption": "අමාරු පේපර්<br><b>එක දවසයි</b>", "kicker": "ඔයා අසාර්ථක නෑ"},
+  {"art": "circles", "caption": "හිත හිතා<br><b>ඉන්න එපා</b>", "kicker": "ඊළඟ පේපර් එක රකින්න"},
+  {"art": "books", "caption": "ගිය පේපර් එක<br><b>වහන්න</b>", "kicker": "ප්‍රශ්න පත්‍රය පැත්තකින් තියන්න"},
+  {"art": "bird_one", "caption": "<b>එක</b> පාඩමක්,<br>අදම", "kicker": "ඊළඟ පේපර් එකට"},
+  {"art": "rain_sun", "caption": "හැම පේපර් එකක්ම<br><b>අලුත්</b> පටන්ගැනීමක්", "kicker": "ඉතුරු පේපර් ටිකයි"},
+  {"art": "endcard", "caption": "ලෑස්තිද?<br><b>\"ඔව්\"</b> කමෙන්ට්", "kicker": "ටියුෂන් පන්තියේ යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}

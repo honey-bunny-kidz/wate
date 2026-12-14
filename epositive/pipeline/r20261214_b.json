@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-14",
+ "topic": "Parents of O/L students, evening, final week (5 days left). Brené Brown, The Gifts of Imperfection: comparing ourselves with others drains joy and creativity. Don't compare the child with the neighbour's child or a cousin; the only race is with who they were yesterday. Tonight: say no other child's name; say 'you're trying your best in your own way, that's enough for us'. Share with an aunt or uncle of an O/L student; react with a heart.",
+ "voice": "අම්මේ, තාත්තේ, අල්ලපු ගෙදර ළමයා ගැන කතා කරන්න කලින්, මේක අහන්න. ... බ්‍රෙනේ බ්‍රවුන්ගේ, ද ගිෆ්ට්ස් ඔෆ් ඉම්පර්ෆෙක්ෂන් පොතේ කියනවා, අනුන් එක්ක සසඳන්න සසඳන්න, සතුට අඩු වෙනවා කියලා. ... අර ළමයා පේපර් එක හොඳට කළා කියලා ඇහුවම, ඔයාගේ දරුවාගේ හිත තවත් බර වෙනවා. ... එයා තරග කරන්න ඕනේ, වෙන කාත් එක්කවත් නෙවෙයි. ඊයේ හිටපු තමන් එක්ක විතරයි. ... ඉතින් අද රෑ, වෙන කිසිම ළමයෙක්ගේ නමක් කියන්න එපා. ... ඒ වෙනුවට කියන්න, ඔයා ඔයාගේ විදියට හොඳට උත්සාහ කරනවා, අපිට ඒ ඇති කියලා. ... තව දවස් පහයි. දරුවාට ඕනේ තරගයක් නෙවෙයි, ඔයාගේ පිටුබලය. ... එකඟ නම් හදවතක් දාන්න. O/L ලියන දරුවෙක් ඉන්න නැන්දා කෙනෙක්ට, මාමා කෙනෙක්ට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "අල්ලපු ගෙදර<br><b>ළමයා</b>?", "kicker": "O/L දරුවන්ගේ අම්මලා තාත්තලාට"},
+  {"art": "trees", "caption": "සැසඳීම<br><b>සතුට</b> අඩු කරයි", "kicker": "The Gifts of Imperfection · Brené Brown"},
+  {"art": "battery_low", "caption": "හිත තවත්<br><b>බර</b> වෙනවා", "kicker": "\"අර ළමයා හොඳට කළා\""},
+  {"art": "plant", "caption": "තරගය<br><b>ඊයේ</b> තමන් එක්ක", "kicker": "වෙන කාත් එක්කවත් නෙවෙයි"},
+  {"art": "lamps_two", "caption": "අද රෑ<br><b>නම්</b> කියන්න එපා", "kicker": "වෙන ළමයෙක්ගේ නමක්"},
+  {"art": "umbrella", "caption": "\"අපිට<br><b>ඒ ඇති</b>\"", "kicker": "ඔයාගේ විදියට, හොඳට උත්සාහ කරනවා"},
+  {"art": "heart", "caption": "තරගයක් නෙවෙයි,<br><b>පිටුබලය</b>", "kicker": "තව දවස් 5යි"},
+  {"art": "endcard", "caption": "එකඟද?<br><b>❤</b> දාන්න", "kicker": "O/L දරුවෙක් ඉන්න නැන්දාට, මාමාට share කරන්න 🔁"}
+ ]
+}

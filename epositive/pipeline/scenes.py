@@ -101,6 +101,11 @@ ART = {
   <rect x='245' y='370' width='110' height='26' rx='8' fill='{CREAM}'/><rect x='255' y='402' width='90' height='26' rx='8' fill='{CREAM}'/><rect x='275' y='434' width='50' height='20' rx='8' fill='{CREAM}'/>
   <text x='300' y='280' font-family='Poppins' font-weight='800' font-size='120' fill='{DEEP}' text-anchor='middle'>?</text>
  </svg>""",
+ "sunrise": f"""<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='330' r='230' fill='{SUN}' opacity='.12'/>
+  <g stroke='{SUN}' stroke-width='12' stroke-linecap='round'><line x1='300' y1='90' x2='300' y2='150'/><line x1='150' y1='160' x2='190' y2='200'/><line x1='450' y1='160' x2='410' y2='200'/><line x1='80' y1='300' x2='140' y2='300'/><line x1='520' y1='300' x2='460' y2='300'/></g>
+  <path d='M150 380 a150 150 0 0 1 300 0z' fill='{SUN}'/>
+  <rect x='40' y='378' width='520' height='14' rx='7' fill='#F7D9A0'/>
+  <path d='M40 420 q130 -40 260 0 t260 0 v80 h-520z' fill='#3FAE6B'/><path d='M40 455 q130 -30 260 0 t260 0 v45 h-520z' fill='#2E8A55'/></svg>""",
  "rain_sun": f"""<svg viewBox='0 0 600 520' width='760'><circle cx='390' cy='170' r='90' fill='{SUN}'/>
   <g fill='#E8F1F5'><circle cx='230' cy='220' r='70'/><circle cx='310' cy='200' r='85'/><circle cx='390' cy='240' r='60'/><rect x='170' y='220' width='280' height='70' rx='35'/></g>
   <g stroke='#5EC4E8' stroke-width='9' stroke-linecap='round'><line x1='210' y1='320' x2='195' y2='360'/><line x1='270' y1='320' x2='255' y2='360'/><line x1='330' y1='320' x2='315' y2='360'/><line x1='390' y1='320' x2='375' y2='360'/></g>

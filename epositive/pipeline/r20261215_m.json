@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-15",
+ "topic": "Morning reel 7:00 AM (everyone). Hal Elrod, The Miracle Morning: the way you start the morning shapes the whole day. If the phone is the first thing we touch, other people's problems take our morning. One tiny action today: before touching the phone, look outside and take three slow breaths. Share with a friend who leaves early for work.",
+ "voice": "අද උදේ මේක හිතන්න. ෆෝන් එක අල්ලන්න කලින්, එක විනාඩියක්. ... හැල් එල්රොඩ්ගේ, ද මිරකල් මෝනිං පොතේ කියනවා, උදේ පටන් ගන්න විදිය, මුළු දවසම හදනවා කියලා. ... ඇහැරුණු ගමන් ෆෝන් එකට ගියොත්, අනුන්ගේ ප්‍රශ්න අපේ උදේ අරගන්නවා. ... ඉතින් අද, ෆෝන් එකට කලින්, එළියට බලලා, හුස්ම තුනක් හෙමින් ගන්න. ... ඒ එක විනාඩිය, ඔයාගේ දවස ඔයාගේ අතට දෙනවා. ... උදේම වැඩට යන යාළුවෙක්ට මේක share කරන්න. හැමදාම උදේ හතට, E Positive.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>මේක</b> හිතන්න", "kicker": "ෆෝන් එකට කලින්, එක විනාඩියක්"},
+  {"art": "bulb", "caption": "උදේ හදනවා<br><b>මුළු දවසම</b>", "kicker": "The Miracle Morning · Hal Elrod"},
+  {"art": "phone_90", "caption": "ෆෝන් එක<br><b>උදේ</b> අරගන්නවා", "kicker": "අනුන්ගේ ප්‍රශ්න මුලින්ම"},
+  {"art": "tea", "caption": "හුස්ම <b>3</b>ක්,<br>හෙමින්", "kicker": "අද පොඩි වැඩේ: එළියට බලලා"},
+  {"art": "battery_full", "caption": "දවස<br><b>ඔයාගේ අතට</b>", "kicker": "එක විනාඩියයි"},
+  {"art": "endcard", "caption": "හැමදාම උදේ<br><b>7ට</b> E Positive", "kicker": "උදේම වැඩට යන යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}
