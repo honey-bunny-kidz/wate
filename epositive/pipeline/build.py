@@ -159,7 +159,7 @@ inputs += ["-i", f"{out}/voice.wav", "-i", f"{out}/music.wav"]
 filt.append(f"[{na}:a]aresample=48000,apad=whole_dur={total:.3f},volume=1.6[va];[{na+1}:a]aresample=48000[ma];[va][ma]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.5[a]")
 cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt),
        "-map", f"[{prev}]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS),
-       "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", dst]
+       "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-ac", "2", "-t", f"{total:.3f}", "-movflags", "+faststart", dst]
 subprocess.run(cmd, check=True)
 print("ok", round(total, 2), [round(d, 2) for d in durs], f"{len(cues)} captions")
 if not 15 <= total <= 90:
