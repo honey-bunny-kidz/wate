@@ -1,0 +1,8 @@
+# Daily money post (9:00 PM) – log
+User request 15 Dec 2026: a daily post on how to make money and become rich, at the highest-reach time.
+Time chosen 15 Dec from metrics.md: evening is when adults are free. 21:00 parents reel 17,622 reach (11 Dec) beat that week's 18:00 reels; 22:29 single image 2,490 reach and 111 shares (6 Dec); 3 PM images only 199–713 (13–14 Dec); 7:30 AM images ~50. So 9:00 PM. Re-check each Sunday against 8:30 PM / 9:30 PM.
+Rules: general money habits from well-known English books, retold in our words with Sri Lankan rupee examples. No stock, crypto, scheme or product picks, no promised returns, no "get rich quick". One habit + one comment question + one share line.
+
+| Date | Book | Idea | Art/theme | Buffer id |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 | The Richest Man in Babylon | Pay yourself first: 1 of every 10 rupees saved on payday | coins_10 / mint | 6b20f07da5cb3e7f610ff0fd |
