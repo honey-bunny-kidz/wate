@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-15",
+ "topic": "Reel B 18:00, parents, the night before O/L Science (two papers tomorrow). Siegel & Bryson, The Whole-Brain Child: 'name it to tame it' - when a child's fear is named and accepted, it calms; 'don't be scared' doesn't work. Tonight: no quizzing, no marks talk; warm meal, early sleep; prepare lunch box and water bottle for the long day. Comment: a heart for your child. Share with the child's other parent.",
+ "voice": "අම්මේ, තාත්තේ, හෙට දරුවාට සයන්ස් පේපර් දෙකක්. අද රෑ ගෙදර කොහොමද? ... දරුවා බයයි කියද්දී, අපි ඉක්මනට කියනවා, බය වෙන්න එපා කියලා. ඒත් ඒකෙන් බය අඩු වෙන්නේ නෑ. ... ඩැනියෙල් සීගල්ගේ, ද හෝල් බ්‍රේන් චයිල්ඩ් පොතේ කියනවා, හැඟීමට නමක් දුන්නම, හිත සන්සුන් වෙනවා කියලා. ... ඉතින් කියන්න, හෙට ගැන ටිකක් බයයි නේද, ඒක සාමාන්‍යයි, මමත් ඔයා ළඟ ඉන්නවා. ... අද රෑට, ප්‍රශ්න අහන්න එපා, ලකුණු ගැන කතා කරන්න එපා. උණුසුම් කෑමක් දීලා, ඉක්මනට නිදාගන්න උදව් කරන්න. ... හෙට දවස දිගයි. දවල් කෑම පාර්සලයයි, වතුර බෝතලයයි, අදම ලෑස්ති කරලා තියන්න. ... ඔයා ළඟ ඉන්න එකම, දරුවාට ලොකුම ශක්තිය. ... ඔයාගේ දරුවාට ජය පතලා, හාට් එකක් දාන්න. දරුවාගේ අනිත් දෙමව්පියාට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "හෙට සයන්ස්<br><b>දෙකක්</b>", "kicker": "අද රෑ ගෙදර කොහොමද?"},
+  {"art": "rain_cloud", "caption": "\"බය වෙන්න<br><b>එපා</b>\"?", "kicker": "ඒකෙන් බය අඩු වෙන්නේ නෑ"},
+  {"art": "bulb", "caption": "හැඟීමට<br><b>නමක්</b> දෙන්න", "kicker": "The Whole-Brain Child · Siegel & Bryson"},
+  {"art": "heart", "caption": "\"ටිකක් බයයි<br><b>නේද?</b>\"", "kicker": "ඒක සාමාන්‍යයි, මම ළඟ ඉන්නවා"},
+  {"art": "moon_8", "caption": "අද රෑ<br><b>ප්‍රශ්න එපා</b>", "kicker": "උණුසුම් කෑම, ඉක්මන් නින්ද"},
+  {"art": "tea", "caption": "හෙට දවස<br><b>දිගයි</b>", "kicker": "කෑම පාර්සලය, වතුර බෝතලය අදම"},
+  {"art": "umbrella", "caption": "ඔයා ළඟ ඉන්න එක<br><b>ලොකුම</b> ශක්තිය", "kicker": "හෙට පත්‍ර දෙකටම"},
+  {"art": "endcard", "caption": "ජය පතලා<br><b>හාට්</b> එකක්", "kicker": "දරුවාගේ අනිත් දෙමව්පියාට share කරන්න 🔁"}
+ ]
+}

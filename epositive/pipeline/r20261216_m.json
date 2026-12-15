@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-16",
+ "topic": "Morning reel 7:00 AM (everyone). Shawn Achor, The Happiness Advantage: people who send a short thank-you message to someone every day grow happier and closer to others. Tiny action today: send two words to someone who helped you - 'thank you, because of you'. Share with the person you plan to message.",
+ "voice": "අද උදේ, එක මැසේජ් එකක් යවමු. ... ෂෝන් ඇකර්ගේ, ද හැපිනස් ඇඩ්වාන්ටේජ් පොතේ කියනවා, හැමදාම එක කෙනෙක්ට ස්තූතියක් කියන අය, වැඩිපුර සතුටින් ඉන්නවා කියලා. ... ඔයාට උදව් කරපු කෙනෙක් මතක් කරන්න. ගුරුවරයෙක්, යාළුවෙක්, අම්මා. ... අද පොඩි වැඩේ, එයාට වචන කිහිපයක් යවන්න. ස්තූතියි, ඔයා නිසා. ... ඒ එක මැසේජ් එක, දෙන්නගේම දවස ලස්සන කරනවා. ... අද මැසේජ් කරන්න හිතන කෙනාටම, මේක share කරන්න. හැමදාම උදේ හතට, E Positive.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>එක</b> මැසේජ් එකක්", "kicker": "සුබ උදෑසනක්"},
+  {"art": "bulb", "caption": "ස්තූතිය<br><b>සතුට</b> හදනවා", "kicker": "The Happiness Advantage · Shawn Achor"},
+  {"art": "umbrella", "caption": "උදව් කරපු<br><b>කෙනෙක්</b>", "kicker": "ගුරුවරයෙක්, යාළුවෙක්, අම්මා"},
+  {"art": "heart", "caption": "\"ස්තූතියි,<br><b>ඔයා නිසා</b>\"", "kicker": "අද පොඩි වැඩේ"},
+  {"art": "ripple_3", "caption": "දෙන්නගේම<br><b>දවස</b> ලස්සනයි", "kicker": "එක මැසේජ් එකයි"},
+  {"art": "endcard", "caption": "හැමදාම උදේ<br><b>7ට</b> E Positive", "kicker": "මැසේජ් කරන්න හිතන කෙනාට share කරන්න 🔁"}
+ ]
+}

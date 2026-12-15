@@ -624,5 +624,14 @@ def main(script, outdir):
         b.close()
 
 
+# 15 Dec: science flask (O/L Science eve)
+ART["flask"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='270' r='230' fill='{SUN}' opacity='.14'/>"
+                f"<path d='M255 70 h90 v120 L460 430 Q470 460 440 460 H160 Q130 460 140 430 L255 190z' fill='{CREAM}' opacity='.95'/>"
+                "<path d='M198 330 Q300 300 402 330 L440 430 Q446 448 428 448 H172 Q154 448 160 430z' fill='#2A9D8F'/>"
+                f"<rect x='240' y='52' width='120' height='26' rx='10' fill='{SUN}'/>"
+                f"<g fill='{CREAM}'><circle cx='260' cy='390' r='12'/><circle cx='330' cy='360' r='9'/><circle cx='370' cy='405' r='14'/><circle cx='300' cy='420' r='7'/></g>"
+                f"<g fill='{SUN}'><circle cx='300' cy='270' r='11'/><circle cx='320' cy='225' r='8'/><circle cx='292' cy='180' r='6'/></g>"
+                f"<g stroke='{SUN}' stroke-width='7' stroke-linecap='round'><line x1='120' y1='120' x2='150' y2='150'/><line x1='480' y1='120' x2='450' y2='150'/><line x1='100' y1='240' x2='140' y2='240'/><line x1='500' y1='240' x2='460' y2='240'/></g></svg>")
+
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

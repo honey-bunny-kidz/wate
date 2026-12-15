@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-15",
+ "topic": "Reel A 12:00, exam eve: O/L Science tomorrow (Paper II 8:30-11:40, Paper I 1:00-2:00). Steve Peters, The Chimp Paradox: the frightened part of the mind tells stories that aren't true ('I remember nothing'). Calm plan: tonight only diagrams and formulas, sleep at 10; Paper II read the whole paper, start with the question you know best; break: eat, drink water, don't argue about answers; Paper I answer every question. Comment ask: the part of Science you fear. Share with a Science classmate.",
+ "voice": "හෙට O/L සයන්ස්. ඔයාට බය කොටස මොකක්ද? කමෙන්ට් එකේ කියන්න. ... ස්ටීව් පීටර්ස්ගේ, ද චිම්ප් පැරඩොක්ස් පොතේ කියනවා, බයෙන් ඉන්න හිත, ඇත්ත නොවන කතා කියනවා කියලා. ... මට මුකුත් මතක නෑ කියලා හිතෙනවා නම්, ඒක ඇත්ත නෙවෙයි. ඔයා මාස ගාණක් පාඩම් කළා. ... අද රෑට අලුත් පාඩම් එපා. රූප සටහන් ටිකයි, සූත්‍ර ටිකයි, එක පාරක් බලලා, රෑ දහයට නිදාගන්න. ... හෙට උදේ අටහමාරට, දෙවෙනි පත්‍රය. මුළු පේපර් එකම කියවලා, හොඳටම දන්න ප්‍රශ්නයෙන් පටන් ගන්න. ... දවල් විවේකයේ, කන්න, වතුර බොන්න. උත්තර ගැන යාළුවෝ එක්ක වාද කරන්න එපා. ... දවල් එකට, පළවෙනි පත්‍රය. හැම ප්‍රශ්නයකටම උත්තරයක් දාන්න, එකක්වත් හිස්ව තියන්න එපා. ... සයන්ස් ලියන පන්තියේ යාළුවෙක්ට මේක share කරන්න. හෙට පත්‍ර දෙකටම ජය වේවා!",
+ "scenes": [
+  {"art": "flask", "caption": "හෙට O/L<br><b>සයන්ස්</b>", "kicker": "ඔයාට බය කොටස මොකක්ද?"},
+  {"art": "circles", "caption": "බය හිත<br><b>බොරු</b> කියනවා", "kicker": "The Chimp Paradox · Steve Peters"},
+  {"art": "books", "caption": "ඔයා<br><b>දන්නවා</b>", "kicker": "මාස ගාණක් පාඩම් කළා"},
+  {"art": "lamps_two", "caption": "අද රෑ:<br><b>රූප + සූත්‍ර</b>", "kicker": "රෑ 10ට නින්ද"},
+  {"art": "steps", "caption": "8.30<br><b>දෙවෙනි පත්‍රය</b>", "kicker": "දන්නම ප්‍රශ්නයෙන් පටන් ගන්න"},
+  {"art": "tea", "caption": "විවේකයේ<br><b>කන්න, බොන්න</b>", "kicker": "උත්තර ගැන වාද එපා"},
+  {"art": "notebook_3", "caption": "1.00<br><b>පළවෙනි පත්‍රය</b>", "kicker": "එකක්වත් හිස්ව තියන්න එපා"},
+  {"art": "endcard", "caption": "පත්‍ර දෙකටම<br><b>ජය</b> වේවා!", "kicker": "සයන්ස් ලියන පන්තියේ යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}
