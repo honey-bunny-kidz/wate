@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-16",
+ "topic": "Reel A 12:00, between the two Science papers (Paper II done 11:40, Paper I at 1:00). Eckhart Tolle, The Power of Now: only this moment is ours; the finished paper is the past. One-minute reset: 4-4-4 breathing, no arguing about answers, eat, drink water, rest eyes 10 min; Paper I answer every question. Comment ask: rate Paper II 1-5. Share with a friend in the same exam hall.",
+ "voice": "සයන්ස් දෙවෙනි පත්‍රය ඉවරයි! කොහොමද ගියේ? එකේ ඉඳන් පහට අංකයක් කමෙන්ට් කරන්න. ... දැන් තියෙන්නේ පැයයි. එක විනාඩියක් මාත් එක්ක ඉන්න. ... එක්හාර්ට් ටෝලේගේ, ද පවර් ඔෆ් නව් පොතේ කියනවා, අපිට තියෙන්නේ මේ මොහොත විතරයි කියලා. ඉවර වුණු පේපර් එක, දැන් අතීතය. ... හෙමින් හුස්ම ගන්න, හතරක් ගණන් කරලා. හතරක් තියාගන්න. හතරක් ගණන් කරලා පිටකරන්න. ... උත්තර ගැන යාළුවෝ එක්ක වාද කරන්න එපා. ඒකෙන් හිත අවුල් වෙනවා විතරයි. ... කන්න, වතුර බොන්න, විනාඩි දහයක් ඇස් පියාගෙන ඉන්න. ... එකට පළවෙනි පත්‍රය. හැම ප්‍රශ්නයක්ම කියවලා, හැම එකටම උත්තරයක් දාන්න. ... එකම ශාලාවේ ලියන යාළුවෙක්ට මේක share කරන්න. ඔයාට පුළුවන්!",
+ "scenes": [
+  {"art": "flask", "caption": "සයන්ස් II<br><b>ඉවරයි!</b>", "kicker": "කොහොමද ගියේ? 1-5 කමෙන්ට් කරන්න"},
+  {"art": "battery_low", "caption": "තව පැයයි<br><b>එක විනාඩියක්</b>", "kicker": "මාත් එක්ක ඉන්න"},
+  {"art": "rain_sun", "caption": "මේ<br><b>මොහොත</b> විතරයි", "kicker": "The Power of Now · Eckhart Tolle"},
+  {"art": "plant", "caption": "4 - 4 - 4<br><b>හුස්ම</b>", "kicker": "ගන්න · තියාගන්න · පිටකරන්න"},
+  {"art": "phone_off", "caption": "උත්තර ගැන<br><b>වාද එපා</b>", "kicker": "හිත අවුල් කරගන්න එපා"},
+  {"art": "tea", "caption": "කන්න,<br><b>වතුර</b> බොන්න", "kicker": "විනාඩි 10ක් ඇස් පියාගෙන"},
+  {"art": "steps", "caption": "1.00ට<br><b>පළවෙනි පත්‍රය</b>", "kicker": "හැම ප්‍රශ්නයටම උත්තරයක්"},
+  {"art": "endcard", "caption": "ඔයාට<br><b>පුළුවන්!</b>", "kicker": "එකම ශාලාවේ යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}
