@@ -6,3 +6,4 @@ Rules: general money habits from well-known English books, retold in our words w
 | Date | Book | Idea | Art/theme | Buffer id |
 | --- | --- | --- | --- | --- |
 | 2026-12-15 | The Richest Man in Babylon | Pay yourself first: 1 of every 10 rupees saved on payday | coins_10 / mint | 6b20f07da5cb3e7f610ff0fd |
+| 2026-12-16 | The Psychology of Money | Save without needing a reason: 5% of a Rs. 50,000 salary (Rs. 2,500) into an emergency fund, Rs. 30,000 in a year | jar / mint | 6b22117811a78920f865d552 |

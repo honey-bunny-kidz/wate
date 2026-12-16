@@ -3,12 +3,45 @@
  "topic": "Reel B 18:00, Science finished, students + parents: leave the paper behind. Richard Carlson, Don't Sweat the Small Stuff: ask 'will this matter a year from now?'. One or two wrong answers don't decide a life; put the paper away; parents: don't ask 'how many marks', say 'you worked hard'; tomorrow more papers, short review and sleep on time. Comment ask: 'ලෑස්තියි'. Share with the mother of a child who sat Science.",
  "voice": "සයන්ස් ඉවරයි. ඒත් තාම ඒ එක ප්‍රශ්නේ ගැන හිතනවද? ... රිචඩ් කාල්සන්ගේ, ඩෝන්ට් ස්වෙට් ද ස්මෝල් ස්ටෆ් පොතේ, පොඩි ප්‍රශ්නයක් අහනවා. අවුරුද්දකට පස්සේ, මේක වැදගත්ද? ... වැරදුණු ප්‍රශ්න එකක් දෙකක්, ඔයාගේ මුළු ජීවිතේම තීරණය කරන්නේ නෑ. ... ඒ නිසා අද, පේපර් එක මේසෙන් අයින් කරලා, ඒ කතාව එතනම නවත්වන්න. ... අම්මලා තාත්තලා, අද රෑ, කීයක් ලකුණු එයිද කියලා අහන්න එපා. කියන්න, ඔයා හොඳට මහන්සි වුණා කියලා. ... හෙටත් පේපර් තියෙනවා. අද රෑ කෙටියෙන් බලලා, වෙලාවට නිදාගන්න. ... සයන්ස් ලියපු දරුවාගේ අම්මට, මේක share කරන්න. හෙට පේපර් එකට ලෑස්තිනම්, ලෑස්තියි කියලා කමෙන්ට් කරන්න.",
  "scenes": [
-  {"art": "rain_cloud", "caption": "තාම ඒ<br><b>ප්‍රශ්නේ</b> ගැනද?", "kicker": "සයන්ස් ඉවරයි"},
-  {"art": "bulb", "caption": "අවුරුද්දකින්<br><b>වැදගත්ද?</b>", "kicker": "Don't Sweat the Small Stuff · Richard Carlson"},
-  {"art": "trees", "caption": "එක ප්‍රශ්නයක්<br><b>ජීවිතේ නෙවෙයි</b>", "kicker": "වැරදුණු එකක් දෙකක් කමක් නෑ"},
-  {"art": "paper_fold", "caption": "පේපර් එක<br><b>අයින් කරන්න</b>", "kicker": "කතාව එතනම නවත්වන්න"},
-  {"art": "family_tea", "caption": "\"ඔයා හොඳට<br><b>මහන්සි වුණා</b>\"", "kicker": "අම්මලා තාත්තලාට"},
-  {"art": "battery_full", "caption": "හෙටට<br><b>ශක්තිය</b>", "kicker": "වෙලාවට නිදාගන්න"},
-  {"art": "endcard", "caption": "ලෑස්තියි?<br><b>කමෙන්ට් කරන්න</b>", "kicker": "සයන්ස් ලියපු දරුවාගේ අම්මට share කරන්න 🔁"}
- ]
+  {
+   "art": "rain_cloud",
+   "caption": "තාම ඒ<br><b>ප්‍රශ්නේ</b> ගැනද?",
+   "kicker": "සයන්ස් ඉවරයි"
+  },
+  {
+   "art": "bulb",
+   "caption": "අවුරුද්දකින්<br><b>වැදගත්ද?</b>",
+   "kicker": "Don't Sweat the Small Stuff · Richard Carlson"
+  },
+  {
+   "art": "trees",
+   "caption": "එක ප්‍රශ්නයක්<br><b>ජීවිතේ නෙවෙයි</b>",
+   "kicker": "වැරදුණු එකක් දෙකක් කමක් නෑ"
+  },
+  {
+   "art": "plant",
+   "caption": "පේපර් එක<br><b>අයින් කරන්න</b>",
+   "kicker": "කතාව එතනම නවත්වන්න"
+  },
+  {
+   "art": "family_tea",
+   "caption": "\"ඔයා හොඳට<br><b>මහන්සි වුණා</b>\"",
+   "kicker": "අම්මලා තාත්තලාට"
+  },
+  {
+   "art": "battery_full",
+   "caption": "හෙටට<br><b>ශක්තිය</b>",
+   "kicker": "වෙලාවට නිදාගන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "ලෑස්තියි?<br><b>කමෙන්ට් කරන්න</b>",
+   "kicker": "සයන්ස් ලියපු දරුවාගේ අම්මට share කරන්න 🔁"
+  }
+ ],
+ "cue_starts": {
+  "ඩෝන්ට්": 6.6,
+  "පොඩි ප්‍රශ්නයක්": 8.85,
+  "අවුරුද්දකට": 10.4
+ }
 }

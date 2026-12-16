@@ -125,6 +125,11 @@ if script and script.get("voice"):
             if k < len(ch) - 1 and near:
                 end = min(near, key=lambda p: abs(p - end))
             cues.append((t, end, c)); t = end
+    # optional manual fixes: {"<start of caption text>": start_time} moves that cue's start (and the previous cue's end)
+    for pre, ts in (script.get("cue_starts") or {}).items():
+        for k in range(1, len(cues)):
+            if cues[k][2].startswith(pre):
+                cues[k - 1] = (cues[k - 1][0], ts, cues[k - 1][2]); cues[k] = (ts, cues[k][1], cues[k][2])
     font = ImageFont.truetype(FONT, CC_FS, layout_engine=ImageFont.Layout.RAQM)
     try:
         font.set_variation_by_axes([700, 100])
