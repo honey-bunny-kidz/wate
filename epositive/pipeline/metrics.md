@@ -200,3 +200,4 @@
 ## Week goal 15–21 Dec 2026: 330,000 impressions (Buffer, E Positive; days in Asia/Colombo)
 Baseline: 8–14 Dec 151,065; 1–7 Dec 551,131.
 - 15 Dec run: 14 Dec (last week) = 7,060 impressions (6 posts; metrics as of 15 Dec 01:10 UTC). Week 15–21 Dec running total: 0 so far (first full day counts from tomorrow's line). 14 Dec reel A (96 kHz audio) failed in Buffer; the 44.1 kHz re-post went out at 16:42.
+- 16 Dec run: 15 Dec = 37,300 impressions (9 posts; reel A "හෙට O/L Science" 30,650, reel B parents 4,577, 7:00 morning reel 1,748, 9 PM money post 50, 3 PM card 208; metrics as of 16 Dec 03:44 UTC). Week 15–21 Dec running total: 37,300 / 330,000 (11%).
