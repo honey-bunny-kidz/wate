@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-17",
+ "topic": "Reel A 12:00, eve of O/L Sinhala Language & Literature (Fri 18 Dec). Anne Lamott, Bird by Bird: don't try to do the big thing at once; take it piece by piece. Essay: 5-minute plan (beginning, two middle parts, end), one paragraph at a time, split time per question, keep 10 minutes to read it over. Tonight: no new lessons, read a few poems, sleep early. Comment ask: favourite poem or writer. Share with a friend who fears the essay.",
+ "voice": "හෙට ඕ ලෙවල් සිංහල! ඔයා කැමතිම කවිය, නැත්නම් ලේඛකයා කවුද? කමෙන්ට් එකේ ලියන්න. ... රචනාව ගැන බයද? ලියන්න පටන් ගන්නකොට, හිත හිරවෙනවද? ... ඈන් ලැමට්ගේ, බර්ඩ් බයි බර්ඩ් පොතේ කියනවා, ලොකු වැඩක් එක පාර කරන්න එපා, කුරුල්ලා කුරුල්ලා, කෑල්ලෙන් කෑල්ල කරන්න කියලා. ... මුලින්ම විනාඩි පහක් අරන්, රචනාවට සැලැස්මක් ලියාගන්න. මුල, මැද කොටස් දෙක, අග. ... ඊට පස්සේ, එක ඡේදයක් ගැන විතරක් හිතන්න. ඒක ඉවර වුණාම, ඊළඟ එක. ... හැම ප්‍රශ්නයකටම වෙලාව බෙදාගන්න. අන්තිමට විනාඩි දහයක් තියාගෙන, කියවලා බලන්න. ... අද රෑ, අලුත් දේවල් පාඩම් කරන්න එපා. කවි ටිකක් කියවලා, කලින් නිදාගන්න. ... සිංහල රචනාවට බය යාළුවෙක්ට, මේක share කරන්න. හෙට ඔයාට පුළුවන්!",
+ "scenes": [
+  {"art": "books", "caption": "හෙට<br><b>සිංහල!</b>", "kicker": "ඔයා කැමතිම කවිය? කමෙන්ට් කරන්න"},
+  {"art": "mountain", "caption": "රචනාවට<br><b>බයද?</b>", "kicker": "හිත හිරවෙනවද?"},
+  {"art": "birds_row", "caption": "<b>කුරුල්ලා</b><br>කුරුල්ලා", "kicker": "Bird by Bird · Anne Lamott"},
+  {"art": "notebook_3", "caption": "විනාඩි 5<br><b>සැලැස්මක්</b>", "kicker": "මුල · මැද · අග"},
+  {"art": "bird_one", "caption": "එක පාරට<br><b>එක ඡේදයයි</b>", "kicker": "ඉවර වුණාම ඊළඟ එක"},
+  {"art": "glasses", "caption": "අන්තිම<br><b>විනාඩි 10</b>", "kicker": "කියවලා බලන්න"},
+  {"art": "lamps_two", "caption": "අද රෑ<br><b>කලින් නින්ද</b>", "kicker": "කවි ටිකක් විතරයි"},
+  {"art": "endcard", "caption": "හෙට ඔයාට<br><b>පුළුවන්!</b>", "kicker": "රචනාවට බය යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}
