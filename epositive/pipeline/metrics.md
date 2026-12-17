@@ -201,3 +201,4 @@
 Baseline: 8–14 Dec 151,065; 1–7 Dec 551,131.
 - 15 Dec run: 14 Dec (last week) = 7,060 impressions (6 posts; metrics as of 15 Dec 01:10 UTC). Week 15–21 Dec running total: 0 so far (first full day counts from tomorrow's line). 14 Dec reel A (96 kHz audio) failed in Buffer; the 44.1 kHz re-post went out at 16:42.
 - 16 Dec run: 15 Dec = 37,300 impressions (9 posts; reel A "හෙට O/L Science" 30,650, reel B parents 4,577, 7:00 morning reel 1,748, 9 PM money post 50, 3 PM card 208; metrics as of 16 Dec 03:44 UTC). Week 15–21 Dec running total: 37,300 / 330,000 (11%).
+- 17 Dec run: 16 Dec = 20,560 impressions (9 posts, metrics as of 17 Dec 02:52 UTC); 15 Dec re-read at 42,694 (was 37,300 on 16 Dec). Week 15–21 Dec running total: 63,254 / 330,000 (19%). Needs ~67k/day for the last 5 days: the 18 Dec Sinhala-done/History-eve reel and the 19 Dec "O/L ඉවරයි 🎉" reel are the big chances.
