@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-18",
+ "topic": "Morning reel 7:00 AM (everyone). Ikigai (Hector Garcia & Francesc Miralles): people in Okinawa start the day with a small reason to get up and a little joy. Tiny action: before the phone, give the first 5 minutes to something you love (a song, the garden, tea at the window). Share with someone who checks the phone first thing.",
+ "voice": "අද උදේ, මේක හිතන්න. ඔයා අද නැගිට්ටේ මොකකටද? ... ඉකිගායි පොතේ කියනවා, ජපානයේ ඔකිනාවා දූපතේ, දිගු කාලයක් සතුටින් ජීවත් වෙන අයට, උදේ නැගිටින්න පොඩි හේතුවක් තියෙනවා කියලා. ... ඒක ලොකු දෙයක් වෙන්න ඕන නෑ. මල් පැලයකට වතුර දාන එක, කැමති සින්දුවක්, ජනේලෙ ළඟ තේ එකක්. ... අද පොඩි වැඩේ, ෆෝන් එක අතට ගන්න කලින්, විනාඩි පහක් ඔයා කැමති දේට දෙන්න. ... ඒ විනාඩි පහෙන්, මුළු දවසම ටිකක් ලස්සන වෙනවා. ... උදේම ෆෝන් එක බලන කෙනෙක්ට, මේක share කරන්න. හැමදාම උදේ හතට, E Positive.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>මේක හිතන්න</b>", "kicker": "සුබ උදෑසනක්"},
+  {"art": "trees", "caption": "නැගිටින්න<br><b>පොඩි හේතුවක්</b>", "kicker": "Ikigai · Garcia & Miralles"},
+  {"art": "plant", "caption": "පැලයකට<br><b>වතුර</b>", "kicker": "සින්දුවක් · තේ එකක්"},
+  {"art": "phone_off", "caption": "ෆෝන් එකට කලින්<br><b>විනාඩි 5</b>", "kicker": "අද පොඩි වැඩේ"},
+  {"art": "rain_sun", "caption": "දවසම<br><b>ලස්සනයි</b>", "kicker": "විනාඩි පහකින්"},
+  {"art": "endcard", "caption": "හැමදාම උදේ<br><b>7ට</b> E Positive", "kicker": "උදේම ෆෝන් බලන කෙනෙක්ට share කරන්න 🔁"}
+ ]
+}

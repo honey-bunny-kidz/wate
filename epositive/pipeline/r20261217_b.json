@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-17",
+ "topic": "Reel B 18:00, parents and older siblings, night before O/L Sinhala. Gary Chapman, The 5 Love Languages: some people feel love most through words. Tonight write a small note 'we're proud of you, whatever the marks' and leave it under the pillow without saying; keep the house quiet, TV low, help them sleep early. Comment ask: 'ඔව්' if a Sinhala candidate is at home. Share with an older sister/brother in an O/L home.",
+ "voice": "හෙට සිංහල ලියන දරුවෙක් ගෙදර ඉන්නවද? එහෙනම් ඔව් කියලා කමෙන්ට් කරන්න. ... අම්මලා, තාත්තලා, අයියලා, අක්කලා, අද රෑ ඔයාලට පොඩි වැඩක් තියෙනවා. ... ගැරි චැප්මන්ගේ, ෆයිව් ලව් ලැන්ග්වේජස් පොතේ කියනවා, සමහරුන්ට ආදරේ වැඩියෙන්ම දැනෙන්නේ වචනවලින් කියලා. ... පොඩි කොළයක ලියන්න, ලකුණු කොහොම ආවත්, ඔයා ගැන අපිට ආඩම්බරයි කියලා. ... ඒක කිසිම දෙයක් නොකියා, දරුවාගේ කොට්ටේ යට තියන්න. ... නිදාගන්න කලින් ඒක දැක්කම, තනියම නෙවෙයි කියලා දරුවාට දැනෙනවා. ... අද රෑ ගෙදර සද්දේ අඩු කරන්න. ටීවී එක හෙමින්, කලින් නිදාගන්න උදව් කරන්න. ... ඕ ලෙවල් ළමයෙක් ඉන්න ගෙදරක, අක්කා කෙනෙක්ට, අයියා කෙනෙක්ට, මේක share කරන්න.",
+ "scenes": [
+  {"art": "family_tea", "caption": "සිංහල ලියන<br><b>දරුවෙක්?</b>", "kicker": "ඉන්නවා නම් \"ඔව්\" කමෙන්ට් කරන්න"},
+  {"art": "lamps_two", "caption": "අද රෑ<br><b>පොඩි වැඩක්</b>", "kicker": "අම්මා · තාත්තා · අයියා · අක්කා"},
+  {"art": "heart", "caption": "ආදරේ<br><b>වචනවලින්</b>", "kicker": "The 5 Love Languages · Gary Chapman"},
+  {"art": "notebook_3", "caption": "<b>ආඩම්බරයි</b><br>කියලා ලියන්න", "kicker": "ලකුණු කොහොම ආවත්"},
+  {"art": "bed", "caption": "කොට්ටේ<br><b>යට තියන්න</b>", "kicker": "කිසිම දෙයක් නොකියා"},
+  {"art": "umbrella", "caption": "<b>තනියම</b><br>නෙවෙයි", "kicker": "නිදාගන්න කලින් දැනෙනවා"},
+  {"art": "phone_off", "caption": "ගෙදර<br><b>සද්දේ අඩුවෙන්</b>", "kicker": "කලින් නින්දට උදව් කරන්න"},
+  {"art": "endcard", "caption": "ඔයාලා<br><b>ළඟින්ම</b>", "kicker": "O/L ගෙදරක අක්කා අයියාට share කරන්න 🔁"}
+ ]
+}
