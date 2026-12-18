@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-18",
+ "topic": "Reel A 12:00, Sinhala done, tomorrow History (the LAST O/L paper, Sat 19 Dec). Daniel Pink, When: marathon runners speed up in the last mile; feeling the end is near brings new energy. Tonight: no new lessons, glance once at the big events and years; in the paper start with the question you know best; admission card + pen ready today, sleep at 10. Comment ask: 1 = went well, 2 = hard. Share with a classmate sitting History.",
+ "voice": "සිංහල පේපර් එක ඉවරයි! ඔයාට කොහොමද ගියේ? හොඳයි නම් එක, අමාරුයි නම් දෙක, කමෙන්ට් කරන්න. ... හෙට අන්තිම පේපර් එක, ඉතිහාසය. තව එකම එක පේපර් එකයි! ... ඩැනියෙල් පින්ක්ගේ, වෙන් පොතේ කියනවා, මැරතන් දුවන අය, අන්තිම කිලෝමීටරේදී වේගය වැඩි කරනවා කියලා. ... අවසානය ළඟයි කියලා දැනෙනකොට, අපිට අලුත් ශක්තියක් එනවා. ඒ ශක්තිය හෙටට පාවිච්චි කරන්න. ... අද රෑ, අලුත් පාඩම් එපා. ලොකු සිදුවීම් සහ අවුරුදු ටික, එක පාරක් බලන්න. ... ප්‍රශ්න පත්‍රය ලැබුණාම, මුලින්ම හොඳින්ම දන්න ප්‍රශ්නයෙන් පටන් ගන්න. ... ඇඩ්මිෂන් කාඩ් එකයි පෑනයි, අදම ලෑස්ති කරලා, රෑ දහයට නිදාගන්න. ... හෙට දවල් වෙනකොට, ඕ ලෙවල් ඉවරයි! ඉතිහාසය ලියන පන්තියේ යාළුවෙක්ට, මේක share කරන්න. අන්තිම කිලෝමීටරේ, අපි එකට දුවමු!",
+ "scenes": [
+  {"art": "trophy", "caption": "සිංහල<br><b>ඉවරයි!</b>", "kicker": "කොහොමද ගියේ? හොඳයි 1 · අමාරුයි 2"},
+  {"art": "cal_19", "caption": "හෙට අන්තිම<br><b>History</b>", "kicker": "තව එකම එක පේපර් එකයි"},
+  {"art": "steps", "caption": "අන්තිම<br><b>කිලෝමීටරේ</b>", "kicker": "When · Daniel Pink"},
+  {"art": "battery_full", "caption": "අලුත්<br><b>ශක්තියක්</b>", "kicker": "අවසානය ළඟයි"},
+  {"art": "notebook_3", "caption": "අලුත් පාඩම්<br><b>එපා</b>", "kicker": "ලොකු සිදුවීම් · අවුරුදු"},
+  {"art": "bulb", "caption": "දන්න ප්‍රශ්නයෙන්<br><b>පටන් ගන්න</b>", "kicker": "මුලින්ම හොඳින්ම දන්න එක"},
+  {"art": "lamps_two", "caption": "රෑ 10ට<br><b>නින්ද</b>", "kicker": "ඇඩ්මිෂන් කාඩ් · පෑන අදම"},
+  {"art": "endcard", "caption": "අපි එකට<br><b>දුවමු!</b>", "kicker": "History ලියන යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}

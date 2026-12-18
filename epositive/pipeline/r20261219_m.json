@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-19",
+ "topic": "Morning reel 7:00 AM (everyone). Thich Nhat Hanh, Peace Is Every Step: every morning brings 24 brand-new hours as a gift; we enjoy it best by being fully where we are (drink the tea when drinking tea). Tiny action: when one person talks to you today, put the phone aside and listen with your whole mind. Share with someone precious.",
+ "voice": "අද උදේ, මේක හිතන්න. ... ඔයාට අද, අලුත්ම අලුත් පැය විසිහතරක් ලැබිලා. ඒක තෑග්ගක්. ... තික් නාත් හාන්ගේ, පීස් ඉස් එවරි ස්ටෙප් පොතේ කියනවා, ඒ තෑග්ග හොඳින්ම විඳින්න පුළුවන්, අපි ඉන්න තැනම, සම්පූර්ණයෙන් ඉන්නකොට කියලා. ... තේ බොනකොට තේ එක විඳින්න. කතා කරනකොට, ඒ කෙනා දිහා බලන්න. ... අද පොඩි වැඩේ, එක කෙනෙක් කතා කරනකොට, ෆෝන් එක පැත්තකින් තියලා, මුළු හිතින්ම අහගෙන ඉන්න. ... ඔයාට ගොඩක් වටින කෙනෙක්ට, මේක share කරන්න. හැමදාම උදේ හතට, ඊ පොසිටිව්.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>මේක හිතන්න</b>", "kicker": "සුබ උදෑසනක් ☀️"},
+  {"art": "hourglass", "caption": "අලුත් පැය<br><b>24ක්</b>", "kicker": "අද ඔයාට ලැබුණු තෑග්ග"},
+  {"art": "plant", "caption": "ඉන්න තැනම<br><b>ඉන්න</b>", "kicker": "Peace Is Every Step · Thich Nhat Hanh"},
+  {"art": "tea", "caption": "තේ එක<br><b>විඳින්න</b>", "kicker": "කතා කරන කෙනා දිහා බලන්න"},
+  {"art": "phone_off", "caption": "මුළු හිතින්ම<br><b>අහන්න</b>", "kicker": "අද පොඩි වැඩේ"},
+  {"art": "endcard", "caption": "හැමදාම උදේ 7ට<br><b>E Positive</b>", "kicker": "ඔයාට වටින කෙනෙක්ට share කරන්න 🔁"}
+ ]
+}

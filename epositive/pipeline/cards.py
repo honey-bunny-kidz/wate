@@ -46,6 +46,15 @@ ART.update({
   <circle cx='150' cy='60' r='8' fill='{S}'/><circle cx='455' cy='450' r='9' fill='#E76F51'/><circle cx='120' cy='460' r='7' fill='#5EC4E8'/><circle cx='545' cy='200' r='7' fill='{C}'/><circle cx='50' cy='220' r='6' fill='{C}'/></g>
   <path d='M455 140 l8 24 l25 0 l-20 15 l8 24 l-21 -15 l-21 15 l8 -24 l-20 -15 l25 0z' fill='{S}'/>
   <path d='M120 150 l6 18 l19 0 l-15 11 l6 18 l-16 -11 l-16 11 l6 -18 l-15 -11 l19 0z' fill='{C}'/></svg>""",
+ "ol_done": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='250' r='225' fill='{S}' opacity='.16'/>
+  <path d='M300 95 L470 165 L300 235 L130 165z' fill='{C}'/><path d='M190 190 v70 q110 55 220 0 v-70 l-110 45z' fill='{C}' opacity='.92'/>
+  <line x1='445' y1='175' x2='445' y2='265' stroke='{S}' stroke-width='8'/><circle cx='445' cy='272' r='12' fill='{S}'/>
+  <rect x='200' y='300' width='200' height='86' rx='16' fill='#E76F51'/><text x='300' y='360' font-family='Poppins' font-weight='800' font-size='50' fill='{C}' text-anchor='middle'>O/L ✓</text>
+  <g><rect x='90' y='90' width='22' height='10' rx='4' fill='#E76F51' transform='rotate(30 100 95)'/><rect x='500' y='70' width='22' height='10' rx='4' fill='#5EC4E8' transform='rotate(-25 510 75)'/>
+  <rect x='520' y='350' width='22' height='10' rx='4' fill='#3FAE6B' transform='rotate(40 530 355)'/><rect x='60' y='370' width='22' height='10' rx='4' fill='{S}' transform='rotate(-35 70 375)'/>
+  <circle cx='150' cy='60' r='8' fill='{S}'/><circle cx='455' cy='460' r='9' fill='#E76F51'/><circle cx='130' cy='465' r='7' fill='#5EC4E8'/><circle cx='550' cy='220' r='7' fill='{C}'/><circle cx='45' cy='230' r='6' fill='{C}'/></g>
+  <path d='M520 120 l8 24 l25 0 l-20 15 l8 24 l-21 -15 l-21 15 l8 -24 l-20 -15 l25 0z' fill='{S}'/>
+  <path d='M70 140 l6 18 l19 0 l-15 11 l6 18 l-16 -11 l-16 11 l6 -18 l-15 -11 l19 0z' fill='{C}'/></svg>""",
  "drops": f"""<svg viewBox='0 0 600 520'><path d='M300 40 C260 110 230 150 230 190 a70 70 0 0 0 140 0 C370 150 340 110 300 40z' fill='#5EC4E8'/>
   <path d='M170 300 h260 l-25 190 h-210 z' fill='{C}' opacity='.95'/><rect x='170' y='380' width='260' height='12' fill='#5EC4E8' opacity='.5'/>
   <path d='M182 395 h236 l-14 95 h-208 z' fill='#5EC4E8' opacity='.85'/><circle cx='300' cy='250' r='9' fill='#5EC4E8'/></svg>""",
