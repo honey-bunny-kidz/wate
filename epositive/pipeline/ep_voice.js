@@ -10,12 +10,21 @@ window.cvVoice=async(name)=>{let ov=document.querySelector('.cdk-overlay-contain
  return [...document.querySelectorAll('button')].find(b=>/Speaker 1 -/.test(b.innerText)).innerText};
 window.cvTakes=window.cvTakes||{}; window.cvEnc=window.cvEnc||{}; window.cvQ=window.cvQ||[]; window.cvLog=window.cvLog||[];
 window.cvVN={K:'Kore',C:'Charon',A:'Algenib',O:'Orus',F:'Fenrir'};
+// 18 Dec 2026: cvRun waits for generation to FINISH (Stop button gone) and decodes the audio before keeping it;
+// the old version grabbed the streaming blob after 1 s (0.04 s takes).
 window.cvRun=async(key,txt)=>{cvSet('Speech block text',txt); await new Promise(r=>setTimeout(r,600));
- const old=(document.querySelector('audio')||{}).src||''; const cnt=()=>(document.body.innerText.match(/stopped unexpectedly|uota|Failed to generate/g)||[]).length; const c0=cnt();
- const run=[...document.querySelectorAll('button')].find(b=>/^Run/.test(b.innerText.trim())); run.click();
- for(let i=0;i<240;i++){await new Promise(r=>setTimeout(r,1000)); const a=document.querySelector('audio');
-  if(a&&a.src&&a.src!==old&&a.duration>0&&isFinite(a.duration)){const buf=await (await fetch(a.src)).arrayBuffer(); cvTakes[key]={buf,dur:a.duration}; return {key,dur:a.duration,secs:i};}
-  if(cnt()>c0){const e=(document.body.innerText.match(/(Quota[^\n]*|quota[^\n]*|Failed[^\n]*|stopped unexpectedly[^\n]*)/)||[])[0]; return {key,err:e,secs:i};}}
+ const old=(document.querySelector('audio')||{}).src||''; const cnt=()=>(document.body.innerText.match(/stopped unexpectedly|uota|Failed to generate|Network error/g)||[]).length; const c0=cnt();
+ const isStop=()=>[...document.querySelectorAll('button')].some(b=>/^Stop/.test(b.innerText.trim()));
+ for(let i=0;i<120&&isStop();i++) await new Promise(r=>setTimeout(r,1000));
+ const run=[...document.querySelectorAll('button')].find(b=>/^Run/.test(b.innerText.trim())); if(!run) return {key,err:'no Run button'}; run.click();
+ let started=false;
+ for(let i=0;i<240;i++){await new Promise(r=>setTimeout(r,1000));
+  if(isStop()){started=true; continue;}
+  if(cnt()>c0){const e=(document.body.innerText.match(/(Quota[^\n]*|quota[^\n]*|Failed[^\n]*|stopped unexpectedly[^\n]*|Network error[^\n]*)/)||[])[0]; return {key,err:e,secs:i};}
+  const a=document.querySelector('audio');
+  if(a&&a.src&&a.src!==old&&(started||i>5)){const buf=await (await fetch(a.src)).arrayBuffer();
+   let d=0; try{const ab=await new OfflineAudioContext(1,24000,24000).decodeAudioData(buf.slice(0)); d=ab.duration;}catch(e){}
+   if(d>5){cvTakes[key]={buf,dur:d}; return {key,dur:d,secs:i};}}}
  return {key,pending:true}};
 window.cvEncode=async(key)=>{const t=cvTakes[key]; const ac=new OfflineAudioContext(1,24000,24000); const ab=await ac.decodeAudioData(t.buf.slice(0)); const pcm=ab.getChannelData(0);
  const pk=[]; const enc=new AudioEncoder({output:(c)=>{const d=new Uint8Array(c.byteLength);c.copyTo(d);pk.push(d)},error:(e)=>{console.log(e)}});
