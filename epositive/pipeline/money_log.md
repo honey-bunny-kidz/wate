@@ -8,3 +8,4 @@ Rules: general money habits from well-known English books, retold in our words w
 | 2026-12-15 | The Richest Man in Babylon | Pay yourself first: 1 of every 10 rupees saved on payday | coins_10 / mint | 6b20f07da5cb3e7f610ff0fd |
 | 2026-12-16 | The Psychology of Money | Save without needing a reason: 5% of a Rs. 50,000 salary (Rs. 2,500) into an emergency fund, Rs. 30,000 in a year | jar / mint | 6b22117811a78920f865d552 |
 | 2026-12-17 | The Millionaire Next Door | Don't spend to look rich: Rs. 150,000 phone on instalments vs Rs. 60,000 phone + Rs. 90,000 saved (A/B comment) | coins_20 / mint | 6b2364e2df101201b0d202ac |
+| 2026-12-18 | The Total Money Makeover | Debt snowball: pay the smallest debt first (boutique book Rs. 8,000 → phone Rs. 25,000 → loan Rs. 1,20,000), extra Rs. 3,000 a month to the smallest, then roll it on | steps / mint | 6b24b506c0c7ba1de1777b1e |

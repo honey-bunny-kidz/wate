@@ -265,6 +265,7 @@ ART["pct_one"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='
                   f"<text x='490' y='120' font-family='Poppins' font-weight='800' font-size='90' fill='{CREAM}' text-anchor='middle'>?</text></svg>")
 ART["graph_up"] = _curve(True)
 ART["graph_down"] = _curve(False)
+ART["hourglass_24"] = ART["hourglass"].replace(">20</text>", ">24</text>")  # 18 Dec: 24 hours (morning reel)
 
 # Fold a paper 42 times (16 Nov, Atomic Habits: results lag behind effort): 0.1 mm x 2^n
 def _paper_stack(n, label):
