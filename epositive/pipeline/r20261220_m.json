@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-20",
+ "topic": "Morning reel 7:00 AM 20 Dec (everyone), O/L-finished new morning. Robert Emmons, Thanks!: grateful people are happier. Tiny action: before noon, thank one person for what they did this week (child to mother, mother to child). Share with the person you want to thank.",
+ "voice": "සුබ උදෑසනක්! ඕ ලෙවල් ඉවර වුණු, අලුත් උදෑසනක් අද. ගෙදර හැමෝටම, ටිකක් හිතන්න දෙයක්. ... මේ සතියේ ඔයාට උදව් කරපු අය කවුද? ගෙදර අය, යාළුවෝ, නොදන්න කෙනෙක් වුණත්. ... රොබට් එමන්ස්ගේ, තැන්ක්ස් පොතේ කියනවා, ස්තූතිවන්ත වෙන අය, වැඩිපුර සතුටින් ඉන්නවා කියලා. ... අද පොඩි වැඩක් කරන්න. දවල් වෙන්න කලින්, එක කෙනෙක්ට කියන්න, මේ සතියේ කරපු දේට ස්තූතියි කියලා. ... දරුවා නම් අම්මට, අම්මා නම් දරුවාට. ... ඔයා ස්තූති කරන්න හිතන කෙනාට, මේක share කරන්න. හැමදාම උදේ හතට, ඊ පොසිටිව්.",
+ "scenes": [
+  {
+   "art": "sunrise",
+   "caption": "O/L ඉවර වුණු<br><b>අලුත් උදෑසනක්</b>",
+   "kicker": "සුබ උදෑසනක් ☀️"
+  },
+  {
+   "art": "umbrella",
+   "caption": "උදව් කරපු අය<br><b>කවුද?</b>",
+   "kicker": "ගෙදර අය · යාළුවෝ"
+  },
+  {
+   "art": "plant",
+   "caption": "ස්තූතිය<br><b>සතුටයි</b>",
+   "kicker": "Thanks! · Robert Emmons"
+  },
+  {
+   "art": "tea",
+   "caption": "එක කෙනෙක්ට<br><b>ස්තූතියි</b>",
+   "kicker": "අද දවල් වෙන්න කලින්"
+  },
+  {
+   "art": "family_tea",
+   "caption": "දරුවා අම්මට<br><b>අම්මා දරුවාට</b>",
+   "kicker": "පොඩි වැඩේ අදම"
+  },
+  {
+   "art": "endcard",
+   "caption": "හැමදාම උදේ 7ට<br><b>E Positive</b>",
+   "kicker": "ස්තූති කරන්න හිතන කෙනාට share කරන්න 🔁"
+  }
+ ]
+}
