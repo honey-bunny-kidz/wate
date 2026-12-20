@@ -10,3 +10,4 @@ Rules: general money habits from well-known English books, retold in our words w
 | 2026-12-17 | The Millionaire Next Door | Don't spend to look rich: Rs. 150,000 phone on instalments vs Rs. 60,000 phone + Rs. 90,000 saved (A/B comment) | coins_20 / mint | 6b2364e2df101201b0d202ac |
 | 2026-12-18 | The Total Money Makeover | Debt snowball: pay the smallest debt first (boutique book Rs. 8,000 → phone Rs. 25,000 → loan Rs. 1,20,000), extra Rs. 3,000 a month to the smallest, then roll it on | steps / mint | 6b24b506c0c7ba1de1777b1e |
 | 2026-12-19 | Your Money or Your Life | Price things in hours of your life: Rs. 300/hour → Rs. 6,000 shoes = 20 work hours (ඔව්/නෑ comment) | hourglass / mint | 6b26086226775268ff27d26a |
+| 2026-12-20 | I Will Teach You to Be Rich | Automate saving: standing order on payday, Rs. 6,000 to a separate savings account → Rs. 72,000 a year (comment a number) | coins_30 / mint | 6b276db8cdca2b4c2a6227bd |

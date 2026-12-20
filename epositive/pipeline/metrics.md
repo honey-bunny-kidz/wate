@@ -204,3 +204,17 @@ Baseline: 8–14 Dec 151,065; 1–7 Dec 551,131.
 - 17 Dec run: 16 Dec = 20,560 impressions (9 posts, metrics as of 17 Dec 02:52 UTC); 15 Dec re-read at 42,694 (was 37,300 on 16 Dec). Week 15–21 Dec running total: 63,254 / 330,000 (19%). Needs ~67k/day for the last 5 days: the 18 Dec Sinhala-done/History-eve reel and the 19 Dec "O/L ඉවරයි 🎉" reel are the big chances.
 - 18 Dec run: 17 Dec = 69,864 impressions (9 posts, reach 57,349, 65 shares; metrics as of 18 Dec 02:49 UTC). 15–17 Dec re-read together = 138,780. Week 15–21 Dec running total: 138,780 / 330,000 (42%). Needs ~48k/day for the last 4 days: 18 Dec Sinhala-done/History-eve reel and 19 Dec "O/L ඉවරයි 🎉" are the big chances.
 - 19 Dec run: 18 Dec = 59,044 impressions (9 posts, reach 48,482, 309 comments, 71 shares; metrics as of 19 Dec 02:34 UTC). 15–18 Dec re-read together = 206,833. Week 15–21 Dec running total: 206,833 / 330,000 (63%). Needs ~41k/day for 19–21 Dec: today's "O/L ඉවරයි! 🎉" reel (12:15) and the parents' "one sentence" reel (18:00) are the big chances.
+- 20 Dec run: 19 Dec = 113,195 impressions (9 posts, reach 88,317, 146 comments, 157 shares; metrics as of 20 Dec 05:10 UTC). 15–19 Dec re-read together = 332,812 impressions (45 posts, reach 268,292). **Week goal 330,000 reached (101%) with 2 days left.**
+
+### Weekly review, Sun 20 Dec (posts 15–19 Dec, impressions as of 20 Dec 05:10 UTC)
+| Slot | 15 | 16 | 17 | 18 | 19 | Avg |
+| --- | --- | --- | --- | --- | --- | --- |
+| 06:00 image (morning) | 88 | 144 | 116 | 86 | 251 | 137 |
+| 07:00 morning reel | 1,858 | 1,822 | 1,638 | 2,905 | 1,319 | 1,908 |
+| 12:00 reel A (12:15 on 19th) | 35,540 Science eve | 20,114 Science P2 done | 69,085 Sinhala eve | 32,923 Sinhala done/History eve | 17,612 O/L done 🎉 | 35,055 |
+| 15:00 image | 284 | 626 (carousel) | 1,772 | 3,098 (carousel) | 35,360 thank-you card | 8,228 |
+| 18:00 reel B | 5,588 parents Science eve | 3,238 Science done | 6,892 parents Sinhala eve | 31,285 last night (271 comments) | 58,609 parents "one sentence" (118 shares) | 21,122 |
+| 21:00 money image | 99 | 148 | 107 | 161 | 44 | 112 |
+
+**Winners (time):** 12:00 reel A is the most reliable slot; 18:00 reel B wins on big emotional moments (last night / O/L done) for parents. 15:00 image jumps when the image is a heartfelt "thank you / moment" card (35k), not tips (0.3–3k). Morning slot stays small (reel ~1.9k, image ~0.1k). 9 PM money images stay ~100: 9 PM is not working for plain money cards (the 21:00 parents REEL got 17.6k on 11 Dec, so the time isn't the problem, the format is). No 8:30/9:30 PM data yet, so the time stays 9 PM; next week try the money idea as a short card with a number hook in the title and a comment A/B choice, and consider testing one money REEL at 9 PM.
+**Winners (topic):** naming a real moment ("හෙට සිංහල", "අන්තිම රෑ", "O/L ඉවරයි", "one sentence to say tonight") beats generic tips 3–10×. Parents' reels with one concrete line to say/do got the most shares (118). For 21–27 Dec: keep each reel tied to a real date (Poya 23rd, Christmas Eve/Day, year end), parents reels at 18:00, and one heartfelt thank-you/wish card at 15:00 on 23 and 25 Dec.
