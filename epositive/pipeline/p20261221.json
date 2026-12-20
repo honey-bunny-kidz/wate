@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-21",
+ "theme": "teal",
+ "slides": [
+  {
+   "kind": "cover",
+   "art": "steps",
+   "kicker": "The First 20 Hours · Josh Kaufman",
+   "title": "මාස 3ක <b>Skill</b> සැලැස්ම",
+   "body": "O/L ඉවර වුණු නිවාඩුවට.<br>👉 Swipe කරලා බලන්න"
+  },
+  {
+   "kind": "tip",
+   "num": "1",
+   "art": "bulb",
+   "title": "පළමු මාසේ: <b>ට්‍රයි කරන්න</b>",
+   "body": "English, Computer, චිත්‍ර, සංගීතය...<br>දේවල් 2–3ක් අත්හදා බලන්න."
+  },
+  {
+   "kind": "tip",
+   "num": "2",
+   "art": "hourglass",
+   "title": "දෙවෙනි මාසේ: <b>එකක් තෝරන්න</b>",
+   "body": "දවසට විනාඩි 20යි.<br>මාසෙකට පැය 10ක පුහුණුවක්."
+  },
+  {
+   "kind": "tip",
+   "num": "3",
+   "art": "trophy",
+   "title": "තුන්වෙනි මාසේ: <b>හදලා පෙන්වන්න</b>",
+   "body": "පොඩි දෙයක් හදලා ගෙදර අයට පෙන්වන්න.<br>චිත්‍රයක්, ලිපියක්, පොඩි app එකක්."
+  },
+  {
+   "kind": "cta",
+   "art": "plant",
+   "title": "ඔයාගේ skill එක <b>කමෙන්ට් කරන්න</b>",
+   "body": "නිවාඩුවේ ඉන්න මල්ලිට/නංගිට<br>share කරන්න 👇"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-20",
+ "topic": "Reel A 12:00 noon 20 Dec, O/L finished: what now? David Epstein, Range: sample a few things before choosing. Rest one week, then try 3 small things in 3 months, think about the A/L stream you love. Comment one word: what you'll try first. Share to a tuition-class friend.",
+ "voice": "ඕ ලෙවල් ඉවරයි! දැන් මාස තුනක් තියෙනවා. ඔයා ඒ කාලෙට මොකද කරන්නේ? ... මුලින්ම, සතියක් හොඳට විවේක ගන්න. නිදාගන්න, යාළුවෝ හම්බවෙන්න, ගෙදර අයට උදව් කරන්න. ඒකත් වැඩක්. ... රේන්ජ් පොතේ ඩේවිඩ් එප්ස්ටයින් කියනවා, තමන්ට ගැලපෙන දේ හොයාගන්න කලින්, දේවල් කිහිපයක් අත්හදා බලන්න කියලා. ... ඉතින් මේ මාස තුනේ, පොඩි දේවල් තුනක් ට්‍රයි කරන්න. ඉංග්‍රීසි, කොම්පියුටර්, චිත්‍ර, සංගීතය, ඕනම දෙයක්. දවසට පැයක් ඇති. ... ඒ අතරේ හිතන්න, ඒ ලෙවල් වලට ඔයාට ගැලපෙන විෂය ධාරාව මොකක්ද? ඔයා ආසම දේ මොකක්ද? ... ඔයා මුලින්ම ට්‍රයි කරන දේ, එක වචනයකින් කමෙන්ට් කරන්න. ... ටියුෂන් පන්තියේ යාළුවෙක්ට, මේක share කරන්න. මාස තුන, හොඳට ගත කරමු!",
+ "scenes": [
+  {"art": "months_q", "caption": "O/L ඉවරයි…<br><b>දැන් මොකද?</b>", "kicker": "මාස 3ක් ඉස්සරහට"},
+  {"art": "bed", "caption": "සතියක්<br><b>විවේකය</b>", "kicker": "නිදාගන්න · යාළුවෝ · ගෙදර උදව්"},
+  {"art": "steps", "caption": "කලින්<br><b>අත්හදා බලන්න</b>", "kicker": "Range · David Epstein"},
+  {"art": "bulb", "caption": "පොඩි දේවල්<br><b>තුනක්</b>", "kicker": "English · Computer · චිත්‍ර · සංගීතය"},
+  {"art": "plant", "caption": "A/L<br><b>විෂය ධාරාව?</b>", "kicker": "ඔයා ආසම දේ මොකක්ද?"},
+  {"art": "lamps_two", "caption": "එක වචනයකින්<br><b>කමෙන්ට්</b>", "kicker": "මුලින්ම ට්‍රයි කරන දේ"},
+  {"art": "endcard", "caption": "මාස තුන<br><b>හොඳට!</b>", "kicker": "ටියුෂන් පන්තියේ යාළුවෙක්ට share කරන්න 🔁"}
+ ]
+}

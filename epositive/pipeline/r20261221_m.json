@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-21",
+ "topic": "Morning reel 7:00 AM 21 Dec (everyone), Monday. Kristin Neff, Self-Compassion: people who are kind to themselves get up faster after a mistake. Tiny action: say one kind sentence to yourself in the mirror ('I'm trying, that's enough'). Share with someone you love who is hard on themselves.",
+ "voice": "සුබ උදෑසනක්! අලුත් සතියක්. අද උදේ, මේක හිතන්න. ... අපි යාළුවෙක්ට කතා කරන්නේ හරිම කරුණාවෙන්. ඒත් අපිටම කතා කරන්නේ, හරිම රළුවට. ... ක්‍රිස්ටින් නෙෆ්ගේ, සෙල්ෆ් කම්පැෂන් පොතේ කියනවා, තමන්ට කරුණාවෙන් ඉන්න අය, වැරදුණාම ඉක්මනට ආයෙත් නැගිටිනවා කියලා. ... අද පොඩි වැඩක්. කණ්ණාඩිය ඉස්සරහදී, ඔයාටම එක හොඳ වචනයක් කියන්න. මම උත්සාහ කරනවා, ඒ ඇති. ... තමන්ට හරිම සැර, ඔයා ආදරේ කරන කෙනෙක්ට මේක share කරන්න. හැමදාම උදේ හතට, ඊ පොසිටිව්.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>මේක හිතන්න</b>", "kicker": "සුබ උදෑසනක් ☀️"},
+  {"art": "tea", "caption": "ඔයාටම<br><b>කොහොමද?</b>", "kicker": "යාළුවෙක්ට කරුණාවෙන් · අපිටම රළුවට"},
+  {"art": "toddler_up", "caption": "කරුණාව =<br><b>නැගිටීම</b>", "kicker": "Self-Compassion · Kristin Neff"},
+  {"art": "rain_sun", "caption": "ඔයාටම<br><b>හොඳ වචනයක්</b>", "kicker": "මම උත්සාහ කරනවා, ඒ ඇති"},
+  {"art": "endcard", "caption": "හැමදාම<br><b>උදේ 7ට</b>", "kicker": "ආදරේ කරන කෙනෙක්ට share කරන්න 🔁"}
+ ]
+}
