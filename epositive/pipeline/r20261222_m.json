@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-22",
+ "topic": "Morning reel 7:00 AM 22 Dec (Tue, everyone). Ryan Holiday, The Daily Stoic (Marcus Aurelius): each morning he reminded himself he would meet difficult people today, so he wouldn't be caught off guard. Tiny action: today, before answering someone who makes you angry, take one breath and count to three. Share with a friend at work.",
+ "voice": "සුබ උදෑසනක්! අද උදේ, මේක හිතන්න. ... අද දවසේ අපිට අමාරු කෙනෙක් හම්බවෙන්න පුළුවන්. බස් එකේ, ඔෆිස් එකේ, පාරේ. ... ද ඩේලි ස්ටොයික් පොතේ කියනවා, මාකස් ඕරේලියස් හැමදාම උදේ, අද අමාරු අය හම්බවෙයි කියලා කලින්ම හිතුවා කියලා. එතකොට තරහ එන්නේ අඩුවෙන්. ... අද පොඩි වැඩක්. කවුරුහරි තරහ ගිහින් කතා කළොත්, උත්තර දෙන්න කලින්, හුස්මක් අරන් තුනට ගණන් කරන්න. ... ඔෆිස් එකේ යාළුවෙක්ට මේක share කරන්න. හැමදාම උදේ හතට, ඊ පොසිටිව්.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>මේක හිතන්න</b>", "kicker": "සුබ උදෑසනක් ☀️"},
+  {"art": "rain_cloud", "caption": "අමාරු<br><b>කෙනෙක්?</b>", "kicker": "බස් එකේ · ඔෆිස් එකේ · පාරේ"},
+  {"art": "glasses", "caption": "කලින්ම<br><b>හිතන්න</b>", "kicker": "The Daily Stoic · Ryan Holiday"},
+  {"art": "tea", "caption": "හුස්මක්<br><b>1, 2, 3</b>", "kicker": "උත්තර දෙන්න කලින්"},
+  {"art": "endcard", "caption": "හැමදාම<br><b>උදේ 7ට</b>", "kicker": "ඔෆිස් එකේ යාළුවෙක්ට share 🔁"}
+ ]
+}
