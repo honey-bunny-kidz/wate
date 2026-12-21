@@ -221,3 +221,14 @@ Baseline: 8–14 Dec 151,065; 1–7 Dec 551,131.
 
 ## Week goal 21–27 Dec 2026: 460,000 impressions + more followers (user, 21 Dec)
 Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 shares; as of 20 Dec 19:11 UTC). Needs ~66k/day. Plan: real-moment reels (Poya 23, Christmas Eve 24, Christmas 25, National Safety Day 26, year end), parents at 6 PM, heartfelt 3 PM cards, follow line in every reel, number-hook money cards, A/L results day override.
+- 21 Dec run: 20 Dec = 15,619 impressions (9 posts, reach 13,436, 16 shares; metrics as of 21 Dec 02:41 UTC). Best: 12:00 reel A "O/L ඉවරයි, දැන් මොකද?" 6,453; 18:00 parents A/L-stream reel 4,273; 7:00 morning reel 3,275; 3 PM card 1,454; 9 PM money card 32. Week 21–27 Dec running total: 0 / 460,000 (first full day, 21 Dec, counts in tomorrow's line); needs ~66k/day. Note: 20 Dec dropped to 15.6k from 113k on 19 Dec once the O/L moment passed: the Poya / Christmas Eve / Christmas reels (23–25 Dec) are the big chances.
+
+### Pillar log
+| Date | Pillar | Bank row | Slot | Buffer id | Views (later) |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | money (reel) | money bank #2 "දවසට රු. 100 = අවුරුද්දට රු. 36,500" (The Slight Edge) | 21:00 reel | 6b28ba76e5e3a1422b4ff13f | |
+| 2026-12-21 | hope / real moment (week plan) | – (O/L ඉවරයි: මාස 3, The Compound Effect) | 12:00 reel A | 6b28b8bb0a2e7b2b42bf8700 | |
+| 2026-12-21 | parents (week plan) | – (one word tonight: විශ්වාසයි, 5 Love Languages of Children) | 18:00 reel B | 6b28b99ce5e3a1422b4fc8ac | |
+| 2026-12-22 | positive thought | – (The Daily Stoic: breathe, count to 3) | 07:00 reel | 6b28ba77e5e3a1422b4ff140 | |
+| 2026-12-22 | positive thought | – (Eat That Frog) | 06:00 card | 6b28ba7769ca630ae2766827 | |
+| 2026-12-22 | real-moment card (gratitude) | – (2026 ලොකුම උදව්ව කවුද? tag) | 15:00 card | 6b28ba761ade8fa540e9e1bd | |

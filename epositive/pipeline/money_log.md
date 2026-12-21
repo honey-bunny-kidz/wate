@@ -11,3 +11,4 @@ Rules: general money habits from well-known English books, retold in our words w
 | 2026-12-18 | The Total Money Makeover | Debt snowball: pay the smallest debt first (boutique book Rs. 8,000 → phone Rs. 25,000 → loan Rs. 1,20,000), extra Rs. 3,000 a month to the smallest, then roll it on | steps / mint | 6b24b506c0c7ba1de1777b1e |
 | 2026-12-19 | Your Money or Your Life | Price things in hours of your life: Rs. 300/hour → Rs. 6,000 shoes = 20 work hours (ඔව්/නෑ comment) | hourglass / mint | 6b26086226775268ff27d26a |
 | 2026-12-20 | I Will Teach You to Be Rich | Automate saving: standing order on payday, Rs. 6,000 to a separate savings account → Rs. 72,000 a year (comment a number) | coins_30 / mint | 6b276db8cdca2b4c2a6227bd |
+| 2026-12-21 | The Slight Edge | Rs. 100 a day (tea + bun) into a small box, to savings at month end = Rs. 36,500 a year; A start today / B already do (first money REEL, 38.9 s) | reel: coins_20, plateau, tea | 6b28ba76e5e3a1422b4ff13f |
