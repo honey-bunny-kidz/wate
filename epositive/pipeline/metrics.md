@@ -222,6 +222,7 @@ Baseline: 8–14 Dec 151,065; 1–7 Dec 551,131.
 ## Week goal 21–27 Dec 2026: 460,000 impressions + more followers (user, 21 Dec)
 Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 shares; as of 20 Dec 19:11 UTC). Needs ~66k/day. Plan: real-moment reels (Poya 23, Christmas Eve 24, Christmas 25, National Safety Day 26, year end), parents at 6 PM, heartfelt 3 PM cards, follow line in every reel, number-hook money cards, A/L results day override.
 - 21 Dec run: 20 Dec = 15,619 impressions (9 posts, reach 13,436, 16 shares; metrics as of 21 Dec 02:41 UTC). Best: 12:00 reel A "O/L ඉවරයි, දැන් මොකද?" 6,453; 18:00 parents A/L-stream reel 4,273; 7:00 morning reel 3,275; 3 PM card 1,454; 9 PM money card 32. Week 21–27 Dec running total: 0 / 460,000 (first full day, 21 Dec, counts in tomorrow's line); needs ~66k/day. Note: 20 Dec dropped to 15.6k from 113k on 19 Dec once the O/L moment passed: the Poya / Christmas Eve / Christmas reels (23–25 Dec) are the big chances.
+- 22 Dec run: 21 Dec = 6,556 impressions (11 posts incl. the A/L announcement card shared at 22:47 (60 shares), reach 5,520, 63 shares; metrics as of 22 Dec 02:05 UTC, still filling in). Best: 12:00 reel A "O/L ඉවරයි 🎉 මාස 3" 3,281; 18:00 parents reel 1,403; 3 PM carousel 822; 9 PM money REEL 230 (vs ~100 for money cards). Week 21–27 Dec running total: 6,556 / 460,000 (1%); needs ~75k/day for 22–27 Dec. Today's A/L results reels (passed 12:00, not-hoped 18:00) and the Poya / Christmas reels are the big chances.
 
 ### Pillar log
 | Date | Pillar | Bank row | Slot | Buffer id | Views (later) |
@@ -232,3 +233,11 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 | 2026-12-22 | positive thought | – (The Daily Stoic: breathe, count to 3) | 07:00 reel | 6b28ba77e5e3a1422b4ff140 | |
 | 2026-12-22 | positive thought | – (Eat That Frog) | 06:00 card | 6b28ba7769ca630ae2766827 | |
 | 2026-12-22 | real-moment card (gratitude) | – (2026 ලොකුම උදව්ව කවුද? tag) | 15:00 card | 6b28ba761ade8fa540e9e1bd | |
+| 2026-12-22 | A/L results (real moment) | – (passed: thank parents, Z-score/UGC, re-scrutiny, skill; Mindset) | 12:00 reel A | 6b2a03c857f52dcb11fd3c2c | |
+| 2026-12-22 | A/L results / parents | – (not the result hoped: many paths, 1926, parents hug tonight; Grit) | 18:00 reel B | 6b2a03e78ce2727aa1209510 | |
+| 2026-12-22 | money (card) | – (Rich Dad Poor Dad: asset vs liability, Rs. 25,000) | 21:00 card | 6b2a03ee8ce2727aa1209e59 | |
+| 2026-12-23 | positive thought | – (Atomic Habits: 2-minute start) | 06:00 card | 6b2a03f2b3fbd43a63b4c147 | |
+| 2026-12-23 | positive thought | – (Ikigai: one small reason to get up, Poya morning) | 07:00 reel | 6b2a03f163db521ce1236f80 | |
+| 2026-12-23 | real-moment card (Poya wish) | – (lotus, kindness, tag) | 15:00 card | 6b2a03f1b3b57be55d1cb58e | |
+| 2026-12-24 | real-moment card (Christmas Eve) | – (gift: your time is the best gift) | 15:00 card | 6b2a03fb8ce2727aa120a958 | |
+| 2026-12-25 | real-moment card (Christmas) | – (star: peace, joy, love) | 15:00 card | 6b2a03fc63db521ce1237ae8 | |
