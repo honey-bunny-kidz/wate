@@ -77,6 +77,21 @@ ART.update({
  "javelin": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='260' r='220' fill='{S}' opacity='.15'/>
   <line x1='90' y1='420' x2='520' y2='110' stroke='{C}' stroke-width='12' stroke-linecap='round'/><path d='M520 110 l-40 12 l18 18z' fill='{C}'/>
   <circle cx='300' cy='400' r='55' fill='{S}'/><text x='300' y='420' font-family='Poppins' font-weight='800' font-size='54' fill='#0A3B3F' text-anchor='middle'>1</text></svg>""",
+ "gift": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='270' r='220' fill='{S}' opacity='.15'/>
+  <rect x='170' y='230' width='260' height='200' rx='14' fill='#E76F51'/><rect x='150' y='180' width='300' height='70' rx='14' fill='#F4845F'/>
+  <rect x='280' y='180' width='40' height='250' fill='#F4A623'/><rect x='150' y='200' width='300' height='0' fill='none'/>
+  <path d='M300 180 C250 110 190 130 215 170 C230 190 270 185 300 180z' fill='#F4A623'/><path d='M300 180 C350 110 410 130 385 170 C370 190 330 185 300 180z' fill='#F4A623'/>
+  <circle cx='300' cy='180' r='16' fill='#E0901A'/><circle cx='120' cy='120' r='8' fill='#F4A623'/><circle cx='480' cy='100' r='6' fill='#F4A623'/><circle cx='500' cy='300' r='7' fill='#F4A623'/></svg>""",
+ "star": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='250' r='220' fill='{S}' opacity='.15'/>
+  <path d='M300 70 L345 190 L470 195 L372 272 L408 395 L300 322 L192 395 L228 272 L130 195 L255 190z' fill='#F4A623'/>
+  <path d='M300 120 L330 200 L300 280 L270 200z' fill='#FFF3C4' opacity='.7'/>
+  <circle cx='110' cy='110' r='7' fill='#F4A623'/><circle cx='500' cy='90' r='9' fill='#F4A623'/><circle cx='480' cy='420' r='6' fill='#F4A623'/><circle cx='130' cy='430' r='8' fill='#F4A623'/></svg>""",
+ "lotus": f"""<svg viewBox='0 0 600 520'><circle cx='300' cy='240' r='210' fill='{S}' opacity='.15'/>
+  <ellipse cx='300' cy='430' rx='230' ry='34' fill='#3FAE6B' opacity='.55'/>
+  <path d='M300 140 C250 220 250 330 300 410 C350 330 350 220 300 140z' fill='#F7A1B5'/>
+  <path d='M300 410 C230 380 170 300 175 220 C240 240 290 320 300 410z' fill='#F28DA6'/><path d='M300 410 C370 380 430 300 425 220 C360 240 310 320 300 410z' fill='#F28DA6'/>
+  <path d='M300 410 C210 410 120 360 100 300 C180 295 260 350 300 410z' fill='#EE7A97'/><path d='M300 410 C390 410 480 360 500 300 C420 295 340 350 300 410z' fill='#EE7A97'/>
+  <circle cx='300' cy='330' r='14' fill='#F4A623'/></svg>""",
  "jar": f"""<svg viewBox='0 0 600 520'><rect x='190' y='120' width='220' height='40' rx='10' fill='#A85A2E'/>
   <path d='M180 170 h240 v230 a40 40 0 0 1 -40 40 h-160 a40 40 0 0 1 -40 -40z' fill='{C}' opacity='.9'/>
   <g fill='{S}' stroke='#C98A1A' stroke-width='4'><ellipse cx='260' cy='400' rx='45' ry='16'/><ellipse cx='340' cy='400' rx='45' ry='16'/><ellipse cx='300' cy='378' rx='45' ry='16'/><ellipse cx='265' cy='356' rx='45' ry='16'/><ellipse cx='335' cy='340' rx='45' ry='16'/></g>

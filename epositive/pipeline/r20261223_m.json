@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-23",
+ "topic": "Morning reel 7:00 AM 23 Dec (Wed, Unduvap Poya morning). Ikigai (Hector Garcia & Francesc Miralles): people in Okinawa wake with a small reason to get up. Not a big dream: water a plant, make tea for your mother. Tiny action: comment today's reason in one word. Share with a friend who wakes early.",
+ "voice": "සුබ උදෑසනක්! අද පොහොය උදේ, මේක හිතන්න. ... ඉකිගායි පොතේ කියනවා, ජපානයේ ඔකිනාවා දූපතේ අය, හැමදාම උදේ නැගිටින්න පොඩි හේතුවක් හිතනවා කියලා. ... ලොකු හීනයක් නෙවෙයි. පැළයකට වතුර දාන්න, අම්මට තේ එකක් හදන්න, වගේ පොඩි දෙයක්. ... අද නැගිට්ට හේතුව, එක වචනයකින් කමෙන්ට් කරන්න. ... උදේම නැගිටින යාළුවෙක්ට මේක share කරන්න. හැමදාම උදේ හතට, ඊ පොසිටිව්.",
+ "scenes": [
+  {
+   "art": "sunrise",
+   "caption": "පොහොය උදේ<br><b>මේක හිතන්න</b>",
+   "kicker": "සුබ උදෑසනක් ☀️"
+  },
+  {
+   "art": "bird_one",
+   "caption": "නැගිටින්න<br><b>එක හේතුවක්</b>",
+   "kicker": "Ikigai · García & Miralles"
+  },
+  {
+   "art": "plant",
+   "caption": "පොඩි<br><b>දෙයක්</b>",
+   "kicker": "පැළයකට වතුර · අම්මට තේ"
+  },
+  {
+   "art": "notebook_3",
+   "caption": "අද හේතුව?<br><b>එක වචනයක්</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හැමදාම<br><b>උදේ 7ට</b>",
+   "kicker": "උදේම නැගිටින යාළුවෙක්ට share 🔁"
+  }
+ ]
+}
