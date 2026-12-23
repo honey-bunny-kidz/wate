@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-23",
+ "topic": "9 PM money reel 23 Dec (Wed). Money bank row 3: The $100 Startup (Chris Guillebeau): turn a skill you already have into a small service without big capital (tuition, sewing, cake, phone repair). Rupee example: Rs. 300 profit a cake x 10 cakes a month = Rs. 3,000 extra. Start by telling friends and neighbours. Comment your skill, A already do / B will start. Share to a friend thinking of a small business.",
+ "voice": "ඔයා දන්න දේ, සල්ලි කරන්න පුළුවන්ද? ... ද හන්ඩ්‍රඩ් ඩොලර් ස්ටාට්අප් පොතේ ක්‍රිස් ගිලබෝ කියනවා, ලොකු සල්ලි නැතුව, ඔයා දැනටමත් දන්න දෙයකින් පටන් ගන්න පුළුවන් කියලා. ... ටියුෂන්, මැහුම්, කේක්, ෆෝන් රිපෙයාර්. ඔයා දන්න දේ, කාට හරි ඕන දෙයක්. ... උදාහරණයක්. කේක් එකකින් ලාභය රුපියල් තුන්සීයක් නම්, මාසෙට කේක් දහයක් හැදුවොත්, රුපියල් තුන්දාහක් අමතරව. ... මුලින්ම යාළුවන්ට, අසල්වැසියන්ට කියන්න. පොඩියට පටන් ගන්න. ... ඔයාගේ skill එක කමෙන්ට් කරන්න. දැනටමත් කරනවනම් ඒ, පටන් ගන්නවනම් බී. පොඩි ව්‍යාපාරයක් හිතන යාළුවෙක්ට share කරන්න. Follow කරන්න, හැමදාම රෑ නවයට සල්ලි ගැන එක අදහසක්.",
+ "scenes": [
+  {
+   "art": "bulb",
+   "caption": "දන්න දේ<br><b>සල්ලිද?</b>",
+   "kicker": "සල්ලි 💰 · රෑ 9"
+  },
+  {
+   "art": "plant",
+   "caption": "ලොකු සල්ලි<br><b>ඕන නෑ</b>",
+   "kicker": "The $100 Startup · Chris Guillebeau"
+  },
+  {
+   "art": "tasks_2",
+   "caption": "ටියුෂන් · මැහුම්<br><b>කේක් · රිපෙයාර්</b>",
+   "kicker": "ඔයා දන්න දේ"
+  },
+  {
+   "art": "coins_30",
+   "caption": "කේක් 10<br><b>= රු. 3,000</b>",
+   "kicker": "එකකින් ලාභය රු. 300"
+  },
+  {
+   "art": "ripple_3",
+   "caption": "මුලින්<br><b>යාළුවන්ට</b>",
+   "kicker": "පොඩියට පටන් ගන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "ඔයාගේ skill?<br><b>A / B</b>",
+   "kicker": "ව්‍යාපාරයක් හිතන යාළුවෙක්ට share 🔁"
+  }
+ ]
+}
