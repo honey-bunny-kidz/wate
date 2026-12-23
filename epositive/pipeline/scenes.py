@@ -612,6 +612,10 @@ ART["cal_11"] = _cal_one("11")
 ART["cal_18"] = _cal_one("18")
 ART["cal_19"] = _cal_one("19")
 
+# 23 Dec: lotus (Poya) copied from cards.py
+ART["lotus"] = "<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='240' r='210' fill='#F4A623' opacity='.15'/>\n  <ellipse cx='300' cy='430' rx='230' ry='34' fill='#3FAE6B' opacity='.55'/>\n  <path d='M300 140 C250 220 250 330 300 410 C350 330 350 220 300 140z' fill='#F7A1B5'/>\n  <path d='M300 410 C230 380 170 300 175 220 C240 240 290 320 300 410z' fill='#F28DA6'/><path d='M300 410 C370 380 430 300 425 220 C360 240 310 320 300 410z' fill='#F28DA6'/>\n  <path d='M300 410 C210 410 120 360 100 300 C180 295 260 350 300 410z' fill='#EE7A97'/><path d='M300 410 C390 410 480 360 500 300 C420 295 340 350 300 410z' fill='#EE7A97'/>\n  <circle cx='300' cy='330' r='14' fill='#F4A623'/></svg>"
+
+
 def main(script, outdir):
     os.makedirs(outdir, exist_ok=True)
     data = json.load(open(script))
