@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-25",
+ "topic": "Morning reel 7:00 AM 25 Dec (Fri, Christmas morning). Hardwiring Happiness (Rick Hanson): stay with a good moment for about 10 seconds and it sinks in. Tiny action: savour the first sip of tea or a smile at home for 10 seconds. Comment one word. Share with your sister.",
+ "voice": "සුබ උදෑසනක්, සුබ නත්තලක්! අද උදේ මේක හිතන්න. ... රික් හැන්සන්ගේ හාඩ්වයරින් හැපිනස් පොතේ කියනවා, හොඳ මොහොතක තත්පර දහයක් රැඳිලා හිටියොත්, ඒ සතුට හිතේ තියෙනවා කියලා. ... අද උදේ තේ එකේ පළවෙනි උගුර, නැත්නම් ගෙදර කෙනෙක්ගේ හිනාව, තත්පර දහයක් හෙමින් විඳින්න. ... අද ඔයා විඳපු දේ, එක වචනයකින් කමෙන්ට් කරන්න. ... අක්කට හරි නංගිට හරි මේක share කරන්න. හැමදාම උදේ හතට, ඊ පොසිටිව්.",
+ "scenes": [
+  {"art": "sunrise", "caption": "නත්තල් උදේ<br><b>මේක හිතන්න</b>", "kicker": "සුබ උදෑසනක් ☀️"},
+  {"art": "bulb", "caption": "තත්පර<br><b>10ක් රැඳෙන්න</b>", "kicker": "Hardwiring Happiness · Rick Hanson"},
+  {"art": "tea", "caption": "පළවෙනි<br><b>තේ උගුර</b>", "kicker": "නැත්නම් ගෙදර හිනාවක්"},
+  {"art": "notebook_3", "caption": "විඳපු දේ?<br><b>එක වචනයක්</b>", "kicker": "කමෙන්ට් කරන්න"},
+  {"art": "endcard", "caption": "හැමදාම<br><b>උදේ 7ට</b>", "kicker": "අක්කට / නංගිට share 🔁"}
+ ]
+}

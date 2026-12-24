@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-24",
+ "topic": "Reel B 18:00 24 Dec (Thu, Christmas Eve night), families. A phone-free dinner table tonight. Reclaiming Conversation (Sherry Turkle): even a phone lying on the table keeps talk shallow. Tonight: before dinner everyone's phone goes in a box; each says their best memory of 2026. Comment: how many at your table (a number). Share to the family group. Follow: tomorrow one call to someone who is alone.",
+ "voice": "අද නත්තල් පෙරදින රෑ. ඔයාගේ කෑම මේසේ අද ෆෝන් කීයක් තියෙයිද? ... ගොඩක් ගෙවල්වල හැමෝම එකට වාඩි වෙලා ඉන්නවා, ඒත් හැමෝම ෆෝන් එකේ. ... ෂෙරී ටර්කල්ගේ රික්ලේමින් කන්වර්සේෂන් පොතේ කියනවා, මේසේ උඩ ෆෝන් එකක් තිබ්බත්, කතාව ගැඹුරු වෙන්නේ නෑ කියලා. ... ඉතින් අද රෑට එක දෙයක් කරමු. කෑමට කලින්, හැමෝගෙම ෆෝන් එක පොඩි පෙට්ටියකට දාන්න. ... ඊට පස්සේ හැමෝම කියන්න, මේ අවුරුද්දේ මගේ හොඳම මතකය මේකයි කියලා. ... ළමයි හිනා වෙයි, අම්මයි තාත්තයි කතා කරයි. අද රෑ ලොකුම ත්‍යාගය ඒකයි. ... අද කෑම මේසේ ඉන්න අය ගාණ, අංකයකින් කමෙන්ට් කරන්න. ... ඔයාගේ family group එකට මේක share කරන්න. Follow කරන්න, හෙට, තනිවම ඉන්න කෙනෙක්ට එක call එකක්.",
+ "scenes": [
+  {"art": "family_tea", "caption": "අද රෑ<br><b>ෆෝන් කීයද?</b>", "kicker": "නත්තල් පෙරදින කෑම මේසය"},
+  {"art": "phone_90", "caption": "එකට ඉඳන්<br><b>ෆෝන් එකේ</b>", "kicker": "ගොඩක් ගෙවල්වල"},
+  {"art": "bulb", "caption": "ෆෝන් එක<br><b>මේසෙන් අයින්</b>", "kicker": "Reclaiming Conversation · Sherry Turkle"},
+  {"art": "phone_off", "caption": "කෑමට කලින්<br><b>පෙට්ටියට</b>", "kicker": "හැමෝගෙම ෆෝන්"},
+  {"art": "notebook_3", "caption": "අවුරුද්දේ<br><b>හොඳම මතකය</b>", "kicker": "හැමෝම එකක් කියන්න"},
+  {"art": "lamps_two", "caption": "අද රෑ<br><b>ලොකුම ත්‍යාගය</b>", "kicker": "හිනාව · කතාව"},
+  {"art": "tea", "caption": "මේසේ ඉන්නේ<br><b>කී දෙනාද?</b>", "kicker": "අංකයක් කමෙන්ට් කරන්න"},
+  {"art": "endcard", "caption": "හෙට<br><b>එක call එකක්</b>", "kicker": "family group එකට share 🔁 · Follow"}
+ ]
+}

@@ -646,5 +646,9 @@ ART["flask"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='27
                 f"<g fill='{SUN}'><circle cx='300' cy='270' r='11'/><circle cx='320' cy='225' r='8'/><circle cx='292' cy='180' r='6'/></g>"
                 f"<g stroke='{SUN}' stroke-width='7' stroke-linecap='round'><line x1='120' y1='120' x2='150' y2='150'/><line x1='480' y1='120' x2='450' y2='150'/><line x1='100' y1='240' x2='140' y2='240'/><line x1='500' y1='240' x2='460' y2='240'/></g></svg>")
 
+# 24 Dec: gift and star (Christmas) copied from cards.py
+ART["gift"] = "<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='270' r='220' fill='#F4A623' opacity='.15'/>\n  <rect x='170' y='230' width='260' height='200' rx='14' fill='#E76F51'/><rect x='150' y='180' width='300' height='70' rx='14' fill='#F4845F'/>\n  <rect x='280' y='180' width='40' height='250' fill='#F4A623'/><rect x='150' y='200' width='300' height='0' fill='none'/>\n  <path d='M300 180 C250 110 190 130 215 170 C230 190 270 185 300 180z' fill='#F4A623'/><path d='M300 180 C350 110 410 130 385 170 C370 190 330 185 300 180z' fill='#F4A623'/>\n  <circle cx='300' cy='180' r='16' fill='#E0901A'/><circle cx='120' cy='120' r='8' fill='#F4A623'/><circle cx='480' cy='100' r='6' fill='#F4A623'/><circle cx='500' cy='300' r='7' fill='#F4A623'/></svg>"
+ART["star"] = "<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='250' r='220' fill='#F4A623' opacity='.15'/>\n  <path d='M300 70 L345 190 L470 195 L372 272 L408 395 L300 322 L192 395 L228 272 L130 195 L255 190z' fill='#F4A623'/>\n  <path d='M300 120 L330 200 L300 280 L270 200z' fill='#FFF3C4' opacity='.7'/>\n  <circle cx='110' cy='110' r='7' fill='#F4A623'/><circle cx='500' cy='90' r='9' fill='#F4A623'/><circle cx='480' cy='420' r='6' fill='#F4A623'/><circle cx='130' cy='430' r='8' fill='#F4A623'/></svg>"
+
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

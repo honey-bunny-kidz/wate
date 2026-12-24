@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-24",
+ "topic": "Reel A 12:00 24 Dec (Thu, Christmas Eve). 5 gifts for Rs. 0. The 5 Love Languages (Gary Chapman): people feel loved through words, time, help, not only things. 1 a short note, 2 an hour without the phone, 3 do someone's chore, 4 a call to someone you haven't spoken to, 5 a heartfelt thank you. Comment: which number (1-5). Share with a friend who thinks a gift needs money. Follow: tomorrow be someone's star.",
+ "voice": "අද නත්තල් පෙරදිනය. සල්ලි නැතුව දෙන්න පුළුවන් ත්‍යාග පහක් දන්නවද? ... ගැරී චැප්මන්ගේ ෆයිව් ලව් ලැන්ග්වේජස් පොතේ කියනවා, අපිට ආදරය දැනෙන්නේ බඩුවලින් විතරක් නෙවෙයි කියලා. ... එක, ලියපු පොඩි සටහනක්. ඔයා මට ගොඩක් වටිනවා, කියලා ලියන්න. ... දෙක, ෆෝන් එක නැතුව, එයාට පැයක වෙලාවක්. ... තුන, ගෙදර කෙනෙක්ගේ වැඩක්, ඔයා කරලා දෙන්න. ... හතර, කාලෙකින් කතා නොකරපු කෙනෙක්ට, එක call එකක්. පහ, හදවතින්ම කියන ස්තූතියක්. ... අද ඔයා දෙන ත්‍යාගය, එකේ ඉඳන් පහට, අංකයකින් කමෙන්ට් කරන්න. ... ත්‍යාගයකට සල්ලි ඕනේ කියලා හිතන යාළුවෙක්ට මේක share කරන්න. Follow කරන්න, හෙට, අද ඔයා කාගේ හරි තරුව වෙන්න.",
+ "scenes": [
+  {"art": "gift", "caption": "රු. 0ට<br><b>ත්‍යාග 5ක්</b>", "kicker": "නත්තල් පෙරදිනය"},
+  {"art": "heart", "caption": "ආදරය<br><b>බඩු නෙවෙයි</b>", "kicker": "The 5 Love Languages · Gary Chapman"},
+  {"art": "notebook_3", "caption": "1. පොඩි<br><b>සටහනක්</b>", "kicker": "ඔයා මට ගොඩක් වටිනවා"},
+  {"art": "phone_off", "caption": "2. පැයක<br><b>වෙලාවක්</b>", "kicker": "ෆෝන් එක නැතුව"},
+  {"art": "umbrella", "caption": "3. එයාගේ<br><b>වැඩක්</b>", "kicker": "ඔයා කරලා දෙන්න"},
+  {"art": "star", "caption": "4. call එකක්<br><b>5. ස්තූතියක්</b>", "kicker": "හදවතින්ම"},
+  {"art": "five", "caption": "ඔයාගේ<br><b>අංකය 1–5?</b>", "kicker": "කමෙන්ට් කරන්න"},
+  {"art": "endcard", "caption": "හෙට<br><b>ඔයා තරුවක්</b>", "kicker": "යාළුවෙක්ට share 🔁 · Follow"}
+ ]
+}
