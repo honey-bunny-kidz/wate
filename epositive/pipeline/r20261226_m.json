@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-26",
+ "topic": "Morning reel 07:00 26 Dec (Sat, National Safety Day). The Gifts of Imperfection (Brene Brown): the ordinary small moments are the ones that matter most later. Tiny action: before leaving home, tell one person 'I love you, take care'. Share: someone at home.",
+ "voice": "සුබ උදෑසනක්. අද උදේ මේක හිතන්න. ... ජීවිතේ ලොකුම දේවල් තියෙන්නේ, පොඩි මොහොතවල්වල. ... බ්‍රෙනේ බ්‍රවුන්ගේ ද ගිෆ්ට්ස් ඔෆ් ඉම්පර්ෆෙක්ෂන් පොතේ කියනවා, සාමාන්‍ය දවසක පොඩි මොහොත තමයි, පස්සේ අපිට වටින්නේ කියලා. ... ඉතින් අද එක දෙයක් කරන්න. ගෙදරින් පිටවෙන්න කලින්, එක කෙනෙක්ට කියන්න, ආදරෙයි, පරිස්සමින් ඉන්න. ... ගෙදර කෙනෙක්ට මේක share කරන්න. හැමදාම උදේ 7ට E Positive.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අද උදේ<br><b>මේක හිතන්න ☀️</b>", "kicker": "සුබ උදෑසනක්"},
+  {"art": "tea", "caption": "ලොකු දේ<br><b>පොඩි මොහොතේ</b>", "kicker": "සාමාන්‍ය දවසක"},
+  {"art": "heart", "caption": "පස්සේ වටින්නේ<br><b>මේ මොහොත</b>", "kicker": "The Gifts of Imperfection · Brené Brown"},
+  {"art": "family_tea", "caption": "\"ආදරෙයි,<br><b>පරිස්සමින්\"</b>", "kicker": "පිටවෙන්න කලින්"},
+  {"art": "endcard", "caption": "ගෙදර කෙනෙක්ට<br><b>share කරන්න</b>", "kicker": "හැමදාම උදේ 7ට E Positive"}
+ ]
+}

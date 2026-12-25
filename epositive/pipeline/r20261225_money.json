@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-25",
+ "topic": "Money reel 21:00 25 Dec (Fri), money bank row 4 'ණය කාඩ් එක: මිතුරාද සතුරාද?' (The Total Money Makeover, Dave Ramsey): don't go into debt for wants; Rs. 20,000 Christmas shopping on a card paying only the minimum = interest on interest for months; rule: only what you can pay in full this month; existing debt: highest interest first. A: no card debt / B: paying off. Share: a friend who always swipes the card. Follow: tomorrow 9 PM another money habit.",
+ "voice": "නත්තල් බඩු, credit card එකෙන්ද ගත්තේ? ... ණය කාඩ් එක මිතුරෙක්ද, සතුරෙක්ද? ඩේව් රැම්සිගේ ද ටෝටල් මනී මේක්ඕවර් පොතේ කියනවා, ආසාවට ගන්න දේවල්වලට ණය වෙන්න එපා කියලා. ... හිතන්න, රුපියල් විසිදාහක බඩු card එකෙන්. මාසෙ අන්තිමට අවම ගාණ විතරක් ගෙව්වොත්, ඉතුරු ගාණට පොලියට පොලී එකතු වෙනවා. මාස ගාණක් යනවා, ගෙවන ගාණත් වැඩි වෙනවා. ... ඉතින් නීතිය එකයි. මේ මාසේ මුළු ගාණම ගෙවන්න පුළුවන් දේ විතරක් card එකෙන් ගන්න. ... දැනටමත් ණය තියෙනවනම්, වැඩිම පොලිය තියෙන ණය මුලින්ම ඉවර කරන්න. ... ඔයා කොහෙද? A, card ණය නෑ. B, ගෙවගෙන යනවා. කමෙන්ට් කරන්න. ... හැමදාම card එක අදින යාළුවෙක්ට share කරන්න. Follow කරන්න, හෙට රෑ නවයට, තවත් සල්ලි පුරුද්දක්.",
+ "scenes": [
+  {
+   "art": "gift",
+   "caption": "නත්තල් බඩු<br><b>card එකෙන්ද?</b>",
+   "kicker": "සල්ලි 💰 රෑ 9"
+  },
+  {
+   "art": "circles",
+   "caption": "මිතුරාද<br><b>සතුරාද?</b>",
+   "kicker": "The Total Money Makeover · Dave Ramsey"
+  },
+  {
+   "art": "mountain",
+   "caption": "රු. 20,000<br><b>+ පොලියට පොලී</b>",
+   "kicker": "අවම ගාණ විතරක් ගෙව්වොත්"
+  },
+  {
+   "art": "coins_10",
+   "caption": "මුළු ගාණම<br><b>මේ මාසේ</b>",
+   "kicker": "ගෙවන්න පුළුවන් දේ විතරයි"
+  },
+  {
+   "art": "steps",
+   "caption": "වැඩිම පොලිය<br><b>මුලින්ම</b>",
+   "kicker": "දැනට ණය තියෙනවනම්"
+  },
+  {
+   "art": "coins_20",
+   "caption": "A: ණය නෑ<br><b>B: ගෙවනවා</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට රෑ 9ට<br><b>සල්ලි පුරුද්දක්</b>",
+   "kicker": "යාළුවෙක්ට share 🔁 · Follow"
+  }
+ ]
+}
