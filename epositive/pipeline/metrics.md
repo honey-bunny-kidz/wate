@@ -262,3 +262,9 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 | 2026-12-26 | real moment (National Safety Day) | – (remembrance card, lamp, 9.25–9.27 silence) | 09:00 card | 6b2df37520526577bb32e175 | |
 | 2026-12-26 | real-moment card | – (My 2026 in 3 words, tag a friend) | 15:00 card | 6b2df3751444d0e1aa2609ee | |
 | 2026-12-26 | positive thought | – (The Four Agreements: today's best is enough) | 06:00 card | 6b2df37620526577bb32e176 | |
+| 2026-12-26 | A/L students (week plan) | – (re-sit or new path, 3 questions; Designing Your Life) | 12:00 reel A | 6b2f46f21190b2fe84e0515a | |
+| 2026-12-26 | money (card, reel fell back) | money bank #10 "අලුත් skill එකක් = අලුත් ආදායමක්" (So Good They Can't Ignore You; A/L leavers' 5 skills) | 21:00 card | 6b2f91fa3b7750b7eaefce55 | |
+| 2026-12-26 | A/L parents (week plan) | – (3 things not to say; How to Talk So Kids Will Listen) | 18:00 reel B | NOT POSTED (Mac offline, no voice; script r20261226_b.json ready) | |
+| 2026-12-27 | year-end card (week plan) | – (Stop/Start/Keep carousel) | 15:00 carousel | 6b2f47541190b2fe84e07282 | |
+| 2026-12-27 | positive thought | – (Man's Search for Meaning: today your mind is yours) | 06:00 card | 6b2f47556a8dfd2bf71164a5 | |
+| 2026-12-27 | positive thought | – (The Power of Now: Sunday dread, 3 things you see) | 07:00 reel | NOT POSTED (Mac offline; script r20261227_m.json ready) | |
