@@ -228,6 +228,8 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 
 - 25 Dec run: 24 Dec = 1,457 impressions so far (7 posts, reach 1,361; metrics as of 25 Dec 03:24 UTC, per-post as of 24 Dec 15:11 UTC so still filling in). 21–24 Dec re-read together = 64,134 (39 posts, reach 55,975, 147 shares, 29 comments). Best 24 Dec: 12:00 Christmas Eve reel 'රු. 0ට ත්‍යාග 5ක්' 1,178; 18:00 phone-free dinner reel 205; 6 AM card 40; 3 PM card 34. Week 21–27 Dec running total: 64,134 / 460,000 (14%); ~396k to go in 3 days (~132k/day): not reachable unless a reel breaks out. Today leans to comfort (be someone's star; call someone alone tonight with the 1926 line), as the 22 Dec A/L 'not hoped' reel (23k) showed.
 
+- 26 Dec run: 25 Dec = 992 impressions so far (10 posts, reach 910, 0 shares; metrics as of 26 Dec 03:17 UTC, per-post as of 25 Dec 14:11 UTC so still filling in). Best 25 Dec: 12:00 Christmas reel 'තරුව ඔයාද?' 405; 7:00 Christmas morning reel 291; 18:00 'call someone alone' reel 238; 6 AM card 44; 3 PM Christmas card 14; 9 PM credit-card money reel 0 so far. Week 21–27 Dec running total (21 Dec 00:00 – 26 Dec 10:20 Colombo): 69,631 / 460,000 (15%), reach 60,516, 151 shares, 30 comments. Holiday wish/kindness posts stayed under 500; the week's reach still comes almost all from the 22 Dec A/L 'not hoped' reel. Today: back to A/L students (re-sit or new path, 3 questions) at 12:00, A/L parents (3 things not to say) at 18:00, A/L leavers' skills money reel at 21:00.
+
 ### Pillar log
 | Date | Pillar | Bank row | Slot | Buffer id | Views (later) |
 | --- | --- | --- | --- | --- | --- |
