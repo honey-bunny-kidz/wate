@@ -49,3 +49,16 @@ window.epBatch=async(jobs)=>{window.cvBusy=true;
   for(let tr=0;tr<3;tr++){ r=await cvRun(k,t); cvLog.push(r); if(r.dur){ await cvEncode(k); break;} if(r.err && /uota/.test(r.err)) {window.cvBusy=false; return;} await new Promise(x=>setTimeout(x,5000)); } }
  window.cvBusy=false;};
 'ok';
+// 26 Dec 2026: Opus fallback transport (used when the Download button saves nothing). epEnc2(key,10000) then print each of epSlices(key,41000) in its own browser_repl call; rebuild with ep_collect.py.
+window.epB64=window.epB64||{}; window.epNpk=window.epNpk||{};
+window.epEnc2=async(key,br)=>{const t=cvTakes[key]; const tmp=await new OfflineAudioContext(1,24000,24000).decodeAudioData(t.buf.slice(0));
+ const pcm=tmp.getChannelData(0); const pk=[];
+ const enc=new AudioEncoder({output:(c)=>{const b=new Uint8Array(c.byteLength); c.copyTo(b); pk.push(b);}, error:(e)=>{window.epErr=String(e);}});
+ enc.configure({codec:"opus",sampleRate:24000,numberOfChannels:1,bitrate:br,opus:{frameDuration:60000,application:"voip"}});
+ const F=1440; for(let i=0;i<pcm.length;i+=F){const n=Math.min(F,pcm.length-i); const d=new Float32Array(F); d.set(pcm.subarray(i,i+n));
+  enc.encode(new AudioData({format:"f32-planar",sampleRate:24000,numberOfFrames:F,numberOfChannels:1,timestamp:Math.round(i/24000*1e6),data:d}));}
+ await enc.flush(); let tot=0; pk.forEach(p=>tot+=p.length+2); const out=new Uint8Array(tot); let q=0;
+ for(const p of pk){out[q]=p.length&255; out[q+1]=p.length>>8; out.set(p,q+2); q+=p.length+2;}
+ let s=''; for(let i=0;i<out.length;i+=8192) s+=String.fromCharCode.apply(null,out.subarray(i,i+8192));
+ epB64[key]=btoa(s); epNpk[key]=pk.length; return {key,npk:pk.length,b64:epB64[key].length,dur:pcm.length/24000};};
+window.epSlices=(key,L)=>{const b=epB64[key]; const n=Math.ceil(b.length/L); const a=[]; for(let i=0;i<n;i++) a.push('CVN|'+key+'|'+n+'|'+epNpk[key]+'|'+i+'|'+b.slice(i*L,(i+1)*L)+'|END|'); return a;};
