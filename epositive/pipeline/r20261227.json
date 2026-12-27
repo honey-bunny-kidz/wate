@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-27",
+ "topic": "Reel A 12:00 27 Dec (Sun). A/L students with a low Z-score: 5 more paths to a degree (external degrees of state universities, Open University, NVQ/vocational up to degree level, apprenticeships, private degrees with scholarships). Range (David Epstein): people who take time to find their path often do very well later. Check official notices before any path. Comment the path number. Share: a friend sad about the Z-score. Follow: tomorrow 2027 journey starts.",
+ "voice": "Z-score අඩුද? Degree එකක හීනය ඉවර නෑ. තවත් පාරවල් පහක් තියෙනවා. ... ඩේවිඩ් එප්ස්ටයින්ගේ රේන්ජ් පොතේ කියනවා, තමන්ගේ පාර හොයාගන්න කාලය ගත්ත අය, පස්සේ හොඳටම ඉස්සරහට යනවා කියලා. ... පළවෙනි පාර. රජයේ විශ්වවිද්‍යාලවල බාහිර උපාධි. ... දෙවෙනි පාර. විවෘත විශ්වවිද්‍යාලය. වැඩ කරන ගමන් වුණත් ඉගෙන ගන්න පුළුවන්. ... තුන්වෙනි පාර. NVQ සහ වෘත්තීය පාඨමාලා. ඉහළ මට්ටම් දක්වා ගියාම, degree මට්ටමේ සුදුසුකමක් දක්වා යන්න පුළුවන්. ... හතරවෙනි පාර. ආධුනිකත්ව පුහුණුව. වැඩ ඉගෙන ගන්න ගමන්, අත්දැකීම එකතු වෙනවා. ... පස්වෙනි පාර. ශිෂ්‍යත්ව එක්ක පුද්ගලික උපාධි. ගාස්තු අඩු කරගන්න පුළුවන්. ... ඕනම පාරකට කලින්, නිල වෙබ් අඩවියේ තොරතුරු බලන්න. ඔයා යන පාර මොකක්ද? අංකය කමෙන්ට් කරන්න. ... Z-score ගැන දුකෙන් ඉන්න යාළුවෙක්ට මේක share කරන්න. Follow කරන්න, හෙට, 2027ට එකට යමු.",
+ "scenes": [
+  {
+   "art": "mountain",
+   "caption": "Z-score<br><b>අඩුද?</b>",
+   "kicker": "Degree එකට තවත් පාරවල් 5ක්"
+  },
+  {
+   "art": "plateau",
+   "caption": "පාර හොයන්න<br><b>කාලය කමක් නෑ</b>",
+   "kicker": "Range · David Epstein"
+  },
+  {
+   "art": "notebook_3",
+   "caption": "1. බාහිර<br><b>උපාධි</b>",
+   "kicker": "රජයේ විශ්වවිද්‍යාල"
+  },
+  {
+   "art": "bulb",
+   "caption": "2. විවෘත<br><b>විශ්වවිද්‍යාලය</b>",
+   "kicker": "වැඩ කරන ගමන් ඉගෙන ගන්න"
+  },
+  {
+   "art": "steps",
+   "caption": "3. NVQ<br><b>වෘත්තීය</b>",
+   "kicker": "degree මට්ටම දක්වා"
+  },
+  {
+   "art": "plant",
+   "caption": "4. ආධුනිකත්ව<br><b>පුහුණුව</b>",
+   "kicker": "ඉගෙන ගන්න ගමන් වැඩ"
+  },
+  {
+   "art": "star",
+   "caption": "5. ශිෂ්‍යත්ව<br><b>එක්ක</b>",
+   "kicker": "පුද්ගලික උපාධි"
+  },
+  {
+   "art": "trees",
+   "caption": "ඔයාගේ පාර?<br><b>1 – 5</b>",
+   "kicker": "නිල තොරතුරු බලන්න · කමෙන්ට්"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට<br><b>2027ට එකට</b>",
+   "kicker": "දුකෙන් ඉන්න යාළුවාට 🔁 · Follow"
+  }
+ ]
+}

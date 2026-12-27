@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-28",
+ "topic": "Morning reel 07:00 28 Dec (Mon). Tired workers in the last week of the year with many unfinished tasks spinning in the head. Getting Things Done (David Allen): the mind is for having ideas, not holding them. Tiny action: write every task on one sheet of paper, then start only the first one. Share: a friend with too much work. Follow: every morning 7.",
+ "voice": "සුබ උදෑසනක්. අවුරුද්දේ අන්තිම සතිය. ඉවර කරන්න තියෙන වැඩ ගොඩක් ඔළුවේ කැරකෙනවද? ... ඩේවිඩ් ඇලන්ගේ ගෙටිං තිංග්ස් ඩන් පොතේ කියනවා, ඔළුව තියෙන්නේ අදහස් හදන්න, ඒවා තියාගන්න නෙවෙයි කියලා. ... ඉතින් අද උදේ, ඔළුවේ තියෙන වැඩ ඔක්කොම, එක කොළයක ලියන්න. ඊට පස්සේ, පළවෙනි එක විතරක් පටන් ගන්න. ... ලිව්වාම, ඔළුව සැහැල්ලුයි. ... වැඩ ගොඩක් තියෙන යාළුවෙක්ට මේක share කරන්න. Follow කරන්න, හැමදාම උදේ 7ට E Positive.",
+ "scenes": [
+  {
+   "art": "tasks_q",
+   "caption": "වැඩ ගොඩක්<br><b>ඔළුවේද?</b>",
+   "kicker": "සුබ උදෑසනක්"
+  },
+  {
+   "art": "rocks_jar",
+   "caption": "ඔළුව<br><b>අදහස් වලට</b>",
+   "kicker": "Getting Things Done · David Allen"
+  },
+  {
+   "art": "tasks_2",
+   "caption": "කොළයක ලියන්න<br><b>පළවෙනි එක</b>",
+   "kicker": "ඊට පස්සේ එකක් විතරක් පටන් ගන්න"
+  },
+  {
+   "art": "rain_sun",
+   "caption": "ඔළුව<br><b>සැහැල්ලුයි</b>",
+   "kicker": "ලිව්වාම"
+  },
+  {
+   "art": "endcard",
+   "caption": "වැඩ ගොඩක්<br><b>යාළුවාට</b>",
+   "kicker": "share 🔁 · Follow · උදේ 7ට"
+  }
+ ]
+}
