@@ -230,6 +230,15 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 
 - 26 Dec run: 25 Dec = 992 impressions so far (10 posts, reach 910, 0 shares; metrics as of 26 Dec 03:17 UTC, per-post as of 25 Dec 14:11 UTC so still filling in). Best 25 Dec: 12:00 Christmas reel 'තරුව ඔයාද?' 405; 7:00 Christmas morning reel 291; 18:00 'call someone alone' reel 238; 6 AM card 44; 3 PM Christmas card 14; 9 PM credit-card money reel 0 so far. Week 21–27 Dec running total (21 Dec 00:00 – 26 Dec 10:20 Colombo): 69,631 / 460,000 (15%), reach 60,516, 151 shares, 30 comments. Holiday wish/kindness posts stayed under 500; the week's reach still comes almost all from the 22 Dec A/L 'not hoped' reel. Today: back to A/L students (re-sit or new path, 3 questions) at 12:00, A/L parents (3 things not to say) at 18:00, A/L leavers' skills money reel at 21:00.
 
+- 27 Dec run (Sun): 26 Dec = 1,308 impressions so far (6 posts, reach 1,188, 0 shares; metrics as of 27 Dec 03:31 UTC, still filling in). Best 26 Dec: 12:00 A/L re-sit reel 1,222; 9 AM Safety Day card 34; 6 AM card 32; 3 PM '2026 in 3 words' card 20; 9 PM money card 0 so far (18:00 reel B never went out: Mac offline). Week 21–27 Dec running total (21 Dec 00:00 – 27 Dec 10:20 Colombo): 72,832 / 460,000 (16%), reach 63,366, 152 shares, 31 comments, 56 posts. The 460k goal was not reached.
+
+### Weekly review 21–27 Dec (Sun 27 Dec)
+Total 72,832 impressions (goal 460,000, 16%), reach 63,366, 152 shares, 31 comments, followers goal not checkable from Buffer. One reel made 56% of the week: 22 Dec 18:00 A/L 'not the result you hoped' 40,742 (76 shares, 20 comments).
+By group + real pain (reels): A/L not-hoped 40,742 · 7 AM 'අද අමාරු කෙනෙක් හම්බවුණොත්?' 5,110 · O/L 3 months 4,516 · Poya-night neighbour kindness 3,845 · O/L parents one word 3,584 · Poya 7 AM reason to get up 2,393 · A/L passed 1,277 · A/L re-sit 1,222. Median ≈ 3,700.
+Generic / holiday reels: Christmas Eve gifts 1,717 · Christmas star 846 · call someone alone 652 · phone-free dinner 619 · Poya quiet 5 min 580 · Christmas morning 336. Median ≈ 630 (about 6× lower).
+By slot: 18:00 reels 619–40,742 (best slot); 12:00 reels 580–4,516; 07:00 reels 336–5,110; 21:00 money reels 341–869 vs money cards 0–64; 15:00 single cards 20–102 but the 21 Dec carousel 1,177; 06:00 cards 32–72; 21 Dec 22:47 A/L announcement card 585 views but 60 shares.
+Lesson for 28 Dec – 3 Jan: (1) every 12:00 and 18:00 reel names one group and one pain they feel THIS week (year-end money worry, back to work after holidays, New Year's Eve alone, people who had a hard 2026, parents before school starts) as a question in scene 1; holiday wishes stay on cards. (2) 18:00 is the strongest slot: put the most emotional hook there. (3) Money: reels beat cards 10×; keep cards short and use the A/B ask. (4) 3 PM: carousels beat single cards ~10×; prefer a 5-slide carousel when there is time. (5) Breaking-news moments (results day) are worth a same-night share-now card: 60 shares.
+
 ### Pillar log
 | Date | Pillar | Bank row | Slot | Buffer id | Views (later) |
 | --- | --- | --- | --- | --- | --- |
@@ -268,3 +277,9 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 | 2026-12-27 | year-end card (week plan) | – (Stop/Start/Keep carousel) | 15:00 carousel | 6b2f47541190b2fe84e07282 | |
 | 2026-12-27 | positive thought | – (Man's Search for Meaning: today your mind is yours) | 06:00 card | 6b2f47556a8dfd2bf71164a5 | |
 | 2026-12-27 | positive thought | – (The Power of Now: Sunday dread, 3 things you see) | 07:00 reel | NOT POSTED (Mac offline; script r20261227_m.json ready) | |
+| 2026-12-27 | A/L students (week plan) | – (Z-score: 5 more paths to a degree; Range) | 12:00 reel A | 6b3097007c55a0d32576f4a2 | |
+| 2026-12-27 | everyone / hard 2026 (week plan) | – (3 small wins, you are still here; Option B; 1926 in caption) | 18:00 reel B | 6b30985a08ffecf39ec57e9f | |
+| 2026-12-27 | money (card) | money bank #9 "ගෙදර වියදම් පොත" (Your Money or Your Life: track every expense 30 days, Rs. 200/day = Rs. 6,000/month) | 21:00 card | 6b30979908ffecf39ec55373 | |
+| 2026-12-28 | positive thought | – (Getting Things Done: write every task on one sheet, start the first) | 07:00 reel | 6b30985b3b7750b7ea4d3e35 | |
+| 2026-12-28 | positive thought | – (Learned Optimism: this too is temporary) | 06:00 card | 6b30979aeecc05c0d3cf7d48 | |
+| 2026-12-28 | real-moment card (year end) | – (2026ට දවස් 4යි: 2027 dream A/B/C/D) | 15:00 card | 6b30979908ffecf39ec55374 | |
