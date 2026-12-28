@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-29",
+ "topic": "Morning reel 07:00 29 Dec (Tue). People back at work after the holidays who find it hard to get up. Tiny Habits (BJ Fogg): do one tiny thing and celebrate right away. Action: drink a glass of water, smile and say 'හරි, මට පුළුවන්'. Share: a friend who is lazy in the mornings.",
+ "voice": "නිවාඩුවෙන් පස්සේ, උදේ නැගිටින්න අමාරුද? ... බී ජේ ෆොග්ගේ ටයිනි හැබිට්ස් පොතේ කියනවා, පොඩි දෙයක් කරලා, ඒ මොහොතේම ඔයාටම සුබ පතන්න කියලා. ... අද උදේ, වතුර වීදුරුවක් බොන්න. ... ඊට පස්සේ හිනාවෙලා කියන්න, හරි, මට පුළුවන්. ... ඒ පොඩි සතුට, දවසේ ඊළඟ පියවරට ශක්තිය දෙනවා. ... උදේ කම්මැලි යාළුවාට share කරන්න. Follow කරන්න, හෙට උදේත් එකට. හැමදාම උදේ 7ට E Positive.",
+ "scenes": [
+  {
+   "art": "sunrise",
+   "caption": "නැගිටින්න<br><b>අමාරුද?</b>",
+   "kicker": "නිවාඩුවෙන් පස්සේ"
+  },
+  {
+   "art": "plant",
+   "caption": "පොඩි දෙයක්<br><b>+ සතුට</b>",
+   "kicker": "Tiny Habits · BJ Fogg"
+  },
+  {
+   "art": "tea",
+   "caption": "වතුර<br><b>වීදුරුවක්</b>",
+   "kicker": "අද උදේ"
+  },
+  {
+   "art": "heart",
+   "caption": "හරි,<br><b>මට පුළුවන්</b>",
+   "kicker": "හිනාවෙලා කියන්න"
+  },
+  {
+   "art": "battery_full",
+   "caption": "ඊළඟ පියවරට<br><b>ශක්තිය</b>",
+   "kicker": "පොඩි සතුට"
+  },
+  {
+   "art": "endcard",
+   "caption": "හැමදාම<br><b>උදේ 7ට</b>",
+   "kicker": "කම්මැලි යාළුවාට 🔁 · Follow"
+  }
+ ]
+}

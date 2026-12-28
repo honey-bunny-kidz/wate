@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-28",
+ "topic": "Reel B 18:00 28 Dec (Mon, relax bank row 1, office). Office workers in the last week of the year: work still in the head at home. Deep Work (Cal Newport): a shutdown ritual. Three steps: write tomorrow's top task, close the bag/laptop, say 'අද වැඩ ඉවරයි'. Comment 'ඉවරයි'. Share: a tired colleague. Follow: tomorrow 5 minutes for mothers doing house work.",
+ "voice": "ඔෆිස් එකෙන් ගෙදර ආවත්, ඔළුව තාම වැඩේද? අවුරුද්දේ අන්තිම සතියේ, ඉවර කරන්න දේවල් ගොඩයි නේද? ... හෙමින් හුස්මක් ගන්න. මේක විනාඩියක වැඩක් විතරයි. ... කැල් නිව්පෝට්ගේ ඩීප් වර්ක් පොතේ කියනවා, වැඩ දවස ඉවර කරන්න පොඩි චාරිත්‍රයක් ඕනේ කියලා. ඒකට කියන්නේ shutdown කියලා. ... පළවෙනි දේ. හෙට කරන්න ඕන වැදගත්ම වැඩේ, එක කොළයක ලියන්න. එතකොට ඔළුවට ඒක මතක තියාගන්න ඕනේ නෑ. ... දෙවෙනි දේ. බෑග් එක වහලා, ලැප්ටොප් එක පැත්තකින් තියන්න. ... තුන්වෙනි දේ. හෙමින් කියන්න, අද වැඩ ඉවරයි. ... දැන් ඉතුරු වෙලාව, ඔයාගේ ගෙදරට, ඔයාටම. ... අද වැඩ ඉවර නම්, ඉවරයි කියලා කමෙන්ට් කරන්න. මහන්සි වෙලා ඉන්න කලීග් කෙනෙක්ට share කරන්න. Follow කරන්න, හෙට ගෙදර වැඩ කරන අම්මලාට විනාඩි පහක්.",
+ "scenes": [
+  {
+   "art": "battery_low",
+   "caption": "ඔළුව තාම<br><b>වැඩේද?</b>",
+   "kicker": "අවුරුද්දේ අන්තිම සතිය"
+  },
+  {
+   "art": "tea",
+   "caption": "හෙමින්<br><b>හුස්මක්</b>",
+   "kicker": "විනාඩියක වැඩක්"
+  },
+  {
+   "art": "lamps_two",
+   "caption": "වැඩ දවසට<br><b>shutdown</b>",
+   "kicker": "Deep Work · Cal Newport"
+  },
+  {
+   "art": "bird_one",
+   "caption": "1. හෙට වැඩේ<br><b>ලියන්න</b>",
+   "kicker": "ඔළුවේ තියාගන්න එපා"
+  },
+  {
+   "art": "phone_off",
+   "caption": "2. බෑග් එක<br><b>වහන්න</b>",
+   "kicker": "ලැප්ටොප් එක පැත්තකට"
+  },
+  {
+   "art": "moon_reach",
+   "caption": "3. අද වැඩ<br><b>ඉවරයි</b>",
+   "kicker": "හෙමින් කියන්න"
+  },
+  {
+   "art": "family_tea",
+   "caption": "ඉතුරු වෙලාව<br><b>ඔයාට</b>",
+   "kicker": "ගෙදරට · ඔයාටම"
+  },
+  {
+   "art": "endcard",
+   "caption": "කමෙන්ට්<br><b>ඉවරයි</b>",
+   "kicker": "මහන්සි කලීග්ට 🔁 · Follow"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-28",
+ "topic": "Money reel 21:00 28 Dec (Mon, money bank row 6). Salaried workers whose pay runs out before month end. Side Hustle (Chris Guillebeau): start a small income from something you already know, no big business. 4 hours on a weekend: tuition, cake, sewing, typing, phone repair. Rs. 600 an hour x 4 = Rs. 2,400 a weekend, close to Rs. 10,000 a month. Honest: smaller than a salary, no quick-profit promises. A already do / B start in 2027. Share: a friend who says the salary isn't enough.",
+ "voice": "පඩිය මාසය ඉවර වෙන්න කලින් ඉවරද? සති අන්තයේ පැය හතරක් ගැන හිතලා බලන්න. ... ක්‍රිස් ගිලබෝගේ සයිඩ් හසල් පොතේ කියනවා, ලොකු ව්‍යාපාරයක් නැතුව, ඔයා දැනටමත් දන්න දෙයකින් පොඩි ආදායමක් පටන් ගන්න පුළුවන් කියලා. ... සෙනසුරාදා හෝ ඉරිදා, පැය හතරක් විතරක් වෙන් කරන්න. ටියුෂන්, කේක්, මැසීම, ටයිප් කිරීම, නැත්නම් ෆෝන් හදන එක. ... පැයට රුපියල් හයසියයක් හම්බවුණොත්, සති අන්තයකට රුපියල් දෙදාස් හාරසියයයි. මාසෙට රුපියල් දහදාහකට කිට්ටුයි. ... ඒක පඩියට වඩා පොඩියි. ඒත් ණය නැතුව මාසය ඉවර කරන්න, ඒ ඇති වෙන්න පුළුවන්. ඉක්මන් ලාභ පොරොන්දු වෙන පණිවිඩ විශ්වාස කරන්න එපා. ... A, මම දැනටමත් කරනවා. B, 2027 පටන් ගන්නවා. කමෙන්ට් කරන්න. ... පඩිය මදි කියන යාළුවාට share කරන්න. Follow කරන්න, හෙට ගෙවල්වල වියදම් අඩු කරන අදහසක්.",
+ "scenes": [
+  {
+   "art": "coins_10",
+   "caption": "පඩිය<br><b>ඉක්මනට ඉවරද?</b>",
+   "kicker": "සති අන්තයේ පැය 4ක්"
+  },
+  {
+   "art": "bulb",
+   "caption": "දන්න දෙයින්<br><b>ආදායමක්</b>",
+   "kicker": "Side Hustle · Chris Guillebeau"
+  },
+  {
+   "art": "hourglass_24",
+   "caption": "සති අන්තයේ<br><b>පැය 4ක්</b>",
+   "kicker": "ටියුෂන් · කේක් · මැසීම · ටයිප්"
+  },
+  {
+   "art": "coins_30",
+   "caption": "රු. 600 × 4<br><b>= රු. 2,400</b>",
+   "kicker": "මාසෙට රු. 10,000ට කිට්ටු"
+  },
+  {
+   "art": "rocks_jar",
+   "caption": "ඉක්මන් ලාභ<br><b>එපා</b>",
+   "kicker": "ණය නැතුව මාසය ඉවර කරන්න"
+  },
+  {
+   "art": "plant",
+   "caption": "A දැනටමත්<br><b>B 2027</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට<br><b>වියදම් අඩුවට</b>",
+   "kicker": "පඩිය මදි යාළුවාට 🔁 · Follow"
+  }
+ ]
+}

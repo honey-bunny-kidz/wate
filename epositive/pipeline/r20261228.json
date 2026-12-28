@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-28",
+ "topic": "Reel A 12:00 28 Dec (Mon). 2027ට එකට යමු, step 1/4: thank the hard year. Group: people who had a painful 2026 (job, money, health, plans that failed). Antifragile (Nassim Taleb): some things grow stronger from shocks, like muscles after exercise. Action: tonight write 3 lessons on paper (people, money, yourself). Comment one word. Share: the friend who stood with you in 2026. Follow: tomorrow step 2, let go of one worry.",
+ "voice": "2026 ඔයාට රිදුණු අවුරුද්දක්ද? රැකියාව, සල්ලි, සෞඛ්‍යය, නැත්නම් හිතපු දේ නොවුණු එක. ... අද ඉඳන් අපි 2027ට එකට යමු. පියවර එක. අමාරු අවුරුද්දට ස්තූති කරමු. ... නසීම් තලෙබ්ගේ ඇන්ටිෆ්‍රැජයිල් පොතේ කියනවා, සමහර දේවල් කම්පනයකින් කැඩෙන්නේ නෑ, තවත් ශක්තිමත් වෙනවා කියලා. ව්‍යායාම කරාම මස්පිඬු වගේ. ... ඔයාත් එහෙමයි. 2026 ඔයාව කැඩුවේ නෑ. ඔයාට දෙයක් ඉගැන්නුවා. ... අද රෑ කොළයක පාඩම් තුනක් ලියන්න. එකක් මිනිස්සු ගැන. එකක් සල්ලි ගැන. එකක් ඔයා ගැනම. ... අමාරු වෙලාවේ ළඟ හිටියේ කවුද කියලා, දැන් ඔයා හොඳටම දන්නවා. ඒකත් පාඩමක්. ... ඔයාගේ 2026 පාඩම, එක වචනයකින් කමෙන්ට් කරන්න. ... 2026 ඔයා එක්ක හිටපු යාළුවාට මේක share කරන්න. Follow කරන්න, හෙට පියවර දෙක, එක කනස්සල්ලක් අතහරිමු.",
+ "scenes": [
+  {"art": "rain_cloud", "caption": "2026<br><b>රිදුණාද?</b>", "kicker": "රැකියාව · සල්ලි · සෞඛ්‍යය"},
+  {"art": "steps", "caption": "2027ට<br><b>එකට යමු</b>", "kicker": "පියවර 1/4 · අවුරුද්දට ස්තූතිය"},
+  {"art": "bamboo_roots", "caption": "කම්පනයෙන්<br><b>ශක්තිමත්</b>", "kicker": "Antifragile · Nassim Taleb"},
+  {"art": "rain_sun", "caption": "කැඩුවේ නෑ<br><b>ඉගැන්නුවා</b>", "kicker": "2026 ඔයාට දුන්න පාඩම"},
+  {"art": "notebook_3", "caption": "අද රෑ<br><b>පාඩම් 3ක්</b>", "kicker": "මිනිස්සු · සල්ලි · මම"},
+  {"art": "umbrella", "caption": "ළඟ හිටියේ<br><b>කවුද?</b>", "kicker": "ඒකත් පාඩමක්"},
+  {"art": "heart", "caption": "එක<br><b>වචනයක්</b>", "kicker": "ඔයාගේ 2026 පාඩම · කමෙන්ට්"},
+  {"art": "endcard", "caption": "හෙට<br><b>පියවර 2</b>", "kicker": "2026 හිටපු යාළුවාට 🔁 · Follow"}
+ ]
+}
