@@ -232,6 +232,8 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 
 - 27 Dec run (Sun): 26 Dec = 1,308 impressions so far (6 posts, reach 1,188, 0 shares; metrics as of 27 Dec 03:31 UTC, still filling in). Best 26 Dec: 12:00 A/L re-sit reel 1,222; 9 AM Safety Day card 34; 6 AM card 32; 3 PM '2026 in 3 words' card 20; 9 PM money card 0 so far (18:00 reel B never went out: Mac offline). Week 21–27 Dec running total (21 Dec 00:00 – 27 Dec 10:20 Colombo): 72,832 / 460,000 (16%), reach 63,366, 152 shares, 31 comments, 56 posts. The 460k goal was not reached.
 
+- 28 Dec run (Mon): 27 Dec = 406 impressions so far (7 posts, reach 359, 0 shares; metrics as of 28 Dec 06:20 UTC, still filling in). Best 27 Dec: 12:00 Z-score reel 346; 15:00 Stop/Start/Keep carousel 39; 6 AM card 21; 18:00 'hard 2026' reel and 21:00 money card not counted yet. Week 21–27 Dec final (as of 28 Dec): about 73,200 / 460,000 (16%). New week 28 Dec – 3 Jan starts at 0. Today: 2027 journey step 1 (people who had a painful 2026) at 12:30, office shutdown (relax row 1) at 18:00, Side Hustle money reel (bank row 6) at 21:00.
+
 ### Weekly review 21–27 Dec (Sun 27 Dec)
 Total 72,832 impressions (goal 460,000, 16%), reach 63,366, 152 shares, 31 comments, followers goal not checkable from Buffer. One reel made 56% of the week: 22 Dec 18:00 A/L 'not the result you hoped' 40,742 (76 shares, 20 comments).
 By group + real pain (reels): A/L not-hoped 40,742 · 7 AM 'අද අමාරු කෙනෙක් හම්බවුණොත්?' 5,110 · O/L 3 months 4,516 · Poya-night neighbour kindness 3,845 · O/L parents one word 3,584 · Poya 7 AM reason to get up 2,393 · A/L passed 1,277 · A/L re-sit 1,222. Median ≈ 3,700.
@@ -283,3 +285,9 @@ Lesson for 28 Dec – 3 Jan: (1) every 12:00 and 18:00 reel names one group and 
 | 2026-12-28 | positive thought | – (Getting Things Done: write every task on one sheet, start the first) | 07:00 reel | 6b30985b3b7750b7ea4d3e35 | |
 | 2026-12-28 | positive thought | – (Learned Optimism: this too is temporary) | 06:00 card | 6b30979aeecc05c0d3cf7d48 | |
 | 2026-12-28 | real-moment card (year end) | – (2026ට දවස් 4යි: 2027 dream A/B/C/D) | 15:00 card | 6b30979908ffecf39ec55374 | |
+| 2026-12-28 | hope journey 2027 (step 1/4) | – (people hurt by 2026: thank the hard year, 3 lessons; Antifragile) | 12:30 reel A | 6b320174463a1e3678bf49da | |
+| 2026-12-28 | relax (office) | relax bank #1 "ඔෆිස් එකෙන් එද්දී ඔළුව තාම වැඩේද?" (Deep Work shutdown) | 18:00 reel B | 6b320350da623337d27cdd61 | |
+| 2026-12-28 | money (reel) | money bank #6 "සති අන්තයේ පැය 4ක් = අමතර ආදායමක්?" (Side Hustle; Rs. 600 × 4 = Rs. 2,400) | 21:00 reel | 6b320351463a1e3678c00daf | |
+| 2026-12-29 | success story (carousel) | success #3 Yohani: May 2021 cover → 100 M YouTube views by Sep 2021 (checked: Wikipedia + Daily Mirror 11 Sep 2021) | 15:00 carousel | 6b320352cd21efd262ede49c | |
+| 2026-12-29 | positive thought | – (Tiny Habits: glass of water + 'හරි, මට පුළුවන්') | 07:00 reel | 6b320352cd21efd262ede49e | |
+| 2026-12-29 | positive thought | – (The 7 Habits: begin with the end, one sentence for tonight) | 06:00 card | 6b32035365381f754b90a93b | |
