@@ -650,5 +650,16 @@ ART["flask"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='27
 ART["gift"] = "<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='270' r='220' fill='#F4A623' opacity='.15'/>\n  <rect x='170' y='230' width='260' height='200' rx='14' fill='#E76F51'/><rect x='150' y='180' width='300' height='70' rx='14' fill='#F4845F'/>\n  <rect x='280' y='180' width='40' height='250' fill='#F4A623'/><rect x='150' y='200' width='300' height='0' fill='none'/>\n  <path d='M300 180 C250 110 190 130 215 170 C230 190 270 185 300 180z' fill='#F4A623'/><path d='M300 180 C350 110 410 130 385 170 C370 190 330 185 300 180z' fill='#F4A623'/>\n  <circle cx='300' cy='180' r='16' fill='#E0901A'/><circle cx='120' cy='120' r='8' fill='#F4A623'/><circle cx='480' cy='100' r='6' fill='#F4A623'/><circle cx='500' cy='300' r='7' fill='#F4A623'/></svg>"
 ART["star"] = "<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='250' r='220' fill='#F4A623' opacity='.15'/>\n  <path d='M300 70 L345 190 L470 195 L372 272 L408 395 L300 322 L192 395 L228 272 L130 195 L255 190z' fill='#F4A623'/>\n  <path d='M300 120 L330 200 L300 280 L270 200z' fill='#FFF3C4' opacity='.7'/>\n  <circle cx='110' cy='110' r='7' fill='#F4A623'/><circle cx='500' cy='90' r='9' fill='#F4A623'/><circle cx='480' cy='420' r='6' fill='#F4A623'/><circle cx='130' cy='430' r='8' fill='#F4A623'/></svg>"
 
+# 29 Dec: worry written on paper (Carnegie: write the worry down) - sheet with scribble lines, a pencil and a small grey cloud.
+ART["worry_note"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='270' r='230' fill='{SUN}' opacity='.13'/>"
+  f"<rect x='170' y='110' width='260' height='330' rx='14' fill='{CREAM}' transform='rotate(-5 300 275)'/>"
+  f"<g transform='rotate(-5 300 275)' stroke='{TEAL}' stroke-width='9' stroke-linecap='round' opacity='.75'>"
+  f"<path d='M205 190 q20 -14 40 0 t40 0 t40 0 t40 0'/><path d='M205 245 q20 -14 40 0 t40 0 t40 0'/>"
+  f"<path d='M205 300 q20 -14 40 0 t40 0 t40 0 t40 0'/><path d='M205 355 q20 -14 40 0 t40 0'/></g>"
+  f"<g transform='rotate(35 450 330)'><rect x='435' y='200' width='30' height='190' rx='6' fill='{SUN}'/>"
+  f"<polygon points='435,390 465,390 450,425' fill='#E8C9A0'/><polygon points='444,410 456,410 450,425' fill='{DEEP}'/>"
+  f"<rect x='435' y='192' width='30' height='16' rx='4' fill='#E76F51'/></g>"
+  f"<g fill='#B8C4C6'><circle cx='150' cy='110' r='30'/><circle cx='185' cy='95' r='38'/><circle cx='222' cy='112' r='28'/><rect x='130' y='110' width='110' height='28' rx='14'/></g></svg>")
+
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

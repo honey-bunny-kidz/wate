@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-29",
+ "topic": "Reel B 18:00 29 Dec (Tue, relax bank row 3, mothers / house work). Mothers and wives in the school holidays: children home, guests, year-end cleaning, house work never ends. Self-Compassion (Kristin Neff): speak to yourself as kindly as to a friend. Action: stop for 5 minutes with tea, breathe, say 'අද මම ගොඩක් දේවල් කළා. ඒ ඇති.' Comment 'තේ'. Share: your mother or wife. Follow: tomorrow for parents.",
+ "voice": "ගෙදර වැඩ කවදාවත් ඉවර වෙන්නේ නෑ නේද? නිවාඩු කාලේ, ළමයි ගෙදර, අමුත්තෝ, අවුරුද්ද ඉවර වෙන්න කලින් අස්පස් කිරීම. ... අම්මේ, මේ විනාඩිය ඔයාට. ... ක්‍රිස්ටින් නෆ්ගේ සෙල්ෆ් කම්පැෂන් පොතේ කියනවා, අපි යාළුවෙකුට කතා කරන තරම් කාරුණිකව, අපිටත් කතා කරන්න ඕනේ කියලා. ... අද, වැඩ මැද්දේ විනාඩි පහකට නවතින්න. තේ කෝප්පයක් හදාගන්න. ... වාඩිවෙලා, හෙමින් හුස්මක් ගන්න. ආයෙත් එකක්. ... පිඟන් ටික ටිකක් ඉන්නවා. ගෙදර ටිකක් ඉවසයි. ... ඔයාටම කියන්න, අද මම ගොඩක් දේවල් කළා. ඒ ඇති. ... විනාඩි පහ ගත්තා නම්, තේ කියලා කමෙන්ට් කරන්න. ... අම්මට, නැත්නම් බිරිඳට මේක share කරන්න. Follow කරන්න, හෙට දෙමව්පියන්ට පොඩි දෙයක්.",
+ "scenes": [
+  {"art": "battery_low", "caption": "ගෙදර වැඩ<br><b>ඉවර නෑ?</b>", "kicker": "නිවාඩු · ළමයි · අමුත්තෝ"},
+  {"art": "lotus", "caption": "අම්මේ,<br><b>මේ ඔයාට</b>", "kicker": "එක විනාඩියක්"},
+  {"art": "heart", "caption": "ඔයාටත්<br><b>කාරුණිකව</b>", "kicker": "Self-Compassion · Kristin Neff"},
+  {"art": "tea", "caption": "විනාඩි 5ක්<br><b>තේ එකක්</b>", "kicker": "වැඩ මැද්දේ නවතින්න"},
+  {"art": "lamps_two", "caption": "හෙමින්<br><b>හුස්මක්</b>", "kicker": "වාඩිවෙලා · ආයෙත් එකක්"},
+  {"art": "family_tea", "caption": "ගෙදර<br><b>ඉවසයි</b>", "kicker": "පිඟන් ටිකක් ඉන්නවා"},
+  {"art": "trophy", "caption": "අද මම<br><b>ගොඩක් කළා</b>", "kicker": "ඒ ඇති"},
+  {"art": "star", "caption": "කමෙන්ට්<br><b>තේ</b>", "kicker": "විනාඩි 5 ගත්තා නම්"},
+  {"art": "endcard", "caption": "අම්මට<br><b>share</b>", "kicker": "අම්මට / බිරිඳට 🔁 · Follow"}
+ ]
+}

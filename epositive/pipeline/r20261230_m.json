@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-30",
+ "topic": "Morning reel 07:00 30 Dec (Wed). People who slept late in the holidays and wake up heavy-eyed. Why We Sleep (Matthew Walker): morning daylight tells the body the day has started. Action: before the phone, 2 minutes at a window facing the light, slow breaths. Share: a friend who sleeps late.",
+ "voice": "ඊයේ රෑ නින්ද මදිද? උදේම ඇස් බරද? ... මැතිව් වෝකර්ගේ වයි වී ස්ලීප් පොතේ කියනවා, උදේ එළිය ශරීරයට කියනවා, දවස පටන් ගත්තා කියලා. ... අද උදේ, ෆෝන් එක බලන්න කලින්, ජනේලය ළඟට යන්න. ... විනාඩි දෙකක්, එළියට මූණ දීලා, හෙමින් හුස්ම ගන්න. ... ඔළුව හෙමින් ඇහැරෙයි. ... රෑ පරක්කු වෙලා නිදාගන්න යාළුවාට share කරන්න. Follow කරන්න, හෙට උදේත් එකට. හැමදාම උදේ 7ට E Positive.",
+ "scenes": [
+  {"art": "moon_2am", "caption": "නින්ද<br><b>මදිද?</b>", "kicker": "ඊයේ රෑ පරක්කුද"},
+  {"art": "sunrise", "caption": "උදේ<br><b>එළිය</b>", "kicker": "Why We Sleep · Matthew Walker"},
+  {"art": "phone_off", "caption": "ෆෝන් එකට<br><b>කලින්</b>", "kicker": "ජනේලය ළඟට"},
+  {"art": "plant", "caption": "විනාඩි<br><b>දෙකක්</b>", "kicker": "එළියට මූණ දීලා"},
+  {"art": "battery_full", "caption": "ඔළුව<br><b>ඇහැරෙයි</b>", "kicker": "හෙමින්"},
+  {"art": "endcard", "caption": "හැමදාම<br><b>උදේ 7ට</b>", "kicker": "රෑ නිදි මරන යාළුවාට 🔁 · Follow"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-29",
+ "topic": "Reel A 12:00 29 Dec (Tue). 2027ට එකට යමු, step 2/4: let go of one worry. Group: people carrying a money/job/home worry into 2027. How to Stop Worrying and Start Living (Dale Carnegie): write the worry down, then what you can do about it, decide, start. Split into can / can't; let go of the can't; do one small 'can' thing tomorrow. Comment the worry you let go in one word. Share: a friend who always worries. Follow: tomorrow step 3, forgive one thing.",
+ "voice": "2027ට අරන් යන්න බය හිතෙන කනස්සල්ලක් තියෙනවද? සල්ලි, රැකියාව, ගෙදර ප්‍රශ්න. ... 2027ට එකට යමු. පියවර දෙක. එක කනස්සල්ලක් අතහරිමු. ... ඩේල් කාර්නගීගේ පොතක කියනවා, කනස්සල්ල ඔළුවේ තියාගන්නේ නැතුව, කොළයක ලියන්න කියලා. ලිව්වම ඒක පොඩි වෙනවා. ... දැන් ඒක කොටස් දෙකකට බෙදන්න. මට කරන්න පුළුවන් දේ. මට කරන්න බැරි දේ. ... බැරි දේ, හෙමින් අතහරින්න. ඒක ඔයාගේ වරදක් නෙවෙයි. ... පුළුවන් දේ අතරින් එක පොඩි වැඩක්, හෙට කරන්න. එක කෝල් එකක්, එක ගණනක්, එක ප්‍රශ්නයක්. ... අද අමාරුනම්, පියවර බාගයක් වුණත් කමක් නෑ. ... ඔයා අතහරින කනස්සල්ල, එක වචනයකින් කමෙන්ට් කරන්න. ... හැමදාම කනස්සලු වෙන යාළුවාට මේක share කරන්න. Follow කරන්න, හෙට පියවර තුන, එක දෙයකට සමාව දෙමු.",
+ "scenes": [
+  {"art": "mountain", "caption": "2027ට<br><b>බයද?</b>", "kicker": "සල්ලි · රැකියාව · ගෙදර"},
+  {"art": "steps", "caption": "2027ට<br><b>එකට යමු</b>", "kicker": "පියවර 2/4 · කනස්සල්ලක් අතහරිමු"},
+  {"art": "worry_note", "caption": "කොළයක<br><b>ලියන්න</b>", "kicker": "How to Stop Worrying · Dale Carnegie"},
+  {"art": "circles", "caption": "පුළුවන් /<br><b>බැරි</b>", "kicker": "කොටස් දෙකකට බෙදන්න"},
+  {"art": "bird_one", "caption": "බැරි දේ<br><b>අතහරින්න</b>", "kicker": "ඔයාගේ වරදක් නෙවෙයි"},
+  {"art": "plant", "caption": "හෙට<br><b>එක වැඩක්</b>", "kicker": "කෝල් එකක් · ගණනක් · ප්‍රශ්නයක්"},
+  {"art": "heart", "caption": "බාගයක් වුණත්<br><b>කමක් නෑ</b>", "kicker": "අද අමාරුනම්"},
+  {"art": "rain_sun", "caption": "එක<br><b>වචනයක්</b>", "kicker": "ඔයා අතහරින කනස්සල්ල · කමෙන්ට්"},
+  {"art": "endcard", "caption": "හෙට<br><b>පියවර 3</b>", "kicker": "කනස්සලු යාළුවාට 🔁 · Follow"}
+ ]
+}
