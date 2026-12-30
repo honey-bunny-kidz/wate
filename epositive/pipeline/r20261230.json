@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-30",
+ "topic": "Reel A 12:00 30 Dec (Wed). 2027ට එකට යමු, step 3/4: forgive one thing. Group: people still hurting from something someone did in 2026 (and people angry at themselves). Forgive for Good (Fred Luskin): forgiveness is for your own peace; it doesn't mean what happened was okay or that you must get close again. Action tonight: pick one small hurt, say 'I won't carry this into 2027'; forgive yourself too. Comment 'සමාව'. Share: a friend whose heart is hurt. Follow: tomorrow the last step, a letter to your 2027 self.",
+ "voice": "2026 කවුරු හරි ඔයාගේ හිත රිදෙව්වද? ඒ බර තාම හිතේ තියෙනවද? ... 2027ට එකට යමු. පියවර තුන. එක දෙයකට සමාව දෙමු. ... ෆ්‍රෙඩ් ලස්කින්ගේ ෆොගිව් ෆෝ ගුඩ් පොතේ කියනවා, සමාව දෙන්නේ අනිත් කෙනාට නෙවෙයි, අපේම හිතේ සාමයට කියලා. ... සමාව දෙනවා කියන්නේ, වුණ දේ හරි කියන එක නෙවෙයි. ආයෙත් ළං වෙන්න ඕනෙත් නෑ. ... අද රෑ, එක පොඩි දෙයක් තෝරගන්න. අමාරුනම්, පියවර බාගයක් වුණත් කමක් නෑ. ... හිතින් කියන්න, මම මේ බර 2027ට අරන් යන්නේ නෑ. ... ඔයාටත් සමාව දෙන්න. 2026 ඔයා උත්සාහ කළා. ... සමාව දුන්නා නම්, සමාව කියලා කමෙන්ට් කරන්න. ... හිත රිදිලා ඉන්න යාළුවෙකුට මේක share කරන්න. Follow කරන්න, හෙට අවසාන පියවර, 2027 ඔයාට ලියුමක්.",
+ "scenes": [
+  {"art": "rain_cloud", "caption": "හිත<br><b>රිදෙව්වද?</b>", "kicker": "2026 බර තාම හිතේද"},
+  {"art": "steps", "caption": "2027ට<br><b>එකට යමු</b>", "kicker": "පියවර 3/4 · සමාව දෙමු"},
+  {"art": "lotus", "caption": "ඔයාගේ<br><b>සාමයට</b>", "kicker": "Forgive for Good · Fred Luskin"},
+  {"art": "umbrella", "caption": "හරි කියන එක<br><b>නෙවෙයි</b>", "kicker": "ආයෙත් ළං වෙන්න ඕනෙත් නෑ"},
+  {"art": "plant", "caption": "එක පොඩි<br><b>දෙයක්</b>", "kicker": "බාගයක් වුණත් කමක් නෑ"},
+  {"art": "bird_one", "caption": "2027ට<br><b>අරන් යන්නේ නෑ</b>", "kicker": "හිතින් කියන්න"},
+  {"art": "heart", "caption": "ඔයාටත්<br><b>සමාව</b>", "kicker": "2026 ඔයා උත්සාහ කළා"},
+  {"art": "rain_sun", "caption": "කමෙන්ට්<br><b>සමාව</b>", "kicker": "සමාව දුන්නා නම්"},
+  {"art": "endcard", "caption": "හෙට<br><b>පියවර 4</b>", "kicker": "හිත රිදුණ යාළුවාට 🔁 · Follow"}
+ ]
+}
