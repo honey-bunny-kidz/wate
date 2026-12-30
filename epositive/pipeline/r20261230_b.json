@@ -3,14 +3,50 @@
  "topic": "Reel B 18:00 30 Dec (Wed = parents; relax bank row 5 'ළමයින් නිදාගත්තට පස්සේ විනාඩි 10'). Parents worn out in the school holidays (children home all day). Rest (Alex Soojung-Kim Pang): rest is not laziness, it is where tomorrow's energy comes from. Action tonight: 10 minutes only for you after the children sleep: no phone, no house work; warm water, the sky, slow breaths. Comment: tea / sky / sleep. Share: your partner, give them 10 minutes too. Soft style.",
  "voice": "නිවාඩු කාලේ ළමයි මුළු දවසම ගෙදර. රෑ වෙද්දී ඔයා හොඳටම මහන්සිද? ... අම්මේ, තාත්තේ, මේ විනාඩිය ඔයාලට. ... ඇලෙක්ස් පෑංගේ රෙස්ට් පොතේ කියනවා, විවේකය කියන්නේ කම්මැලිකමක් නෙවෙයි, හෙට ශක්තිය එන තැන කියලා. ... අද රෑ, ළමයි නිදාගත්තට පස්සේ, විනාඩි දහයක් ඔයාට විතරක් තියාගන්න. ... ෆෝන් එක නෙවෙයි. ගෙදර වැඩ නෙවෙයි. ... උණු වතුර වීදුරුවක්, ජනේලයෙන් අහස, නැත්නම් ඇස් පියාගෙන හෙමින් හුස්ම. ... හෙට ළමයින්ට ඔයා ඕනේ. විවේක ගත්ත ඔයා. ... ඔයාගේ විනාඩි දහය මොකටද? තේ, අහස, නින්ද. කමෙන්ට් කරන්න. ... ඔයාගේ සහකරුට මේක share කරන්න. අද රෑ එයාටත් විනාඩි දහයක් දෙන්න. Follow කරන්න, හෙට අවුරුද්දේ අන්තිම දවස.",
  "scenes": [
-  {"art": "family_tea", "caption": "රෑ වෙද්දී<br><b>මහන්සිද?</b>", "kicker": "නිවාඩුවට ළමයි ගෙදර"},
-  {"art": "heart", "caption": "අම්මේ, තාත්තේ<br><b>ඔයාලට</b>", "kicker": "මේ විනාඩිය"},
-  {"art": "battery_full", "caption": "විවේකය<br><b>ශක්තියයි</b>", "kicker": "Rest · Alex Soojung-Kim Pang"},
-  {"art": "moon_8", "caption": "විනාඩි 10ක්<br><b>ඔයාට</b>", "kicker": "ළමයි නිදාගත්තට පස්සේ"},
-  {"art": "phone_off", "caption": "ෆෝන් එපා<br><b>වැඩ එපා</b>", "kicker": "විනාඩි 10ක් විතරයි"},
-  {"art": "tea", "caption": "වතුර · අහස<br><b>හුස්ම</b>", "kicker": "ඇස් පියාගෙන හෙමින්"},
-  {"art": "sunrise", "caption": "හෙට<br><b>ඔයා ඕනේ</b>", "kicker": "විවේක ගත්ත ඔයා"},
-  {"art": "lamps_two", "caption": "තේ · අහස<br><b>නින්ද?</b>", "kicker": "කමෙන්ට් කරන්න"},
-  {"art": "endcard", "caption": "සහකරුට<br><b>share</b>", "kicker": "එයාටත් විනාඩි 10ක් 🔁 · Follow"}
+  {
+   "art": "family_tea",
+   "caption": "රෑ වෙද්දී<br><b>මහන්සිද?</b>",
+   "kicker": "නිවාඩුවට ළමයි ගෙදර"
+  },
+  {
+   "art": "heart",
+   "caption": "අම්මේ, තාත්තේ<br><b>ඔයාලට</b>",
+   "kicker": "මේ විනාඩිය"
+  },
+  {
+   "art": "battery_full",
+   "caption": "විවේකය<br><b>ශක්තියයි</b>",
+   "kicker": "Rest · Alex Soojung-Kim Pang"
+  },
+  {
+   "art": "lotus",
+   "caption": "විනාඩි 10ක්<br><b>ඔයාට</b>",
+   "kicker": "ළමයි නිදාගත්තට පස්සේ"
+  },
+  {
+   "art": "phone_off",
+   "caption": "ෆෝන් එපා<br><b>වැඩ එපා</b>",
+   "kicker": "විනාඩි 10ක් විතරයි"
+  },
+  {
+   "art": "tea",
+   "caption": "වතුර · අහස<br><b>හුස්ම</b>",
+   "kicker": "ඇස් පියාගෙන හෙමින්"
+  },
+  {
+   "art": "sunrise",
+   "caption": "හෙට<br><b>ඔයා ඕනේ</b>",
+   "kicker": "විවේක ගත්ත ඔයා"
+  },
+  {
+   "art": "lamps_two",
+   "caption": "තේ · අහස<br><b>නින්ද?</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "සහකරුට<br><b>share</b>",
+   "kicker": "එයාටත් විනාඩි 10ක් 🔁 · Follow"
+  }
  ]
 }

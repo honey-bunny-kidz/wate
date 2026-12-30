@@ -3,12 +3,40 @@
  "topic": "Money reel 21:00 30 Dec (Wed, money bank row 12 '2027 සල්ලි ඉලක්කය: එකයි', The ONE Thing, Gary Keller). People who make ten money resolutions and drop them by February. One money goal for 2027: e.g. save Rs. 60,000 = Rs. 5,000 a month = about Rs. 165 a day; on the 1st of every month a 5-minute check; if behind, make the step smaller, don't stop. A savings goal / B debt goal. Share: a friend who always makes new plans.",
  "voice": "2027ට සල්ලි ප්‍රතිඥා දහයක් දාලා, පෙබරවාරි වෙද්දී ඔක්කොම අමතක වෙනවද? ... ගැරී කෙලර්ගේ ද වන් තින්ග් පොතේ කියනවා, දේවල් දහයකට වඩා, එක දෙයකට අවධානය දෙන්න කියලා. ... ඉතින් 2027ට එක සල්ලි ඉලක්කයක් විතරක්. උදාහරණයක්, අවුරුද්දට රුපියල් හැටදාහක් ඉතුරු කරනවා. ... ඒ මාසෙට රුපියල් පන්දාහයි. දවසට රුපියල් එකසිය හැටපහක් විතර. ... හැම මාසෙම පළවෙනිදා, විනාඩි පහක් බලන්න. ඉලක්කයට යනවද? පස්සෙන් නම්, පියවර පොඩි කරන්න. නවතින්න එපා. ... A, ඉතුරු කිරීමේ ඉලක්කයක්. B, ණය ඉවර කිරීමේ ඉලක්කයක්. කමෙන්ට් කරන්න. ... හැමදාම අලුත් සැලසුම් හදන යාළුවාට share කරන්න. Follow කරන්න, හෙට රෑ නවයට තවත් සල්ලි අදහසක්.",
  "scenes": [
-  {"art": "tasks_q", "caption": "ප්‍රතිඥා 10ක්?<br><b>පෙබරවාරියට?</b>", "kicker": "2027 සල්ලි ඉලක්ක"},
-  {"art": "pct_one", "caption": "එක<br><b>ඉලක්කයයි</b>", "kicker": "The ONE Thing · Gary Keller"},
-  {"art": "coins_30", "caption": "අවුරුද්දට<br><b>රු. 60,000</b>", "kicker": "උදාහරණයක්"},
-  {"art": "coins_10", "caption": "මාසෙට<br><b>රු. 5,000</b>", "kicker": "දවසට රු. 165ක් විතර"},
-  {"art": "steps", "caption": "හැම 1වෙනිදාම<br><b>විනාඩි 5</b>", "kicker": "පස්සෙන් නම් පියවර පොඩි කරන්න"},
-  {"art": "plant", "caption": "A ඉතුරුව<br><b>B ණය</b>", "kicker": "කමෙන්ට් කරන්න"},
-  {"art": "endcard", "caption": "හෙට රෑ 9ට<br><b>සල්ලි</b>", "kicker": "සැලසුම් හදන යාළුවාට 🔁 · Follow"}
+  {
+   "art": "tasks_q",
+   "caption": "ප්‍රතිඥා 10ක්?<br><b>පෙබරවාරියට?</b>",
+   "kicker": "2027 සල්ලි ඉලක්ක"
+  },
+  {
+   "art": "star",
+   "caption": "එක<br><b>ඉලක්කයයි</b>",
+   "kicker": "The ONE Thing · Gary Keller"
+  },
+  {
+   "art": "coins_30",
+   "caption": "අවුරුද්දට<br><b>රු. 60,000</b>",
+   "kicker": "උදාහරණයක්"
+  },
+  {
+   "art": "coins_10",
+   "caption": "මාසෙට<br><b>රු. 5,000</b>",
+   "kicker": "දවසට රු. 165ක් විතර"
+  },
+  {
+   "art": "steps",
+   "caption": "හැම 1වෙනිදාම<br><b>විනාඩි 5</b>",
+   "kicker": "පස්සෙන් නම් පියවර පොඩි කරන්න"
+  },
+  {
+   "art": "plant",
+   "caption": "A ඉතුරුව<br><b>B ණය</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට රෑ 9ට<br><b>සල්ලි</b>",
+   "kicker": "සැලසුම් හදන යාළුවාට 🔁 · Follow"
+  }
  ]
 }
