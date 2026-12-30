@@ -235,6 +235,7 @@ Baseline: 15–20 Dec = 409,805 impressions (reach 329,517; 582 comments; 435 sh
 - 28 Dec run (Mon): 27 Dec = 406 impressions so far (7 posts, reach 359, 0 shares; metrics as of 28 Dec 06:20 UTC, still filling in). Best 27 Dec: 12:00 Z-score reel 346; 15:00 Stop/Start/Keep carousel 39; 6 AM card 21; 18:00 'hard 2026' reel and 21:00 money card not counted yet. Week 21–27 Dec final (as of 28 Dec): about 73,200 / 460,000 (16%). New week 28 Dec – 3 Jan starts at 0. Today: 2027 journey step 1 (people who had a painful 2026) at 12:30, office shutdown (relax row 1) at 18:00, Side Hustle money reel (bank row 6) at 21:00.
 
 - 29 Dec run (Tue): 28 Dec = 798 impressions so far (10 posts, reach 695, 18 reactions, 0 shares; metrics as of 29 Dec 02:24 UTC, per-post mostly as of 28 Dec 11:12 UTC, so the 18:00 and 21:00 reels are not counted yet). Best 28 Dec: 7:00 GTD morning reel 441; 12:30 journey step 1 reel 309; 15:00 '2026ට දවස් 4යි' card 26; 6 AM card 22. Week 28 Dec – 3 Jan running total: 798. Reach is still ~10× below the O/L/A-L weeks; today leans on worry (journey step 2) at noon and tired mothers at 18:00.
+- 30 Dec run (Wed): 29 Dec = 583 impressions so far (9 posts, reach 553, 14 reactions, 0 shares; metrics as of 30 Dec 01:21 UTC, per-post mostly as of 29 Dec 10:12 UTC, so the 18:00 and 21:00 posts show 0 yet). Best 29 Dec: 12:00 journey step 2 reel 287; 7:00 Tiny Habits morning reel 276; 6 AM card 20; 3 PM Yohani carousel 0 so far. Week 28 Dec – 3 Jan running total (28 Dec 00:00 – 30 Dec 23:59): 3,517 impressions (21 posts, reach 3,169, 3 shares). The Mac was offline at the 10:07 start, so the 31 Dec / 1 Jan cards (holiday safety net) went first.
 
 ### Weekly review 21–27 Dec (Sun 27 Dec)
 Total 72,832 impressions (goal 460,000, 16%), reach 63,366, 152 shares, 31 comments, followers goal not checkable from Buffer. One reel made 56% of the week: 22 Dec 18:00 A/L 'not the result you hoped' 40,742 (76 shares, 20 comments).
@@ -299,3 +300,8 @@ Lesson for 28 Dec – 3 Jan: (1) every 12:00 and 18:00 reel names one group and 
 | 2026-12-30 | real-moment card (year end) | – (2026 ජයග්‍රහණය, පොඩි එකක් වුණත්: comment one win) | 15:00 card | 6b33220a13c76ae06213aedc | |
 | 2026-12-30 | positive thought | – (Why We Sleep: 2 minutes of morning light before the phone) | 07:00 reel | 6b33220a7cf40506c86e28ef | |
 | 2026-12-30 | positive thought | – (Mindset: 'මට තාම බෑ') | 06:00 card | 6b33220b28d8733306dab655 | |
+| 2026-12-31 | real-moment card (year end) | – (3 questions before 2026 ends; Designing Your Life) | 15:00 carousel | 6b348ba6929979eff799d38f | |
+| 2026-12-31 | positive thought | – (Big Magic: curiosity over fear, try one small new thing) | 06:00 card | 6b348ba7929979eff799d390 | |
+| 2026-12-31 | real-moment card (New Year) | – (සුබ නව වසරක් 2027, one-word wish) | 23:30 card | 6b348ba7ee76f8b08e4d0943 | |
+| 2027-01-01 | positive thought | – (Make Your Bed: first task of 2027) | 06:00 card | 6b348ba8f825697b2296a22b | |
+| 2027-01-01 | real-moment card (New Year) | – (2027ට ඔයාගේ එක වචනය?) | 15:00 card | 6b348ba8ee76f8b08e4d0945 | |
