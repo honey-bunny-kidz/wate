@@ -305,3 +305,7 @@ Lesson for 28 Dec – 3 Jan: (1) every 12:00 and 18:00 reel names one group and 
 | 2026-12-31 | real-moment card (New Year) | – (සුබ නව වසරක් 2027, one-word wish) | 23:30 card | 6b348ba7ee76f8b08e4d0943 | |
 | 2027-01-01 | positive thought | – (Make Your Bed: first task of 2027) | 06:00 card | 6b348ba8f825697b2296a22b | |
 | 2027-01-01 | real-moment card (New Year) | – (2027ට ඔයාගේ එක වචනය?) | 15:00 card | 6b348ba8ee76f8b08e4d0945 | |
+| 2026-12-30 | hope journey 2027 (step 3/4) | – (people hurt in 2026: forgive one small thing for your own peace, forgive yourself; Forgive for Good, Fred Luskin) | 12:00 reel A | 6b348fe657756705bf992e85 | |
+| 2026-12-30 | relax (parents, Wed) | relax bank #5 "ළමයින් නිදාගත්තට පස්සේ විනාඩි 10" (Rest, Alex Soojung-Kim Pang; 1926 in caption) | 18:00 reel B | 6b349175929979eff79c4874 | |
+| 2026-12-30 | money (reel) | money bank #12 "2027 සල්ලි ඉලක්කය: එකයි" (The ONE Thing; Rs. 60,000 = Rs. 5,000/month, check on the 1st) | 21:00 reel | 6b349176929979eff79c4946 | |
+| 2026-12-31 | positive thought | – (The Gifts of Imperfection: last morning of 2026, you are enough, name one thing you did well) | 07:00 reel | 6b349177f825697b2298e5be | |
