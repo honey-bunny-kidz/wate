@@ -661,5 +661,16 @@ ART["worry_note"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' c
   f"<rect x='435' y='192' width='30' height='16' rx='4' fill='#E76F51'/></g>"
   f"<g fill='#B8C4C6'><circle cx='150' cy='110' r='30'/><circle cx='185' cy='95' r='38'/><circle cx='222' cy='112' r='28'/><rect x='130' y='110' width='110' height='28' rx='14'/></g></svg>")
 
+
+# 31 Dec: letter to your 2027 self (envelope with a heart seal, "2027" on the letter)
+ART["letter"] = (f"<svg viewBox='0 0 600 520' width='760'><circle cx='300' cy='270' r='230' fill='{SUN}' opacity='.13'/>"
+                 f"<rect x='150' y='60' width='300' height='260' rx='14' fill='{CREAM}'/>"
+                 "<text x='300' y='140' font-family='Poppins' font-weight='800' font-size='70' fill='#0F5257' text-anchor='middle'>2027</text>"
+                 "<g stroke='#C9B79C' stroke-width='10' stroke-linecap='round'><line x1='190' y1='190' x2='410' y2='190'/><line x1='190' y1='230' x2='380' y2='230'/></g>"
+                 "<path d='M110 230 L490 230 L490 460 L110 460z' fill='#E09B16'/>"
+                 "<path d='M110 230 L300 370 L490 230' fill='#F4A623' stroke='#C98510' stroke-width='6' stroke-linejoin='round'/>"
+                 "<path d='M110 460 L250 340 M490 460 L350 340' stroke='#C98510' stroke-width='6'/>"
+                 "<path d='M300 395 C270 365 238 380 250 405 C258 425 300 445 300 445 C300 445 342 425 350 405 C362 380 330 365 300 395z' fill='#D64550'/></svg>")
+
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])

@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-31",
+ "topic": "Reel A 12:00 31 Dec (Thu, New Year's Eve). 2027ට එකට යමු, step 4/4 (last): a letter to your 2027 self. Group: people who had a hard 2026 and fear 2027 will be the same. Your Future Self (Hal Hershfield): the closer you feel to your future self, the easier good choices today. Action tonight: write 3 sentences 'Dear 2027 me' (what you endured in 2026, one hope for 2027, one word for a hard day), fold it, read it again on 31 Jan. Comment one line from the letter. Share: a friend afraid of 2027. Follow: tomorrow 2027 day 1, a 2-minute habit.",
+ "voice": "2027 ගැන බයද? මේ අවුරුද්ද වගේම අමාරු වෙයිද කියලා හිතෙනවද? ... 2027ට එකට යමු. අවසාන පියවර, හතර. 2027 ඔයාට ලියුමක්, ඔයාගෙන්ම. ... හැල් හර්ෂ්ෆීල්ඩ්ගේ යුවර් ෆියුචර් සෙල්ෆ් පොතේ කියනවා, අනාගත ඔයාව ළඟින් හිතට ගන්න තරමට, අද හොඳ තීරණ ගන්න ලේසියි කියලා. ... අද රෑ කඩදාසියක් අරන් ලියන්න, ආදරණීය 2027 මට. ... වාක්‍ය තුනයි. 2026 ඔයා ඉවසපු දේ. 2027ට එක බලාපොරොත්තුවක්. අමාරු දවසකට එක වචනයක්. ... ලියුම නවලා තියාගන්න. ජනවාරි තිස් එකේ ආයෙත් කියවන්න. ... ඔයාගේ ලියුමේ එක පේළියක් කමෙන්ට් කරන්න. ... 2027 ගැන බය යාළුවෙකුට මේක share කරන්න. Follow කරන්න, හෙට 2027 පළවෙනි දවස, විනාඩි දෙකේ පුරුද්දක්.",
+ "scenes": [
+  {"art": "worry_note", "caption": "2027 ගැන<br><b>බයද?</b>", "kicker": "2026 වගේම අමාරු වෙයිද"},
+  {"art": "steps", "caption": "2027ට<br><b>එකට යමු</b>", "kicker": "අවසාන පියවර 4/4"},
+  {"art": "star", "caption": "අනාගත<br><b>ඔයා</b>", "kicker": "Your Future Self · Hal Hershfield"},
+  {"art": "letter", "caption": "ආදරණීය<br><b>2027 මට</b>", "kicker": "අද රෑ කඩදාසියක් අරන්"},
+  {"art": "notebook_3", "caption": "වාක්‍ය<br><b>තුනයි</b>", "kicker": "ඉවසපු දේ · බලාපොරොත්තුව · වචනය"},
+  {"art": "plant", "caption": "ජනවාරි<br><b>31</b>", "kicker": "නවලා තියාගන්න, ආයෙත් කියවන්න"},
+  {"art": "heart", "caption": "එක<br><b>පේළියක්</b>", "kicker": "කමෙන්ට් කරන්න"},
+  {"art": "endcard", "caption": "හෙට<br><b>2027 දවස 1</b>", "kicker": "බය යාළුවාට 🔁 · Follow"}
+ ]
+}

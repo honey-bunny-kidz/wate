@@ -1,0 +1,12 @@
+{
+ "date": "2027-01-01",
+ "topic": "Morning reel 07:00 1 Jan (New Year's Day). Worry: pressure to become a whole new person from day 1. Ikigai (Héctor García & Francesc Miralles): long happy lives are built on small daily joys, not big changes. Tiny action: tea by the window for a minute, find one small thing that makes you happy. Share: the friend who wrote 10 resolutions. Differs from 6 AM card (Make Your Bed), noon (2-minute habit), 3 PM (one word) and 6 PM (why resolutions fail).",
+ "voice": "2027 පළවෙනි උදේ. අද ඉඳන්ම අලුත් කෙනෙක් වෙන්න ඕනෙද කියලා, හිතට බරක්ද? ... ඉකිගායි පොතේ කියනවා, සතුටු දිගු ජීවිතයක් හැදෙන්නේ ලොකු වෙනස්කම් වලින් නෙවෙයි, හැමදාම පොඩි සතුටු වලින් කියලා. ... අද එක පොඩි දෙයක් විතරක් කරන්න. තේ එකක් අරන්, ජනේලය ළඟ විනාඩියක් ඉන්න. ... ඔයාට සතුටක් දෙන එක පොඩි දෙයක් හොයාගන්න. ... ඉලක්ක දහයක් ලියපු යාළුවාට share කරන්න. Follow කරන්න, හැමදාම උදේ හතට E Positive.",
+ "scenes": [
+  {"art": "sunrise", "caption": "අලුත් කෙනෙක්<br><b>වෙන්න ඕනෙද?</b>", "kicker": "2027 පළවෙනි උදේ"},
+  {"art": "lotus", "caption": "පොඩි<br><b>සතුටු</b>", "kicker": "Ikigai · García & Miralles"},
+  {"art": "tea", "caption": "විනාඩියක්<br><b>ජනේලය ළඟ</b>", "kicker": "අද එක පොඩි දෙයක් විතරක්"},
+  {"art": "heart", "caption": "එක පොඩි<br><b>සතුටක්</b>", "kicker": "හොයාගන්න"},
+  {"art": "endcard", "caption": "හැමදාම<br><b>උදේ 7ට</b>", "kicker": "ඉලක්ක 10ක යාළුවාට 🔁 · Follow"}
+ ]
+}
