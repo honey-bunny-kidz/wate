@@ -1,0 +1,32 @@
+{
+ "date": "2027-01-02",
+ "topic": "Morning reel 07:00 2 Jan (Sat). Worry: seeing others' perfect New Year posts and feeling behind. The Courage to Be Disliked (Kishimi & Koga): compete with yesterday's you, not with others. Tiny action: before opening the phone, write one way you got a little better than last year. Share: the friend who feels down after scrolling. Differs from 1 Jan reels (2-minute habit, systems, no-spend days) and the 2 Jan 6 AM card (smile first).",
+ "voice": "සති අන්තේ උදේ. අනුන්ගේ අලුත් අවුරුදු post දැක්කම, ඔයා පස්සෙන් කියලා හිතෙනවද? ... ද කරේජ් ටු බී ඩිස්ලයික්ඩ් පොතේ කියනවා, තරග කරන්න ඕනේ අනුන් එක්ක නෙවෙයි, ඊයේ ඔයා එක්ක කියලා. ... අද පොඩි දෙයක් කරන්න. ෆෝන් එක අරින්න කලින්, ... පහුගිය අවුරුද්දට වඩා ඔයා පොඩ්ඩක් හරි හොඳ වුණ එක දෙයක් ලියන්න. ... post බලලා දුක් වෙන යාළුවාට share කරන්න. Follow කරන්න, හැමදාම උදේ හතට E Positive.",
+ "scenes": [
+  {
+   "art": "sunrise",
+   "caption": "ඔයා<br><b>පස්සෙන්ද?</b>",
+   "kicker": "සති අන්තේ උදේ"
+  },
+  {
+   "art": "steps",
+   "caption": "ඊයේ<br><b>ඔයා එක්ක</b>",
+   "kicker": "The Courage to Be Disliked"
+  },
+  {
+   "art": "phone_off",
+   "caption": "ෆෝන් එකට<br><b>කලින්</b>",
+   "kicker": "අද පොඩි දෙයක්"
+  },
+  {
+   "art": "notebook_3",
+   "caption": "පොඩ්ඩක් හරි<br><b>හොඳ වුණ දේ</b>",
+   "kicker": "එක දෙයක් ලියන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හැමදාම<br><b>උදේ 7ට</b>",
+   "kicker": "post බලන යාළුවාට 🔁 · Follow"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "date": "2027-01-01",
+ "topic": "Money reel 21:00 1 Jan (Fri). Not a bank row (all 12 used in the last 30 days). The Year of Less (Cait Flanders): she spent a year buying only essentials. Group: people whose December spending left January empty. Habit: 2 no-spend days a week in January (food, bills, travel only); Rs. 500/day small spending → Rs. 1,000/week → about Rs. 4,000 in January; put it aside the same day. A start this week / B already do. Share: the friend who goes shopping every weekend.",
+ "voice": "දෙසැම්බර් වියදම් නිසා, ජනවාරි සාක්කුව දැනටම හිස්ද? ... කේට් ෆ්ලැන්ඩර්ස්ගේ ද ඉයර් ඔෆ් ලෙස් පොතේ, ඇය අවුරුද්දක්ම අත්‍යවශ්‍ය දේවල් විතරයි ගත්තේ. අපිට ඒ තරම් ඕනේ නෑ. ... ජනවාරියට, සතියට දවස් දෙකක්, වියදම් නැති දවස් කරන්න. ... ඒ දවස්වල කෑම, බිල්, ගමන් විතරයි. වෙන කිසිම දෙයක් නෑ. ... දවසට පොඩි පොඩි දේවලට රුපියල් පන්සීයක් යනවා නම්, සතියට රුපියල් දාහක් ඉතුරුයි. ... ජනවාරියට රුපියල් හාරදාහක් විතර. ඉතුරු වෙන සල්ලි, එදාම වෙනම තියන්න. ... A, මම මේ සතියේ පටන් ගන්නවා. B, මම දැනටම කරනවා. කමෙන්ට් කරන්න. ... හැම සති අන්තයෙම shopping යන යාළුවාට share කරන්න. Follow කරන්න, හෙට රෑ නවයට තවත් සල්ලි අදහසක්.",
+ "scenes": [
+  {
+   "art": "gift",
+   "caption": "ජනවාරි සාක්කුව<br><b>හිස්ද?</b>",
+   "kicker": "දෙසැම්බර් වියදම් නිසා"
+  },
+  {
+   "art": "plant",
+   "caption": "අත්‍යවශ්‍ය දේ<br><b>විතරයි</b>",
+   "kicker": "The Year of Less · Cait Flanders"
+  },
+  {
+   "art": "tasks_2",
+   "caption": "සතියට<br><b>දවස් 2ක්</b>",
+   "kicker": "වියදම් නැති දවස්"
+  },
+  {
+   "art": "rocks_jar",
+   "caption": "කෑම, බිල්, ගමන්<br><b>විතරයි</b>",
+   "kicker": "වෙන කිසිම දෙයක් නෑ"
+  },
+  {
+   "art": "coins_20",
+   "caption": "සතියට<br><b>රු. 1,000</b>",
+   "kicker": "දවසට රු. 500 × 2"
+  },
+  {
+   "art": "coins_30",
+   "caption": "ජනවාරියට<br><b>රු. 4,000</b>",
+   "kicker": "එදාම වෙනම තියන්න"
+  },
+  {
+   "art": "heart",
+   "caption": "A හෝ<br><b>B?</b>",
+   "kicker": "A පටන් ගන්නවා · B දැනටම"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට රෑ<br><b>9ට</b>",
+   "kicker": "shopping යාළුවාට 🔁 · Follow"
+  }
+ ]
+}

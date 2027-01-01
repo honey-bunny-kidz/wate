@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-01",
+ "topic": "Reel A 12:00 1 Jan (Fri, New Year's Day). 2027ට එකට යමු stage 2 (start small), day 1: a 2-minute habit. Group: people who wrote big 2027 goals and fear quitting again. Tiny Habits (BJ Fogg): habits grow by making them easy and anchoring them to something you already do; celebrate right after. Action: 'After my morning tea, I read one page' / 'after brushing teeth, 2 minutes of walking'; half on a hard day is fine. Comment your 2-minute habit. Share: a friend afraid to start the new year. Follow: tomorrow choose ONE goal.",
+ "voice": "2027 පටන් ගත්තා. ලොකු ඉලක්ක ලිව්වා, ඒත් ආයෙත් අතෑරෙයිද කියලා බයද? ... 2027ට එකට යමු. පළවෙනි දවස. අද ලොකු දේ එපා, විනාඩි දෙකේ පුරුද්දක් විතරයි. ... බී ජේ ෆොග්ගේ ටයිනි හැබිට්ස් පොතේ කියනවා, පුරුද්දක් හැදෙන්නේ කැමැත්තෙන් නෙවෙයි, ලේසි කරලා, දැනටම කරන දෙයකට අමුණලා කියලා. ... ඉතින් මේ වාක්‍යය හදාගන්න. උදේ තේ එක බිව්වට පස්සේ, මම පොතක පිටුවක් කියවනවා. ... නැත්නම්, දත් මැද්දට පස්සේ, විනාඩි දෙකක් ඇවිදිනවා. ... කරපු ගමන්, හිතින්ම කියන්න, නියමයි! ඒ පොඩි සතුට තමයි පුරුද්ද හදන්නේ. ... අමාරු දවසක, බාගයක් කළත් කමක් නෑ. නවතින්න එපා. ... ඔයාගේ විනාඩි දෙකේ පුරුද්ද කමෙන්ට් කරන්න. ... අලුත් අවුරුද්ද පටන් ගන්න බය යාළුවෙක්ට share කරන්න. Follow කරන්න, හෙට, එක ඉලක්කයක් තෝරමු.",
+ "scenes": [
+  {
+   "art": "worry_note",
+   "caption": "ආයෙත්<br><b>අතෑරෙයිද?</b>",
+   "kicker": "2027 ලොකු ඉලක්ක"
+  },
+  {
+   "art": "steps",
+   "caption": "2027ට<br><b>එකට යමු</b>",
+   "kicker": "දවස 1 · විනාඩි 2යි"
+  },
+  {
+   "art": "plant",
+   "caption": "ලේසි කරලා<br><b>අමුණන්න</b>",
+   "kicker": "Tiny Habits · BJ Fogg"
+  },
+  {
+   "art": "tea",
+   "caption": "තේ එකට පස්සේ<br><b>පිටුවක්</b>",
+   "kicker": "මගේ වාක්‍යය"
+  },
+  {
+   "art": "sunrise",
+   "caption": "දත් මැද්දට පස්සේ<br><b>විනාඩි 2</b>",
+   "kicker": "ඇවිදිනවා"
+  },
+  {
+   "art": "star",
+   "caption": "හිතින්ම<br><b>නියමයි!</b>",
+   "kicker": "පොඩි සතුට පුරුද්ද හදනවා"
+  },
+  {
+   "art": "rain_sun",
+   "caption": "බාගයක් වුණත්<br><b>කමක් නෑ</b>",
+   "kicker": "අමාරු දවසක"
+  },
+  {
+   "art": "heart",
+   "caption": "ඔයාගේ<br><b>විනාඩි 2</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට<br><b>එක ඉලක්කයක්</b>",
+   "kicker": "බය යාළුවාට 🔁 · Follow"
+  }
+ ]
+}
