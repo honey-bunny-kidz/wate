@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-03",
+ "topic": "Morning reel 07:00 3 Jan (Sun). Group: tired workers whose Sunday morning is already full of next week's worries. The Miracle of Mindfulness (Thich Nhat Hanh): when you drink tea, just drink tea. Tiny action: the first cup of tea today without the phone, three slow sips. Share: someone who was tired all week. Follow: tomorrow the 2-minute habit.",
+ "voice": "ඉරිදා උදේ, ඒත් ඔළුව තාම සතියේ වැඩ ගැනද? ... සුබ උදෑසනක්. අද එක පොඩි දෙයක් විතරයි. ... තික් නාත් හාන් කියනවා, තේ එක බොනකොට, තේ එක විතරක් බොන්න කියලා. ... අද මුල් තේ කෝප්පය ෆෝන් එක නැතුව බොන්න. උණුසුම දැනෙන්න, හෙමින් උගුර තුනක්. ... සතියේ වැඩ පස්සේ. මේ විනාඩිය ඔයාගේ. ... සතියම මහන්සි වුණ කෙනෙක්ට share කරන්න. හැමදාම උදේ 7ට E Positive. Follow කරන්න, හෙට, විනාඩි දෙකේ පුරුද්ද.",
+ "scenes": [
+  {
+   "art": "worry_note",
+   "caption": "ඉරිදාත්<br><b>වැඩ ගැනද?</b>",
+   "kicker": "ඉරිදා උදේ"
+  },
+  {
+   "art": "sunrise",
+   "caption": "සුබ<br><b>උදෑසනක්</b>",
+   "kicker": "අද එකයි"
+  },
+  {
+   "art": "lotus",
+   "caption": "තේ බොනකොට<br><b>තේ විතරයි</b>",
+   "kicker": "Thich Nhat Hanh"
+  },
+  {
+   "art": "tea",
+   "caption": "ෆෝන් නැතුව<br><b>උගුර 3ක්</b>",
+   "kicker": "මුල් තේ කෝප්පය"
+  },
+  {
+   "art": "heart",
+   "caption": "මේ විනාඩිය<br><b>ඔයාගේ</b>",
+   "kicker": "වැඩ පස්සේ"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට<br><b>විනාඩි 2</b>",
+   "kicker": "මහන්සි යාළුවාට 🔁 · උදේ 7ට"
+  }
+ ]
+}

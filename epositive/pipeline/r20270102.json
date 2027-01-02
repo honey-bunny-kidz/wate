@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-02",
+ "topic": "Reel A 12:00 2 Jan (Sat). 2027ට එකට යමු stage 2, 2027 plan day 1/7: choose ONE goal. Group: people who wrote a long list of 2027 resolutions and already feel heavy on day 2. The ONE Thing (Gary Keller): doing everything at once finishes nothing; ask 'what one thing makes the rest easier?'. Action: circle one goal for this month, write it on paper where you see it daily; park the others. Comment your one goal. Share: a friend with a long resolutions list. Follow: tomorrow turn the goal into a system.",
+ "voice": "2027ට ඉලක්ක දහයක් ලිව්වද? දෙවෙනි දවසටත් කලින්ම හිත බරද? ... 2027 සැලසුම, පළවෙනි දවස. අද කරන්නේ එකම දෙයයි. ඉලක්ක දහයෙන් එකක් තෝරන එක. ... ගැරී කෙලර්ගේ, ද වන් තිං පොතේ කියනවා, ඔක්කොම එකපාර කරන්න ගියාම, කිසිම දෙයක් හරියට ඉවර වෙන්නේ නෑ කියලා. ... ඉතින් මේ ප්‍රශ්නය අහන්න. මම මේ එක දේ කළොත්, අනිත් දේවල් ලේසි වෙන්නේ මොකෙන්ද? ... උදාහරණයක්. සල්ලි ඉතුරු කරන්න, බර අඩු කරන්න, ඉංග්‍රීසි ඉගෙන ගන්න. ඒ තුනෙන් එකක් විතරයි, මේ මාසෙට. ... ඒ ඉලක්කය කොළයක ලියලා, හැමදාම දකින තැනක අලවන්න. ... අනිත් ඉලක්ක මකන්න එපා. ඒවා ටිකකට පස්සට තියන්න, විතරයි. ... ඔයාගේ එකම ඉලක්කය, එක පේළියකින් කමෙන්ට් කරන්න. ... ඉලක්ක ලිස්ට් එකක් ලියපු යාළුවෙක්ට share කරන්න. Follow කරන්න, හෙට, ඉලක්කය ක්‍රමයක් කරමු.",
+ "scenes": [
+  {
+   "art": "tasks_q",
+   "caption": "ඉලක්ක 10ක්?<br><b>හිත බරද?</b>",
+   "kicker": "2027 · දවස 2"
+  },
+  {
+   "art": "star",
+   "caption": "දිනය 1/7<br><b>එකක් තෝරමු</b>",
+   "kicker": "2027 සැලසුම"
+  },
+  {
+   "art": "mountain",
+   "caption": "එකපාර ඔක්කොම<br><b>= කිසිවක් නෑ</b>",
+   "kicker": "The ONE Thing · Gary Keller"
+  },
+  {
+   "art": "bulb",
+   "caption": "අනිත් දේ<br><b>ලේසි කරන එක</b>",
+   "kicker": "ප්‍රශ්නය"
+  },
+  {
+   "art": "steps",
+   "caption": "තුනෙන්<br><b>එකයි</b>",
+   "kicker": "මේ මාසෙට"
+  },
+  {
+   "art": "letter",
+   "caption": "කොළයක ලියලා<br><b>අලවන්න</b>",
+   "kicker": "හැමදාම දකින තැනක"
+  },
+  {
+   "art": "plant",
+   "caption": "අනිත් ඒවා<br><b>පස්සට</b>",
+   "kicker": "මකන්න එපා"
+  },
+  {
+   "art": "heart",
+   "caption": "ඔයාගේ<br><b>එකම ඉලක්කය</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට<br><b>ක්‍රමයක්</b>",
+   "kicker": "ලිස්ට් යාළුවාට 🔁 · Follow"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-02",
+ "topic": "Reel B 18:00 2 Jan (Sat family time). Relax bank #10 'සෙනසුරාදා ගෙදර හැමෝටම පැයක්' + plan doc 'families: one shared goal'. Group: parents whose family is at home together but everyone is on their own phone. The Happiness Advantage (Shawn Achor): close relationships are the strongest source of happiness. Action: one family hour tonight, phones in a box, tea or a walk, then choose one family goal for 2027 together. Share: family WhatsApp group. Follow: tomorrow plan the week in 10 minutes. Soft style.",
+ "voice": "සෙනසුරාදා හවස. එකම ගෙදර, ඒත් හැමෝම තම තමන්ගේ ෆෝන් එකේද? ... අද හවස, පවුලට එකම එක පැයක් දෙමු. ... ෂෝන් ඇකර්ගේ, ද හැපිනස් ඇඩ්වාන්ටේජ් පොතේ කියනවා, අපිව වැඩියෙන්ම සතුටු කරන්නේ, ළඟ ඉන්න අය එක්ක තියෙන බැඳීම කියලා. ... ෆෝන් ටික එක පෙට්ටියකට දාන්න. තේ එකක් හදාගෙන එකට වාඩි වෙන්න. නැත්නම් පොඩි ඇවිදීමක් යන්න. ... ඊට පස්සේ හෙමින් අහන්න. 2027ට අපේ පවුලේ එක ඉලක්කය මොකක්ද? ... සතියට එක දවසක් එකට කෑම කන එකද, පොඩි ගමනකට ඉතුරු කරන එකද, ඔයාලාම තෝරන්න. ... ලොකු කතා ඕනෙ නෑ. එකට ඉන්න එක ඇති. ... ඔයාලගේ පවුලේ ඉලක්කය කමෙන්ට් කරන්න. ... පවුලේ WhatsApp group එකට share කරන්න. Follow කරන්න, හෙට, සතිය විනාඩි දහයෙන් සැලසුම් කරමු.",
+ "scenes": [
+  {
+   "art": "phone_90",
+   "caption": "හැමෝම<br><b>ෆෝන් එකේද?</b>",
+   "kicker": "සෙනසුරාදා හවස"
+  },
+  {
+   "art": "lamps_two",
+   "caption": "පවුලට<br><b>එක පැයක්</b>",
+   "kicker": "අද හවස"
+  },
+  {
+   "art": "heart",
+   "caption": "ළඟ ඉන්න අය<br><b>= සතුට</b>",
+   "kicker": "The Happiness Advantage"
+  },
+  {
+   "art": "family_tea",
+   "caption": "ෆෝන් පෙට්ටියට<br><b>තේ එකට</b>",
+   "kicker": "නැත්නම් පොඩි ඇවිදීමක්"
+  },
+  {
+   "art": "star",
+   "caption": "පවුලේ<br><b>එක ඉලක්කය?</b>",
+   "kicker": "2027ට"
+  },
+  {
+   "art": "umbrella",
+   "caption": "ඔයාලාම<br><b>තෝරන්න</b>",
+   "kicker": "කෑම එකට · පොඩි ගමනක්"
+  },
+  {
+   "art": "lotus",
+   "caption": "එකට ඉන්න එක<br><b>ඇති</b>",
+   "kicker": "ලොකු කතා එපා"
+  },
+  {
+   "art": "ripple_3",
+   "caption": "පවුලේ<br><b>ඉලක්කය?</b>",
+   "kicker": "කමෙන්ට් කරන්න"
+  },
+  {
+   "art": "endcard",
+   "caption": "හෙට<br><b>සතියේ සැලසුම</b>",
+   "kicker": "family group 🔁 · Follow"
+  }
+ ]
+}
